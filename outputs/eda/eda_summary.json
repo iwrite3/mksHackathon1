@@ -1,0 +1,4954 @@
+{
+  "generated_by": "src/01_eda_profile.py",
+  "raw_dir": "C:\\Users\\krish\\OneDrive\\Desktop\\mksHackathon1\\raw",
+  "row_counts": {
+    "train": 248248,
+    "test": 58219,
+    "macro_indicators": 114,
+    "sku_master": 601,
+    "events_calendar": 68,
+    "inventory_stockouts": 5830,
+    "sample_submission": 5
+  },
+  "info": {
+    "A": {
+      "train.rows": 248248,
+      "train.columns": [
+        "Record_ID",
+        "Date",
+        "Year",
+        "Month",
+        "Product_Family",
+        "Business_Unit",
+        "SKU_ID",
+        "SKU_Description",
+        "Customer_Name",
+        "Sales_Channel",
+        "Region",
+        "Units_Sold",
+        "Unit_Price_USD",
+        "Revenue_USD",
+        "Load_Timestamp"
+      ],
+      "train.null_counts": {
+        "Product_Family": 1252,
+        "SKU_Description": 996,
+        "Region": 745,
+        "Units_Sold": 3362,
+        "Revenue_USD": 383
+      },
+      "test.rows": 58219,
+      "test.columns": [
+        "Date",
+        "Year",
+        "Month",
+        "Product_Family",
+        "Business_Unit",
+        "SKU_ID",
+        "SKU_Description",
+        "Customer_Name",
+        "Sales_Channel",
+        "Region"
+      ],
+      "test.null_counts": "none",
+      "macro_indicators.rows": 114,
+      "macro_indicators.columns": [
+        "Date",
+        "Year",
+        "Month",
+        "ISM_Manufacturing_PMI",
+        "Auto_Production_YoY_Pct",
+        "Vehicle_Inventory_Days",
+        "Raw_Material_Cost_Index",
+        "New_Vehicle_Orders_Index",
+        "Industrial_Util_Rate_Pct",
+        "Fuel_Price_Index",
+        "EV_Adoption_Index"
+      ],
+      "macro_indicators.null_counts": {
+        "Vehicle_Inventory_Days": 1,
+        "New_Vehicle_Orders_Index": 1,
+        "Industrial_Util_Rate_Pct": 1,
+        "Fuel_Price_Index": 1,
+        "EV_Adoption_Index": 1
+      },
+      "sku_master.rows": 601,
+      "sku_master.columns": [
+        "SKU_ID",
+        "Product_Family",
+        "Business_Unit",
+        "SKU_Description",
+        "Size_Class",
+        "Powertrain_Application",
+        "Launch_Date",
+        "EOL_Date",
+        "Replaces_SKU",
+        "Lifecycle_Status"
+      ],
+      "sku_master.null_counts": {
+        "EOL_Date": 592,
+        "Replaces_SKU": 592
+      },
+      "events_calendar.rows": 68,
+      "events_calendar.columns": [
+        "Event_ID",
+        "Start_Date",
+        "End_Date",
+        "Scope_Type",
+        "Scope_Value",
+        "Event_Type",
+        "Description"
+      ],
+      "events_calendar.null_counts": {
+        "End_Date": 1
+      },
+      "inventory_stockouts.rows": 5830,
+      "inventory_stockouts.columns": [
+        "Date",
+        "SKU_ID",
+        "Region",
+        "Requested_Units",
+        "Carried_In_Units",
+        "Shipped_Units",
+        "Backordered_Units",
+        "Lost_Units",
+        "Fill_Rate_Pct",
+        "Stockout_Days",
+        "Reason"
+      ],
+      "inventory_stockouts.null_counts": "none",
+      "sample_submission.rows": 5,
+      "sample_submission.columns": [
+        "Date",
+        "SKU_ID",
+        "Region",
+        "Units_Sold_Forecast"
+      ],
+      "sample_submission.null_counts": "none",
+      "train.SKU_ID shapes": {
+        "AAA-999": 245275,
+        "AAA999": 767,
+        " AAA-999": 749,
+        "AAA_999": 719,
+        "AAA-99": 644,
+        "AAA-9": 94
+      },
+      "test.SKU_ID shapes": {
+        "AAA-999": 58219
+      },
+      "inventory_stockouts.SKU_ID shapes": {
+        "AAA-999": 5830
+      },
+      "sku_master.SKU_ID shapes": {
+        "AAA-999": 601
+      },
+      "train.Date shapes": {
+        "9999-99": 238281,
+        "9999/99": 1703,
+        "AAA 9999": 1689,
+        "9999-99-99": 1672,
+        "AAA-9999": 1659,
+        "99/9999": 1623,
+        "99-9999": 1621
+      },
+      "test.Date shapes": {
+        "9999-99": 58219
+      },
+      "macro_indicators.Date shapes": {
+        "9999-99": 114
+      },
+      "inventory_stockouts.Date shapes": {
+        "9999-99": 5830
+      },
+      "sku_master.Launch_Date shapes": {
+        "9999-99": 601
+      },
+      "sku_master.EOL_Date shapes": {
+        "<AA>": 592,
+        "9999-99": 9
+      },
+      "events_calendar.Start_Date shapes": {
+        "9999-99": 48,
+        "9999-99-99": 20
+      },
+      "events_calendar.End_Date shapes": {
+        "9999-99": 47,
+        "9999-99-99": 20,
+        "<AA>": 1
+      },
+      "train.Date.formats": {
+        "YYYY-MM": 238281,
+        "other_invalid": 8295,
+        "YYYY-MM-DD": 1672
+      },
+      "train.Date.range": "2019-01-01 .. 2062-10-01",
+      "test.Date.formats": {
+        "YYYY-MM": 58219
+      },
+      "test.Date.range": "2026-11-01 .. 2028-05-01",
+      "macro_indicators.Date.formats": {
+        "YYYY-MM": 114
+      },
+      "macro_indicators.Date.range": "2019-01-01 .. 2028-05-01",
+      "inventory_stockouts.Date.formats": {
+        "YYYY-MM": 5830
+      },
+      "inventory_stockouts.Date.range": "2019-01-01 .. 2026-10-01",
+      "sku_master.Launch_Date.formats": {
+        "YYYY-MM": 601
+      },
+      "sku_master.Launch_Date.range": "2009-01-01 .. 2027-10-01",
+      "sku_master.EOL_Date.formats": {
+        "blank": 592,
+        "YYYY-MM": 9
+      },
+      "sku_master.EOL_Date.range": "2021-06-01 .. 2027-12-01",
+      "events_calendar.Start_Date.formats": {
+        "YYYY-MM": 48,
+        "YYYY-MM-DD": 20
+      },
+      "events_calendar.Start_Date.range": "2019-01-01 .. 2028-08-01",
+      "events_calendar.End_Date.formats": {
+        "YYYY-MM": 47,
+        "YYYY-MM-DD": 20,
+        "blank": 1
+      },
+      "events_calendar.End_Date.range": "2019-01-01 .. 2028-08-01",
+      "train.Region.distinct": 30,
+      "train.Region.top5": {
+        "India": 43070,
+        "Asia Pacific": 42887,
+        "Europe": 42859,
+        "Latin America": 42748,
+        "North America": 41413
+      },
+      "train.Region.bottom5": {
+        "NA": 207,
+        "Middle East and Africa": 188,
+        "ME&A": 180,
+        "MEA": 174,
+        "Middle East & Africa ": 146
+      },
+      "test.Region.distinct": 6,
+      "test.Region.value_counts": {
+        "Middle East & Africa": 9831,
+        "India": 9816,
+        "Europe": 9755,
+        "Asia Pacific": 9705,
+        "Latin America": 9668,
+        "North America": 9444
+      },
+      "inventory_stockouts.Region.distinct": 6,
+      "inventory_stockouts.Region.value_counts": {
+        "Europe": 1084,
+        "Latin America": 1070,
+        "Asia Pacific": 1056,
+        "India": 1050,
+        "North America": 979,
+        "Middle East & Africa": 591
+      },
+      "train.Product_Family.distinct": 7,
+      "train.Product_Family.value_counts": {
+        "Hydraulic Systems": 37953,
+        "Powertrain Components": 36174,
+        "Precision Machined Parts": 36162,
+        "Chassis & Structural": 35454,
+        "Brake & Safety Systems": 35045,
+        "Electrical Assemblies": 33531,
+        "Thermal Management": 32677
+      },
+      "test.Product_Family.distinct": 7,
+      "test.Product_Family.value_counts": {
+        "Hydraulic Systems": 8873,
+        "Chassis & Structural": 8531,
+        "Precision Machined Parts": 8370,
+        "Electrical Assemblies": 8341,
+        "Powertrain Components": 8253,
+        "Brake & Safety Systems": 8132,
+        "Thermal Management": 7719
+      },
+      "sku_master.Product_Family.distinct": 7,
+      "sku_master.Product_Family.value_counts": {
+        "Hydraulic Systems": 89,
+        "Chassis & Structural": 87,
+        "Electrical Assemblies": 87,
+        "Precision Machined Parts": 87,
+        "Powertrain Components": 87,
+        "Brake & Safety Systems": 84,
+        "Thermal Management": 80
+      },
+      "train.Business_Unit.distinct": 5,
+      "train.Business_Unit.value_counts": {
+        "Advanced Manufacturing": 71981,
+        "Fluid Control Group": 70987,
+        "Power & Drive Systems": 36360,
+        "Safety & Compliance": 35225,
+        "Electronics & Controls": 33695
+      },
+      "test.Business_Unit.distinct": 5,
+      "test.Business_Unit.value_counts": {
+        "Advanced Manufacturing": 16901,
+        "Fluid Control Group": 16592,
+        "Electronics & Controls": 8341,
+        "Power & Drive Systems": 8253,
+        "Safety & Compliance": 8132
+      },
+      "sku_master.Business_Unit.distinct": 5,
+      "sku_master.Business_Unit.value_counts": {
+        "Advanced Manufacturing": 173,
+        "Fluid Control Group": 169,
+        "Power & Drive Systems": 88,
+        "Electronics & Controls": 87,
+        "Safety & Compliance": 84
+      },
+      "train.Sales_Channel.distinct": 17,
+      "train.Sales_Channel.value_counts": {
+        "Direct OEM": 94492,
+        "Tier-1 Distributor": 77693,
+        "Aftermarket": 40907,
+        "Export": 31411,
+        "tier-1 distributor": 413,
+        "Tier 1 Distributor": 412,
+        "T1 Distributor": 403,
+        "Direct-OEM": 373,
+        "OEM Direct": 370,
+        "direct oem": 353,
+        "DIRECT OEM": 333,
+        "After-market": 226,
+        "AfterMarket": 189,
+        "aftermarket": 183,
+        "export": 170,
+        "Export ": 161,
+        "EXPORT": 159
+      },
+      "test.Sales_Channel.distinct": 4,
+      "test.Sales_Channel.value_counts": {
+        "Direct OEM": 21627,
+        "Tier-1 Distributor": 18507,
+        "Aftermarket": 9421,
+        "Export": 8664
+      },
+      "sku_master.Lifecycle_Status.distinct": 4,
+      "sku_master.Lifecycle_Status.value_counts": {
+        "Active": 589,
+        "Discontinued": 6,
+        "EOL Announced": 3,
+        "Planned Launch": 3
+      },
+      "sku_master.Powertrain_Application.distinct": 3,
+      "sku_master.Powertrain_Application.value_counts": {
+        "Universal": 440,
+        "ICE": 93,
+        "EV": 68
+      },
+      "events_calendar.Scope_Type.distinct": 5,
+      "events_calendar.Scope_Type.value_counts": {
+        "Region": 48,
+        "Global": 15,
+        "Customer": 3,
+        "Product_Family": 1,
+        "Channel": 1
+      },
+      "events_calendar.Event_Type.distinct": 11,
+      "events_calendar.Event_Type.value_counts": {
+        "Holiday": 39,
+        "Price Change": 11,
+        "Disruption": 5,
+        "Customer Event": 3,
+        "Corporate": 2,
+        "System": 2,
+        "Marketing": 2,
+        "Supply Constraint": 1,
+        "Market Entry": 1,
+        "Announcement": 1,
+        "Logistics": 1
+      },
+      "Customer_Name canonical names (test.csv)": [
+        "Apex Tier One",
+        "Atlas Mideast Components",
+        "Crestline Manufacturing",
+        "Falcon Gulf Motors",
+        "Helios Auto Parts",
+        "Kestrel Mobility",
+        "Meridian Assembly",
+        "Nexon Motor Group",
+        "Orion Driveline",
+        "Quantum Drive Systems",
+        "Solaris Automotive",
+        "Vantara Auto"
+      ],
+      "Customer_Name distinct raw values in train": 220,
+      "Customer_Name categories (distinct raw values / rows)": {
+        "case variant": "12 values / 609 rows",
+        "exact canonical": "12 values / 245,758 rows",
+        "spacing variant": "12 values / 629 rows",
+        "suffix/spacing/punctuation variant": "29 values / 686 rows",
+        "typo variant": "155 values / 566 rows"
+      }
+    },
+    "B": {
+      "train rows before -> after Record_ID dedupe": "248,248 -> 244,566",
+      "Region crosswalk raw -> canonical (row counts)": {
+        "APAC -> Asia Pacific": 324,
+        "Asia Pacific -> Asia Pacific": 42887,
+        "Asia Pacific  -> Asia Pacific": 279,
+        "Asia-Pacific -> Asia Pacific": 257,
+        "EU -> Europe": 310,
+        "EUROPE -> Europe": 291,
+        "Europe -> Europe": 42859,
+        "Europe  -> Europe": 301,
+        "INDIA -> India": 362,
+        "India -> India": 43070,
+        "India  -> India": 369,
+        "LATAM -> Latin America": 273,
+        "LatAm -> Latin America": 262,
+        "Latin America -> Latin America": 42748,
+        "Latin america -> Latin America": 281,
+        "Latin-America -> Latin America": 247,
+        "ME&A -> Middle East & Africa": 180,
+        "MEA -> Middle East & Africa": 174,
+        "Middle East & Africa -> Middle East & Africa": 28327,
+        "Middle East & Africa  -> Middle East & Africa": 146,
+        "Middle East and Africa -> Middle East & Africa": 188,
+        "N. America -> North America": 218,
+        "NA -> North America": 207,
+        "NORTH AMERICA -> North America": 236,
+        "North America -> North America": 41413,
+        "North America  -> North America": 220,
+        "asia pacific -> Asia Pacific": 259,
+        "europe -> Europe": 256,
+        "india -> India": 352,
+        "north america -> North America": 207
+      },
+      "test Record_ID": "column absent in test.csv (dedupe not applicable)",
+      "panel universe: sku_master SKUs x train regions": "601 x 6",
+      "regions_in_train": [
+        "Asia Pacific",
+        "Europe",
+        "India",
+        "Latin America",
+        "Middle East & Africa",
+        "North America"
+      ],
+      "train SKUs absent from sku_master (excluded from grid)": 0
+    },
+    "C": {
+      "Units_Sold distribution": {
+        "min": -398.0,
+        "p1": 0.0,
+        "median": 36.0,
+        "p99": 262.0,
+        "max": 10700.0,
+        "negatives": 491,
+        "zeros": 35390
+      },
+      "Unit_Price_USD distribution": {
+        "min": 0.0,
+        "p1": 0.0,
+        "median": 628.59,
+        "p99": 2793.38,
+        "max": 646712.0,
+        "negatives": 0,
+        "zeros": 36352
+      },
+      "Revenue_USD distribution": {
+        "min": -274171.92,
+        "p1": 0.0,
+        "median": 24789.07,
+        "p99": 193883.952,
+        "max": 3337436.9,
+        "negatives": 491,
+        "zeros": 36304
+      },
+      "mismatch ratio top values (Revenue/(Units*Price))": {
+        "0.01": 664,
+        "10.0": 425,
+        "0.1": 277,
+        "1.0": 29,
+        "0.999": 20,
+        "0.998": 14,
+        "1.001": 12,
+        "1.002": 9
+      }
+    },
+    "D": {
+      "distinct SKUs train/test/master/inventory": "2243/595/601/520",
+      "sku_master Lifecycle_Status x EOL_Date presence": {
+        "EOL blank": {
+          "Active": 589,
+          "Discontinued": 0,
+          "EOL Announced": 0,
+          "Planned Launch": 3
+        },
+        "EOL set": {
+          "Active": 0,
+          "Discontinued": 6,
+          "EOL Announced": 3,
+          "Planned Launch": 0
+        }
+      },
+      "Auto_Production_YoY_Pct range (no plausibility rule applied)": {
+        "min": -45.4,
+        "max": 36.9
+      },
+      "macro rows vs expected months": "114 rows vs 113 expected months",
+      "train date span vs macro span": "train 2019-01-01..2062-10-01; test 2026-11-01..2028-05-01; macro 2019-01-01..2028-05-01",
+      "events Scope_Value counts": {
+        "All": 15,
+        "Asia Pacific": 12,
+        "Middle East & Africa": 11,
+        "Europe": 11,
+        "North America": 10,
+        "India": 2,
+        "Latin America": 2,
+        "Electrical Assemblies": 1,
+        "Nexon Motor Group | Europe": 1,
+        "Export": 1,
+        "Helios Auto Parts | India": 1,
+        "Orion Driveline | North America": 1
+      },
+      "sample_submission rows vs test rows": "5 vs 58219"
+    }
+  },
+  "checks": [
+    {
+      "section": "A",
+      "check": "train: exact duplicate rows (excess copies)",
+      "count": 2946,
+      "note": "5892 rows involved",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "Year": "2021",
+          "Month": "5",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-001",
+          "SKU_Description": "Industrial 100 mm Disc Brake Caliper Assembly",
+          "Customer_Name": "Solaris Automotive",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Unit_Price_USD": "628.17",
+          "Revenue_USD": "146363.61",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "Year": "2021",
+          "Month": "5",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-001",
+          "SKU_Description": "Industrial 100 mm Disc Brake Caliper Assembly",
+          "Customer_Name": "Solaris Automotive",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Unit_Price_USD": "628.17",
+          "Revenue_USD": "146363.61",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "Year": "2022",
+          "Month": "2",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-001",
+          "SKU_Description": "Industrial 100 mm Disc Brake Caliper Assembly",
+          "Customer_Name": "Solaris Automotive",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Unit_Price_USD": "656.75",
+          "Revenue_USD": "78810.0",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "Year": "2022",
+          "Month": "2",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-001",
+          "SKU_Description": "Industrial 100 mm Disc Brake Caliper Assembly",
+          "Customer_Name": "Solaris Automotive",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Unit_Price_USD": "656.75",
+          "Revenue_USD": "78810.0",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000044",
+          "Date": "2022-08",
+          "Year": "2022",
+          "Month": "8",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-001",
+          "SKU_Description": "Industrial 100 mm Disc Brake Caliper Assembly",
+          "Customer_Name": "Solaris Automotive",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "North America",
+          "Units_Sold": "123",
+          "Unit_Price_USD": "696.16",
+          "Revenue_USD": "85627.68",
+          "Load_Timestamp": "2022-09-01 01:03:19"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "test: exact duplicate rows (excess copies)",
+      "count": 0,
+      "note": "0 rows involved",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "macro_indicators: exact duplicate rows (excess copies)",
+      "count": 0,
+      "note": "0 rows involved",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master: exact duplicate rows (excess copies)",
+      "count": 0,
+      "note": "0 rows involved",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar: exact duplicate rows (excess copies)",
+      "count": 0,
+      "note": "0 rows involved",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts: exact duplicate rows (excess copies)",
+      "count": 0,
+      "note": "0 rows involved",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sample_submission: exact duplicate rows (excess copies)",
+      "count": 0,
+      "note": "0 rows involved",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train: SKU_ID not in canonical form AAA-999",
+      "count": 3741,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0216906",
+          "Date": "2019-01",
+          "SKU_ID": "THM008",
+          "Region": "Asia Pacific"
+        },
+        {
+          "Record_ID": "CEL-0163761",
+          "Date": "2019-01",
+          "SKU_ID": "PMP-55",
+          "Region": "Europe"
+        },
+        {
+          "Record_ID": "CEL-0015807",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-38",
+          "Region": "Asia Pacific"
+        },
+        {
+          "Record_ID": "CEL-0191547",
+          "Date": "2019-01",
+          "SKU_ID": "PTC-32",
+          "Region": "North America"
+        },
+        {
+          "Record_ID": "CEL-0106014",
+          "Date": "2019-01",
+          "SKU_ID": "HYD_006",
+          "Region": "North America"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "test: SKU_ID not in canonical form AAA-999",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts: SKU_ID not in canonical form AAA-999",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master: SKU_ID not in canonical form AAA-999",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Date: invalid date strings",
+      "count": 8295,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0168363",
+          "Date": "01/2019",
+          "SKU_ID": "PMP-065",
+          "Region": "India"
+        },
+        {
+          "Record_ID": "CEL-0104806",
+          "Date": "01/2019",
+          "SKU_ID": "HYD-003",
+          "Region": "Latin America"
+        },
+        {
+          "Record_ID": "CEL-0003451",
+          "Date": "2019/01",
+          "SKU_ID": "BSS-007",
+          "Region": "India"
+        },
+        {
+          "Record_ID": "CEL-0034551",
+          "Date": "Jan 2019",
+          "SKU_ID": "BSS-084",
+          "Region": "India"
+        },
+        {
+          "Record_ID": "CEL-0223214",
+          "Date": "Jan-2019",
+          "SKU_ID": "THM-026",
+          "Region": "Asia Pacific"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "train.Date: mixed formats (rows not in YYYY-MM)",
+      "count": 1672,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0224986",
+          "Date": "2019-01-01",
+          "SKU_ID": "THM-030",
+          "Region": "Europe"
+        },
+        {
+          "Record_ID": "CEL-0074081",
+          "Date": "2019-01-01",
+          "SKU_ID": "ELA-009",
+          "Region": "North America"
+        },
+        {
+          "Record_ID": "CEL-0177109",
+          "Date": "2019-01-01",
+          "SKU_ID": "PTC-001",
+          "Region": "Europe"
+        },
+        {
+          "Record_ID": "CEL-0114520",
+          "Date": "2019-01-01",
+          "SKU_ID": "HYD-024",
+          "Region": "Latin America"
+        },
+        {
+          "Record_ID": "CEL-0186801",
+          "Date": "2019-01-01",
+          "SKU_ID": "PTC-019",
+          "Region": "India"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "test.Date: invalid date strings",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Date: mixed formats",
+      "count": 0,
+      "note": "single format",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "macro_indicators.Date: invalid date strings",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "macro_indicators.Date: mixed formats",
+      "count": 0,
+      "note": "single format",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts.Date: invalid date strings",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts.Date: mixed formats",
+      "count": 0,
+      "note": "single format",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Launch_Date: invalid date strings",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Launch_Date: mixed formats",
+      "count": 0,
+      "note": "single format",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.EOL_Date: invalid date strings",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.EOL_Date: mixed formats",
+      "count": 0,
+      "note": "single format",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Start_Date: invalid date strings",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Start_Date: mixed formats (rows not in YYYY-MM)",
+      "count": 20,
+      "note": "",
+      "samples": [
+        {
+          "Event_ID": "EV-002",
+          "Start_Date": "2019-02-05"
+        },
+        {
+          "Event_ID": "EV-003",
+          "Start_Date": "2019-05-06"
+        },
+        {
+          "Event_ID": "EV-008",
+          "Start_Date": "2020-01-25"
+        },
+        {
+          "Event_ID": "EV-014",
+          "Start_Date": "2020-04-24"
+        },
+        {
+          "Event_ID": "EV-018",
+          "Start_Date": "2021-02-12"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.End_Date: invalid date strings",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.End_Date: mixed formats (rows not in YYYY-MM)",
+      "count": 20,
+      "note": "",
+      "samples": [
+        {
+          "Event_ID": "EV-002",
+          "End_Date": "2019-02-14"
+        },
+        {
+          "Event_ID": "EV-003",
+          "End_Date": "2019-06-04"
+        },
+        {
+          "Event_ID": "EV-008",
+          "End_Date": "2020-02-03"
+        },
+        {
+          "Event_ID": "EV-014",
+          "End_Date": "2020-05-23"
+        },
+        {
+          "Event_ID": "EV-018",
+          "End_Date": "2021-02-21"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "train.Region: leading/trailing whitespace",
+      "count": 1315,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0076621",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-014",
+          "Region": "Asia Pacific "
+        },
+        {
+          "Record_ID": "CEL-0017543",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-042",
+          "Region": "India "
+        },
+        {
+          "Record_ID": "CEL-0026082",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-064",
+          "Region": "North America "
+        },
+        {
+          "Record_ID": "CEL-0025988",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-064",
+          "Region": "India "
+        },
+        {
+          "Record_ID": "CEL-0051704",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-043",
+          "Region": "India "
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "train.Region: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Region: non-canonical spellings (case/spacing) of a label",
+      "count": 3821,
+      "note": "7 groups asia pacific: 'Asia Pacific'=42887, 'Asia Pacific '=279, 'asia pacific'=259; europe: 'EUROPE'=291, 'Europe'=42859, 'Europe '=301, 'europe'=256; india: 'INDIA'=362, 'India'=43070, 'India '=369, 'india'=352; latam: 'LATAM'=273, 'LatAm'=262",
+      "samples": [
+        {
+          "Record_ID": "CEL-0076621",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-014",
+          "Region": "Asia Pacific "
+        },
+        {
+          "Record_ID": "CEL-0017543",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-042",
+          "Region": "India "
+        },
+        {
+          "Record_ID": "CEL-0172931",
+          "Date": "2019-01",
+          "SKU_ID": "PMP-078",
+          "Region": "LatAm"
+        },
+        {
+          "Record_ID": "CEL-0026082",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-064",
+          "Region": "North America "
+        },
+        {
+          "Record_ID": "CEL-0031911",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-079",
+          "Region": "india"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "train.Region: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 4,
+      "note": "",
+      "samples": [
+        {
+          "value_a": "asia pacific",
+          "value_b": "asia-pacific",
+          "similarity": 0.917,
+          "count_a": 43425,
+          "count_b": 257
+        },
+        {
+          "value_a": "latin america",
+          "value_b": "latin-america",
+          "similarity": 0.923,
+          "count_a": 43029,
+          "count_b": 247
+        },
+        {
+          "value_a": "me&a",
+          "value_b": "mea",
+          "similarity": 0.857,
+          "count_a": 180,
+          "count_b": 174
+        },
+        {
+          "value_a": "middle east & africa",
+          "value_b": "middle east and africa",
+          "similarity": 0.905,
+          "count_a": 28473,
+          "count_b": 188
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "test.Region: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Region: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Region: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Region: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts.Region: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts.Region: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts.Region: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "inventory_stockouts.Region: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Product_Family: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Product_Family: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Product_Family: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Product_Family: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Product_Family: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Product_Family: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Product_Family: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Product_Family: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Product_Family: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Product_Family: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Product_Family: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Product_Family: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Business_Unit: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Business_Unit: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Business_Unit: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Business_Unit: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Business_Unit: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Business_Unit: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Business_Unit: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Business_Unit: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Business_Unit: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Business_Unit: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Business_Unit: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Business_Unit: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Sales_Channel: leading/trailing whitespace",
+      "count": 161,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0122719",
+          "Date": "2019-02",
+          "SKU_ID": "HYD-043",
+          "Region": "Latin America",
+          "Sales_Channel": "Export "
+        },
+        {
+          "Record_ID": "CEL-0014668",
+          "Date": "2019-02",
+          "SKU_ID": "BSS-035",
+          "Region": "Latin America",
+          "Sales_Channel": "Export "
+        },
+        {
+          "Record_ID": "CEL-0147005",
+          "Date": "2019-02",
+          "SKU_ID": "PMP-012",
+          "Region": "Asia Pacific",
+          "Sales_Channel": "Export "
+        },
+        {
+          "Record_ID": "CEL-0234151",
+          "Date": "2019-02",
+          "SKU_ID": "THM-049",
+          "Region": "India",
+          "Sales_Channel": "Export "
+        },
+        {
+          "Record_ID": "CEL-0032969",
+          "Date": "2019-03",
+          "SKU_ID": "BSS-081",
+          "Region": "Latin America",
+          "Sales_Channel": "Export "
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "train.Sales_Channel: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "train.Sales_Channel: non-canonical spellings (case/spacing) of a label",
+      "count": 1961,
+      "note": "4 groups aftermarket: 'AfterMarket'=189, 'Aftermarket'=40907, 'aftermarket'=183; direct oem: 'DIRECT OEM'=333, 'Direct OEM'=94492, 'direct oem'=353; export: 'EXPORT'=159, 'Export'=31411, 'Export '=161, 'export'=170; tier-1 distributor: 'Tier-1 Distributor'=77693, 'tier-1 distributor'=413",
+      "samples": [
+        {
+          "Record_ID": "CEL-0179655",
+          "Date": "2019-01",
+          "SKU_ID": "PTC-006",
+          "Region": "North America",
+          "Sales_Channel": "direct oem"
+        },
+        {
+          "Record_ID": "CEL-0020555",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-050",
+          "Region": "North America",
+          "Sales_Channel": "direct oem"
+        },
+        {
+          "Record_ID": "CEL-0194604",
+          "Date": "2019-01",
+          "SKU_ID": "PTC-039",
+          "Region": "India",
+          "Sales_Channel": "direct oem"
+        },
+        {
+          "Record_ID": "CEL-0073741",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-008",
+          "Region": "Asia Pacific",
+          "Sales_Channel": "DIRECT OEM"
+        },
+        {
+          "Record_ID": "CEL-0153270",
+          "Date": "2019-01",
+          "SKU_ID": "PMP-030",
+          "Region": "Latin America",
+          "Sales_Channel": "DIRECT OEM"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "train.Sales_Channel: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 5,
+      "note": "",
+      "samples": [
+        {
+          "value_a": "after-market",
+          "value_b": "aftermarket",
+          "similarity": 0.957,
+          "count_a": 226,
+          "count_b": 41279
+        },
+        {
+          "value_a": "direct oem",
+          "value_b": "direct-oem",
+          "similarity": 0.9,
+          "count_a": 95178,
+          "count_b": 373
+        },
+        {
+          "value_a": "t1 distributor",
+          "value_b": "tier 1 distributor",
+          "similarity": 0.875,
+          "count_a": 403,
+          "count_b": 412
+        },
+        {
+          "value_a": "t1 distributor",
+          "value_b": "tier-1 distributor",
+          "similarity": 0.875,
+          "count_a": 403,
+          "count_b": 78106
+        },
+        {
+          "value_a": "tier 1 distributor",
+          "value_b": "tier-1 distributor",
+          "similarity": 0.944,
+          "count_a": 412,
+          "count_b": 78106
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "test.Sales_Channel: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Sales_Channel: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Sales_Channel: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "test.Sales_Channel: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Lifecycle_Status: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Lifecycle_Status: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Lifecycle_Status: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Lifecycle_Status: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Powertrain_Application: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Powertrain_Application: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Powertrain_Application: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "sku_master.Powertrain_Application: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Scope_Type: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Scope_Type: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Scope_Type: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Scope_Type: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Event_Type: leading/trailing whitespace",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Event_Type: internal repeated spaces",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Event_Type: non-canonical spellings (case/spacing) of a label",
+      "count": 0,
+      "note": "0 groups ",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "events_calendar.Event_Type: near-duplicate labels (similarity >= 0.85 after case/space normalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "A",
+      "check": "Customer_Name: non-canonical raw values",
+      "count": 208,
+      "note": "2,490 rows",
+      "samples": [
+        {
+          "raw": "Vantara Auto Inc.",
+          "rows": 74,
+          "category": "suffix/spacing/punctuation variant",
+          "closest_canonical": "Vantara Auto"
+        },
+        {
+          "raw": "Apex Tier One Inc.",
+          "rows": 73,
+          "category": "suffix/spacing/punctuation variant",
+          "closest_canonical": "Apex Tier One"
+        },
+        {
+          "raw": "Nexon Motor Group Inc.",
+          "rows": 69,
+          "category": "suffix/spacing/punctuation variant",
+          "closest_canonical": "Nexon Motor Group"
+        },
+        {
+          "raw": "HELIOS AUTO PARTS",
+          "rows": 69,
+          "category": "case variant",
+          "closest_canonical": "Helios Auto Parts"
+        },
+        {
+          "raw": "Quantum  Drive Systems",
+          "rows": 69,
+          "category": "spacing variant",
+          "closest_canonical": "Quantum Drive Systems"
+        }
+      ]
+    },
+    {
+      "section": "A",
+      "check": "Customer_Name: raw values with no canonical match (sim < 0.85)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: blank or malformed Record_ID (expected CEL-#######)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: Load_Timestamp unparseable",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: rows whose Record_ID repeats",
+      "count": 7364,
+      "note": "3,682 distinct repeated IDs",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000044",
+          "Date": "2022-08",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "123",
+          "Load_Timestamp": "2022-09-01 01:03:19"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "repeated Record_ID: Load_Timestamp differs (IDs)",
+      "count": 736,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000068",
+          "Date": "2024-08",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "131",
+          "Load_Timestamp": "2024-09-01 05:52:30"
+        },
+        {
+          "Record_ID": "CEL-0000068",
+          "Date": "2024-08",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "105",
+          "Load_Timestamp": "2024-09-22 05:52:30"
+        },
+        {
+          "Record_ID": "CEL-0000260",
+          "Date": "2024-12",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "Units_Sold": "58",
+          "Load_Timestamp": "2025-01-03 03:29:51"
+        },
+        {
+          "Record_ID": "CEL-0000260",
+          "Date": "2024-12",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "Units_Sold": "81",
+          "Load_Timestamp": "2025-01-12 03:29:51"
+        },
+        {
+          "Record_ID": "CEL-0000331",
+          "Date": "2023-01",
+          "SKU_ID": "BSS-001",
+          "Region": "India",
+          "Units_Sold": "27",
+          "Load_Timestamp": "2023-02-03 05:00:25"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "repeated Record_ID: identical content except Load_Timestamp (IDs)",
+      "count": 2950,
+      "note": "loaded twice",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000044",
+          "Date": "2022-08",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "123",
+          "Load_Timestamp": "2022-09-01 01:03:19"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "repeated Record_ID: business content differs (IDs)",
+      "count": 732,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000068",
+          "Date": "2024-08",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "131",
+          "Load_Timestamp": "2024-09-01 05:52:30"
+        },
+        {
+          "Record_ID": "CEL-0000068",
+          "Date": "2024-08",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "105",
+          "Load_Timestamp": "2024-09-22 05:52:30"
+        },
+        {
+          "Record_ID": "CEL-0000260",
+          "Date": "2024-12",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "Units_Sold": "58",
+          "Load_Timestamp": "2025-01-03 03:29:51"
+        },
+        {
+          "Record_ID": "CEL-0000260",
+          "Date": "2024-12",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "Units_Sold": "81",
+          "Load_Timestamp": "2025-01-12 03:29:51"
+        },
+        {
+          "Record_ID": "CEL-0000331",
+          "Date": "2023-01",
+          "SKU_ID": "BSS-001",
+          "Region": "India",
+          "Units_Sold": "27",
+          "Load_Timestamp": "2023-02-03 05:00:25"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "repeated Record_ID: tie at latest Load_Timestamp (keep rule ambiguous)",
+      "count": 2946,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000029",
+          "Date": "2021-05",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "233",
+          "Load_Timestamp": "2021-06-01 04:17:11"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000038",
+          "Date": "Feb-2022",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "120",
+          "Load_Timestamp": "2022-03-02 03:19:56"
+        },
+        {
+          "Record_ID": "CEL-0000044",
+          "Date": "2022-08",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Units_Sold": "123",
+          "Load_Timestamp": "2022-09-01 01:03:19"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train: blank Record_ID (kept, cannot be deduplicated)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: Region labels with no canonical match",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: canonical SKU_ID not in sku_master",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: (Date,SKU_ID,Region) duplicates after canonicalising labels",
+      "count": 6,
+      "note": "3 excess rows",
+      "samples": [
+        {
+          "Record_ID": "CEL-0082615",
+          "Date": "2022-09",
+          "Year": "2022",
+          "Month": "9",
+          "Product_Family": "Electrical Assemblies",
+          "Business_Unit": "Electronics & Controls",
+          "SKU_ID": "ELA-032",
+          "SKU_Description": "Standard 25 mm Position Sensor Assembly",
+          "Customer_Name": "Vantara Auto",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": null,
+          "Units_Sold": "43",
+          "Unit_Price_USD": "793.35",
+          "Revenue_USD": "34114.05",
+          "Load_Timestamp": "2022-10-02 03:40:35"
+        },
+        {
+          "Record_ID": "CEL-0082521",
+          "Date": "2022-09",
+          "Year": "2022",
+          "Month": "9",
+          "Product_Family": "Electrical Assemblies",
+          "Business_Unit": "Electronics & Controls",
+          "SKU_ID": "ELA-032",
+          "SKU_Description": "Standard 25 mm Position Sensor Assembly",
+          "Customer_Name": "Meridian Assembly",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": null,
+          "Units_Sold": "40",
+          "Unit_Price_USD": "793.35",
+          "Revenue_USD": "31734.0",
+          "Load_Timestamp": "2022-10-02 05:35:54"
+        },
+        {
+          "Record_ID": "CEL-0224038",
+          "Date": "2023-03",
+          "Year": "2023",
+          "Month": "3",
+          "Product_Family": "Thermal Management",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "THM-028",
+          "SKU_Description": "Standard 25 mm Thermal Bypass Valve",
+          "Customer_Name": "Nexon Motor Group",
+          "Sales_Channel": "Direct OEM",
+          "Region": null,
+          "Units_Sold": "38",
+          "Unit_Price_USD": "634.31",
+          "Revenue_USD": "24103.78",
+          "Load_Timestamp": "2023-04-03 01:37:52"
+        },
+        {
+          "Record_ID": "CEL-0224226",
+          "Date": "2023-03",
+          "Year": "2023",
+          "Month": "3",
+          "Product_Family": "Thermal Management",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "THM-028",
+          "SKU_Description": "Standard 25 mm Thermal Bypass Valve",
+          "Customer_Name": "Apex Tier One",
+          "Sales_Channel": "Direct OEM",
+          "Region": null,
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0",
+          "Revenue_USD": "0.0",
+          "Load_Timestamp": "2023-04-03 01:58:17"
+        },
+        {
+          "Record_ID": "CEL-0007505",
+          "Date": "2025-03",
+          "Year": "2025",
+          "Month": "3",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-017",
+          "SKU_Description": "Heavy-Duty 70 mm Brake Pad Set",
+          "Customer_Name": "Falcon Gulf Motors",
+          "Sales_Channel": "Direct OEM",
+          "Region": null,
+          "Units_Sold": "234",
+          "Unit_Price_USD": "638.13",
+          "Revenue_USD": "149322.42",
+          "Load_Timestamp": "2025-04-01 05:09:23"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train: Date unparseable even after canonicalising",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: Date outside expected window 2019-01..2026-10",
+      "count": 30,
+      "note": "min 2019-01 max 2062-10",
+      "samples": [
+        {
+          "Record_ID": "CEL-0207046",
+          "Date": "2062-01",
+          "SKU_ID": "PTC-071",
+          "Region": "Latin America"
+        },
+        {
+          "Record_ID": "CEL-0243867",
+          "Date": "2062-01",
+          "SKU_ID": "THM-076",
+          "Region": "North America"
+        },
+        {
+          "Record_ID": "CEL-0104515",
+          "Date": "2062-02",
+          "SKU_ID": "HYD-003",
+          "Region": "North America"
+        },
+        {
+          "Record_ID": "CEL-0036690",
+          "Date": "2062-02",
+          "SKU_ID": "CSS-004",
+          "Region": "Asia Pacific"
+        },
+        {
+          "Record_ID": "CEL-0110229",
+          "Date": "2062-02",
+          "SKU_ID": "HYD-013",
+          "Region": "Middle East & Africa"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "test: canonical SKU_ID not in sku_master",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "test: (Date,SKU_ID,Region) duplicates after canonicalising labels",
+      "count": 0,
+      "note": "0 excess rows",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "test: Date unparseable even after canonicalising",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "test: Date outside expected window 2026-11..2028-05",
+      "count": 0,
+      "note": "min 2026-11 max 2028-05",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train raw: rows sharing (Date,SKU_ID,Region)",
+      "count": 7368,
+      "note": "3674 keys; 3684 excess rows",
+      "samples": [
+        {
+          "Record_ID": "CEL-0116844",
+          "Date": "01-2024",
+          "Year": "2024",
+          "Month": "1",
+          "Product_Family": "Hydraulic Systems",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "HYD-029",
+          "SKU_Description": "Large 45 mm Flow Regulator Unit",
+          "Customer_Name": "Atlas Mideast Components",
+          "Sales_Channel": "Export",
+          "Region": "Middle East & Africa",
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0",
+          "Revenue_USD": "0.0",
+          "Load_Timestamp": "2024-02-01 03:36:29"
+        },
+        {
+          "Record_ID": "CEL-0116844",
+          "Date": "01-2024",
+          "Year": "2024",
+          "Month": "1",
+          "Product_Family": "Hydraulic Systems",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "HYD-029",
+          "SKU_Description": "Large 45 mm Flow Regulator Unit",
+          "Customer_Name": "Atlas Mideast Components",
+          "Sales_Channel": "Export",
+          "Region": "Middle East & Africa",
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0",
+          "Revenue_USD": "0.0",
+          "Load_Timestamp": "2024-02-01 03:36:29"
+        },
+        {
+          "Record_ID": "CEL-0067894",
+          "Date": "01/2023",
+          "Year": "2023",
+          "Month": "1",
+          "Product_Family": "Chassis & Structural",
+          "Business_Unit": "Advanced Manufacturing",
+          "SKU_ID": "CSS-082",
+          "SKU_Description": "Heavy-Duty 70 mm Door Hinge Assembly",
+          "Customer_Name": "Vantara Auto",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "Latin America",
+          "Units_Sold": "13",
+          "Unit_Price_USD": "613.26",
+          "Revenue_USD": "7972.38",
+          "Load_Timestamp": "2023-02-02 04:16:29"
+        },
+        {
+          "Record_ID": "CEL-0067894",
+          "Date": "01/2023",
+          "Year": "2023",
+          "Month": "1",
+          "Product_Family": "Chassis & Structural",
+          "Business_Unit": "Advanced Manufacturing",
+          "SKU_ID": "CSS-082",
+          "SKU_Description": "Heavy-Duty 70 mm Door Hinge Assembly",
+          "Customer_Name": "Vantara Auto",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "Latin America",
+          "Units_Sold": "13",
+          "Unit_Price_USD": "613.26",
+          "Revenue_USD": "7972.38",
+          "Load_Timestamp": "2023-02-02 04:16:29"
+        },
+        {
+          "Record_ID": "CEL-0091359",
+          "Date": "01/2023",
+          "Year": "2023",
+          "Month": "1",
+          "Product_Family": "Electrical Assemblies",
+          "Business_Unit": "Electronics & Controls",
+          "SKU_ID": "ELA-054",
+          "SKU_Description": "Heavy-Duty 70 mm Body Control Module",
+          "Customer_Name": "Crestline Manufacturing",
+          "Sales_Channel": "Direct OEM",
+          "Region": "Asia Pacific",
+          "Units_Sold": "47",
+          "Unit_Price_USD": "1705.31",
+          "Revenue_USD": "80149.57",
+          "Load_Timestamp": "2023-02-03 01:52:08"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train raw: duplicate keys whose Units_Sold differs (keys)",
+      "count": 732,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0193820",
+          "Date": "01/2026",
+          "Year": "2026",
+          "Month": "1",
+          "Product_Family": "Powertrain Components",
+          "Business_Unit": "Power & Drive Systems",
+          "SKU_ID": "PTC-037",
+          "SKU_Description": "Standard 25 mm High-Torque Output Shaft",
+          "Customer_Name": "Helios Auto Parts",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "Latin America",
+          "Units_Sold": "32",
+          "Unit_Price_USD": "847.5",
+          "Revenue_USD": "27120.0",
+          "Load_Timestamp": "2026-02-01 05:40:22"
+        },
+        {
+          "Record_ID": "CEL-0193820",
+          "Date": "01/2026",
+          "Year": "2026",
+          "Month": "1",
+          "Product_Family": "Powertrain Components",
+          "Business_Unit": "Power & Drive Systems",
+          "SKU_ID": "PTC-037",
+          "SKU_Description": "Standard 25 mm High-Torque Output Shaft",
+          "Customer_Name": "Helios Auto Parts",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "Latin America",
+          "Units_Sold": "47",
+          "Unit_Price_USD": "847.5",
+          "Revenue_USD": "39832.5",
+          "Load_Timestamp": "2026-02-12 05:40:22"
+        },
+        {
+          "Record_ID": "CEL-0115613",
+          "Date": "02/2025",
+          "Year": "2025",
+          "Month": "2",
+          "Product_Family": "Hydraulic Systems",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "HYD-026",
+          "SKU_Description": "Large 45 mm Actuator Piston Assembly",
+          "Customer_Name": "Quantum Drive Systems",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "Asia Pacific",
+          "Units_Sold": "42",
+          "Unit_Price_USD": "938.81",
+          "Revenue_USD": "39430.02",
+          "Load_Timestamp": "2025-03-02 04:52:08"
+        },
+        {
+          "Record_ID": "CEL-0115613",
+          "Date": "02/2025",
+          "Year": "2025",
+          "Month": "2",
+          "Product_Family": "Hydraulic Systems",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "HYD-026",
+          "SKU_Description": "Large 45 mm Actuator Piston Assembly",
+          "Customer_Name": "Quantum Drive Systems",
+          "Sales_Channel": "Tier-1 Distributor",
+          "Region": "Asia Pacific",
+          "Units_Sold": "35",
+          "Unit_Price_USD": "938.81",
+          "Revenue_USD": "32858.35",
+          "Load_Timestamp": "2025-03-16 04:52:08"
+        },
+        {
+          "Record_ID": "CEL-0042404",
+          "Date": "04-2019",
+          "Year": "2019",
+          "Month": "4",
+          "Product_Family": "Chassis & Structural",
+          "Business_Unit": "Advanced Manufacturing",
+          "SKU_ID": "CSS-018",
+          "SKU_Description": "Standard 25 mm Frame Cross-Member Assembly",
+          "Customer_Name": "Solaris Automotive",
+          "Sales_Channel": "Aftermarket",
+          "Region": "Latin America",
+          "Units_Sold": "60",
+          "Unit_Price_USD": "369.9",
+          "Revenue_USD": "22194.0",
+          "Load_Timestamp": "2019-05-03 02:57:22"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train after Record_ID dedupe: rows sharing (Date,SKU_ID,Region)",
+      "count": 4,
+      "note": "0 keys; 2 excess rows",
+      "samples": [
+        {
+          "Record_ID": "CEL-0224038",
+          "Date": "2023-03",
+          "Year": "2023",
+          "Month": "3",
+          "Product_Family": "Thermal Management",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "THM-028",
+          "SKU_Description": "Standard 25 mm Thermal Bypass Valve",
+          "Customer_Name": "Nexon Motor Group",
+          "Sales_Channel": "Direct OEM",
+          "Region": null,
+          "Units_Sold": "38",
+          "Unit_Price_USD": "634.31",
+          "Revenue_USD": "24103.78",
+          "Load_Timestamp": "2023-04-03 01:37:52"
+        },
+        {
+          "Record_ID": "CEL-0224226",
+          "Date": "2023-03",
+          "Year": "2023",
+          "Month": "3",
+          "Product_Family": "Thermal Management",
+          "Business_Unit": "Fluid Control Group",
+          "SKU_ID": "THM-028",
+          "SKU_Description": "Standard 25 mm Thermal Bypass Valve",
+          "Customer_Name": "Apex Tier One",
+          "Sales_Channel": "Direct OEM",
+          "Region": null,
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0",
+          "Revenue_USD": "0.0",
+          "Load_Timestamp": "2023-04-03 01:58:17"
+        },
+        {
+          "Record_ID": "CEL-0007505",
+          "Date": "2025-03",
+          "Year": "2025",
+          "Month": "3",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-017",
+          "SKU_Description": "Heavy-Duty 70 mm Brake Pad Set",
+          "Customer_Name": "Falcon Gulf Motors",
+          "Sales_Channel": "Direct OEM",
+          "Region": null,
+          "Units_Sold": "234",
+          "Unit_Price_USD": "638.13",
+          "Revenue_USD": "149322.42",
+          "Load_Timestamp": "2025-04-01 05:09:23"
+        },
+        {
+          "Record_ID": "CEL-0007693",
+          "Date": "2025-03",
+          "Year": "2025",
+          "Month": "3",
+          "Product_Family": "Brake & Safety Systems",
+          "Business_Unit": "Safety & Compliance",
+          "SKU_ID": "BSS-017",
+          "SKU_Description": "Heavy-Duty 70 mm Brake Pad Set",
+          "Customer_Name": "Solaris Automotive",
+          "Sales_Channel": "Direct OEM",
+          "Region": null,
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0",
+          "Revenue_USD": "0.0",
+          "Load_Timestamp": "2025-04-03 04:56:02"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train after Record_ID dedupe: duplicate keys whose Units_Sold differs (keys)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "test: rows sharing (Date,SKU_ID,Region)",
+      "count": 0,
+      "note": "0 keys; 0 excess rows",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: Date vs Year/Month mismatch (trust Date)",
+      "count": 276,
+      "note": "year mismatch=30, month mismatch=246, Date unparseable=0",
+      "samples": [
+        {
+          "Record_ID": "CEL-0045443",
+          "SKU_ID": "CSS-026",
+          "Region": "India",
+          "Date": "2019-01",
+          "Year": "2019",
+          "Month": "2"
+        },
+        {
+          "Record_ID": "CEL-0099411",
+          "SKU_ID": "ELA-078",
+          "Region": "Asia Pacific",
+          "Date": "2019-01",
+          "Year": "2019",
+          "Month": "2"
+        },
+        {
+          "Record_ID": "CEL-0112351",
+          "SKU_ID": "hyd-018",
+          "Region": "North America",
+          "Date": "2019-02",
+          "Year": "2019",
+          "Month": "3"
+        },
+        {
+          "Record_ID": "CEL-0233623",
+          "SKU_ID": "THM-048",
+          "Region": "Latin America",
+          "Date": "2019-02",
+          "Year": "2019",
+          "Month": "3"
+        },
+        {
+          "Record_ID": "CEL-0032570",
+          "SKU_ID": "BSS-080",
+          "Region": "Asia Pacific",
+          "Date": "2019-02",
+          "Year": "2019",
+          "Month": "3"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train: non-numeric Year or Month",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "test: Date vs Year/Month mismatch (trust Date)",
+      "count": 0,
+      "note": "year mismatch=0, month mismatch=0, Date unparseable=0",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "test: non-numeric Year or Month",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "macro_indicators: Date vs Year/Month mismatch (trust Date)",
+      "count": 0,
+      "note": "year mismatch=0, month mismatch=0, Date unparseable=0",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "macro_indicators: non-numeric Year or Month",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "B",
+      "check": "train: missing (SKU,Region,month) cells inside launch/EOL window",
+      "count": 57945,
+      "note": "grid 338,964 cells; 37,220 missing cells fall outside the window",
+      "samples": [
+        {
+          "Date": "2021-05",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "_launch": "2018-05-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2024-09",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "_launch": "2018-05-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2024-11",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "_launch": "2018-05-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2024-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Europe",
+          "_launch": "2018-05-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2021-02",
+          "SKU_ID": "BSS-001",
+          "Region": "Latin America",
+          "_launch": "2018-05-01T00:00:00.000",
+          "_eol": null
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "test: missing (SKU,Region,month) cells inside launch/EOL window",
+      "count": 9479,
+      "note": "grid 68,514 cells; 816 missing cells fall outside the window",
+      "samples": [
+        {
+          "Date": "2026-11",
+          "SKU_ID": "BSS-012",
+          "Region": "India",
+          "_launch": "2026-07-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2026-12",
+          "SKU_ID": "BSS-012",
+          "Region": "India",
+          "_launch": "2026-07-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2027-01",
+          "SKU_ID": "BSS-012",
+          "Region": "India",
+          "_launch": "2026-07-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2027-02",
+          "SKU_ID": "BSS-012",
+          "Region": "India",
+          "_launch": "2026-07-01T00:00:00.000",
+          "_eol": null
+        },
+        {
+          "Date": "2027-03",
+          "SKU_ID": "BSS-012",
+          "Region": "India",
+          "_launch": "2026-07-01T00:00:00.000",
+          "_eol": null
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train: explicit Units_Sold == 0 rows (true zero orders)",
+      "count": 35390,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2019-01",
+          "SKU_ID": "HYD-082",
+          "Region": "Asia Pacific",
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0"
+        },
+        {
+          "Date": "2019-01",
+          "SKU_ID": "ELA-041",
+          "Region": "Asia Pacific",
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0"
+        },
+        {
+          "Date": "2019-01",
+          "SKU_ID": "HYD-075",
+          "Region": "Latin America",
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0"
+        },
+        {
+          "Date": "2019-01",
+          "SKU_ID": "PTC-033",
+          "Region": "India",
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0"
+        },
+        {
+          "Date": "2019-01",
+          "SKU_ID": "PMP-053",
+          "Region": "Europe",
+          "Units_Sold": "0",
+          "Unit_Price_USD": "0.0"
+        }
+      ]
+    },
+    {
+      "section": "B",
+      "check": "train: zero-order rows outside launch/EOL window",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "Units_Sold: non-numeric tokens",
+      "count": 261,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0030551",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-076",
+          "Region": "Asia Pacific",
+          "Units_Sold": "9,600"
+        },
+        {
+          "Record_ID": "CEL-0131353",
+          "Date": "2019-01",
+          "SKU_ID": "HYD-065",
+          "Region": "Asia Pacific",
+          "Units_Sold": "-"
+        },
+        {
+          "Record_ID": "CEL-0135204",
+          "Date": "2019-01",
+          "SKU_ID": "HYD-075",
+          "Region": "Asia Pacific",
+          "Units_Sold": "-"
+        },
+        {
+          "Record_ID": "CEL-0087668",
+          "Date": "2019-02",
+          "SKU_ID": "ELA-044",
+          "Region": "Latin America",
+          "Units_Sold": "-"
+        },
+        {
+          "Record_ID": "CEL-0054346",
+          "Date": "2019-03",
+          "SKU_ID": "CSS-048",
+          "Region": "North America",
+          "Units_Sold": "-"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Units_Sold: blank",
+      "count": 3327,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0234056",
+          "Date": "2019-01",
+          "SKU_ID": "THM-049",
+          "Region": "Latin America",
+          "Units_Sold": null
+        },
+        {
+          "Record_ID": "CEL-0004847",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-010",
+          "Region": "Europe",
+          "Units_Sold": null
+        },
+        {
+          "Record_ID": "CEL-0050823",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-041",
+          "Region": "India",
+          "Units_Sold": null
+        },
+        {
+          "Record_ID": "CEL-0086701",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-042",
+          "Region": "Europe",
+          "Units_Sold": null
+        },
+        {
+          "Record_ID": "CEL-0020743",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-051",
+          "Region": "Asia Pacific",
+          "Units_Sold": null
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Units_Sold: negative values",
+      "count": 491,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0068562",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-084",
+          "Region": "North America",
+          "Units_Sold": "-35"
+        },
+        {
+          "Record_ID": "CEL-0047001",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-030",
+          "Region": "India",
+          "Units_Sold": "-59"
+        },
+        {
+          "Record_ID": "CEL-0161439",
+          "Date": "2019-01",
+          "SKU_ID": "PMP-050",
+          "Region": "North America",
+          "Units_Sold": "-79"
+        },
+        {
+          "Record_ID": "CEL-0235054",
+          "Date": "2019-01",
+          "SKU_ID": "THM-051",
+          "Region": "Europe ",
+          "Units_Sold": "-84"
+        },
+        {
+          "Record_ID": "CEL-0086795",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-042",
+          "Region": "Latin America",
+          "Units_Sold": "-44"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Units_Sold: extreme high outliers (> Q3+3*IQR = 204.00)",
+      "count": 4648,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0225748",
+          "Date": "2025-11",
+          "SKU_ID": "THM-032",
+          "Region": "Asia Pacific",
+          "Units_Sold": "10700"
+        },
+        {
+          "Record_ID": "CEL-0032506",
+          "Date": "2021-08",
+          "SKU_ID": "BSS-080",
+          "Region": "Latin America",
+          "Units_Sold": "10200"
+        },
+        {
+          "Record_ID": "CEL-0043810",
+          "Date": "Feb-2023",
+          "SKU_ID": "CSS-021",
+          "Region": "Latin America",
+          "Units_Sold": "10200"
+        },
+        {
+          "Record_ID": "CEL-0022603",
+          "Date": "2025-09",
+          "SKU_ID": "BSS-056",
+          "Region": "Latin America",
+          "Units_Sold": "9400"
+        },
+        {
+          "Record_ID": "CEL-0209535",
+          "Date": "2025-05",
+          "SKU_ID": "PTC-078",
+          "Region": "Latin America",
+          "Units_Sold": "9200"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Unit_Price_USD: non-numeric tokens",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "Unit_Price_USD: blank",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "Unit_Price_USD: negative values",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "Unit_Price_USD: extreme high outliers (> Q3+3*IQR = 2,896.07)",
+      "count": 2228,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0177277",
+          "Date": "2025-03",
+          "SKU_ID": "PTC-001",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "646712.0"
+        },
+        {
+          "Record_ID": "CEL-0177071",
+          "Date": "2023-09",
+          "SKU_ID": "PTC-001",
+          "Region": "North America",
+          "Unit_Price_USD": "587491.0"
+        },
+        {
+          "Record_ID": "CEL-0103788",
+          "Date": "2022-03",
+          "SKU_ID": "HYD-001",
+          "Region": "Latin America",
+          "Unit_Price_USD": "469738.0"
+        },
+        {
+          "Record_ID": "CEL-0141162",
+          "Date": "2026-01",
+          "SKU_ID": "PMP-001",
+          "Region": "North America",
+          "Unit_Price_USD": "376016.0"
+        },
+        {
+          "Record_ID": "CEL-0096418",
+          "Date": "2026-09",
+          "SKU_ID": "ELA-068",
+          "Region": "Latin America",
+          "Unit_Price_USD": "266890.0"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Revenue_USD: non-numeric tokens",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "Revenue_USD: blank",
+      "count": 380,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0117269",
+          "Date": "2023-03",
+          "SKU_ID": "HYD-030",
+          "Region": "Latin America",
+          "Revenue_USD": null
+        },
+        {
+          "Record_ID": "CEL-0003595",
+          "Date": "2023-03",
+          "SKU_ID": "BSS-007",
+          "Region": "Latin America",
+          "Revenue_USD": null
+        },
+        {
+          "Record_ID": "CEL-0108024",
+          "Date": "2023-03",
+          "SKU_ID": "HYD-009",
+          "Region": "Latin America",
+          "Revenue_USD": null
+        },
+        {
+          "Record_ID": "CEL-0223792",
+          "Date": "2023-03",
+          "SKU_ID": "THM-027",
+          "Region": "Latin America",
+          "Revenue_USD": null
+        },
+        {
+          "Record_ID": "CEL-0174319",
+          "Date": "2023-03",
+          "SKU_ID": "PMP-081",
+          "Region": "Latin America",
+          "Revenue_USD": null
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Revenue_USD: negative values",
+      "count": 491,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0068562",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-084",
+          "Region": "North America",
+          "Revenue_USD": "-7385.0"
+        },
+        {
+          "Record_ID": "CEL-0047001",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-030",
+          "Region": "India",
+          "Revenue_USD": "-21426.44"
+        },
+        {
+          "Record_ID": "CEL-0161439",
+          "Date": "2019-01",
+          "SKU_ID": "PMP-050",
+          "Region": "North America",
+          "Revenue_USD": "-38211.51"
+        },
+        {
+          "Record_ID": "CEL-0235054",
+          "Date": "2019-01",
+          "SKU_ID": "THM-051",
+          "Region": "Europe ",
+          "Revenue_USD": "-83185.2"
+        },
+        {
+          "Record_ID": "CEL-0086795",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-042",
+          "Region": "Latin America",
+          "Revenue_USD": "-69155.68"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Revenue_USD: extreme high outliers (> Q3+3*IQR = 154,463.32)",
+      "count": 4639,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0235014",
+          "Date": "2023-07",
+          "SKU_ID": "THM-051",
+          "Region": "Asia Pacific",
+          "Revenue_USD": "3337436.9"
+        },
+        {
+          "Record_ID": "CEL-0092461",
+          "Date": "2024-12",
+          "SKU_ID": "ELA-057",
+          "Region": "Europe",
+          "Revenue_USD": "3045873.6"
+        },
+        {
+          "Record_ID": "CEL-0172889",
+          "Date": "2023-05",
+          "SKU_ID": "PMP-078",
+          "Region": "Europe",
+          "Revenue_USD": "2660247.0"
+        },
+        {
+          "Record_ID": "CEL-0238068",
+          "Date": "2024-02",
+          "SKU_ID": "THM-061",
+          "Region": "Europe",
+          "Revenue_USD": "2504587.5"
+        },
+        {
+          "Record_ID": "CEL-0092446",
+          "Date": "2023-09",
+          "SKU_ID": "ELA-057",
+          "Region": "Europe",
+          "Revenue_USD": "2281316.4"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Units*Price vs Revenue: |diff| > 0.01",
+      "count": 1678,
+      "note": "of 240,978 checkable rows",
+      "samples": [
+        {
+          "Record_ID": "CEL-0136542",
+          "Date": "Jan 2019",
+          "SKU_ID": "HYD-078",
+          "Region": "Europe",
+          "Units_Sold": "153",
+          "Unit_Price_USD": "67308.0",
+          "Revenue_USD": "102981.24",
+          "_expected": 10298124.0,
+          "_diff": -10195142.76
+        },
+        {
+          "Record_ID": "CEL-0058508",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-059",
+          "Region": null,
+          "Units_Sold": "30",
+          "Unit_Price_USD": "256.4",
+          "Revenue_USD": "6792.0",
+          "_expected": 7692.0,
+          "_diff": -900.0
+        },
+        {
+          "Record_ID": "CEL-0094177",
+          "Date": "2019-01",
+          "SKU_ID": "ELA062",
+          "Region": "Asia Pacific",
+          "Units_Sold": "790",
+          "Unit_Price_USD": "846.81",
+          "Revenue_USD": "66897.99",
+          "_expected": 668979.9,
+          "_diff": -602081.91
+        },
+        {
+          "Record_ID": "CEL-0025988",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-064",
+          "Region": "India ",
+          "Units_Sold": "48",
+          "Unit_Price_USD": "26173.0",
+          "Revenue_USD": "12563.04",
+          "_expected": 1256304.0,
+          "_diff": -1243740.96
+        },
+        {
+          "Record_ID": "CEL-0075665",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-012",
+          "Region": "North America",
+          "Units_Sold": "190",
+          "Unit_Price_USD": "1935.22",
+          "Revenue_USD": "36769.18",
+          "_expected": 367691.8,
+          "_diff": -330922.62
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Units*Price vs Revenue: relative diff > 1%",
+      "count": 1550,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0136542",
+          "Date": "Jan 2019",
+          "SKU_ID": "HYD-078",
+          "Region": "Europe",
+          "Units_Sold": "153",
+          "Unit_Price_USD": "67308.0",
+          "Revenue_USD": "102981.24",
+          "_expected": 10298124.0,
+          "_diff": -10195142.76
+        },
+        {
+          "Record_ID": "CEL-0058508",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-059",
+          "Region": null,
+          "Units_Sold": "30",
+          "Unit_Price_USD": "256.4",
+          "Revenue_USD": "6792.0",
+          "_expected": 7692.0,
+          "_diff": -900.0
+        },
+        {
+          "Record_ID": "CEL-0094177",
+          "Date": "2019-01",
+          "SKU_ID": "ELA062",
+          "Region": "Asia Pacific",
+          "Units_Sold": "790",
+          "Unit_Price_USD": "846.81",
+          "Revenue_USD": "66897.99",
+          "_expected": 668979.9,
+          "_diff": -602081.91
+        },
+        {
+          "Record_ID": "CEL-0025988",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-064",
+          "Region": "India ",
+          "Units_Sold": "48",
+          "Unit_Price_USD": "26173.0",
+          "Revenue_USD": "12563.04",
+          "_expected": 1256304.0,
+          "_diff": -1243740.96
+        },
+        {
+          "Record_ID": "CEL-0075665",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-012",
+          "Region": "North America",
+          "Units_Sold": "190",
+          "Unit_Price_USD": "1935.22",
+          "Revenue_USD": "36769.18",
+          "_expected": 367691.8,
+          "_diff": -330922.62
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "Units*Price == 0 but Revenue != 0",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in ~0.01x",
+      "count": 664,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0136542",
+          "Date": "Jan 2019",
+          "SKU_ID": "HYD-078",
+          "Region": "Europe",
+          "Units_Sold": "153",
+          "Unit_Price_USD": "67308.0",
+          "Revenue_USD": "102981.24",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.01
+        },
+        {
+          "Record_ID": "CEL-0025988",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-064",
+          "Region": "India ",
+          "Units_Sold": "48",
+          "Unit_Price_USD": "26173.0",
+          "Revenue_USD": "12563.04",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.01
+        },
+        {
+          "Record_ID": "CEL-0037849",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-006",
+          "Region": "Latin America",
+          "Units_Sold": "180",
+          "Unit_Price_USD": "20146.0",
+          "Revenue_USD": "36262.8",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.01
+        },
+        {
+          "Record_ID": "CEL-0113646",
+          "Date": "2019-01",
+          "SKU_ID": "HYD-020",
+          "Region": "India",
+          "Units_Sold": "118",
+          "Unit_Price_USD": "68443.0",
+          "Revenue_USD": "80762.74",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.01
+        },
+        {
+          "Record_ID": "CEL-0013893",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-033",
+          "Region": "Europe ",
+          "Units_Sold": "85",
+          "Unit_Price_USD": "35946.0",
+          "Revenue_USD": "30554.1",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.01
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in ~0.1x",
+      "count": 277,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0094177",
+          "Date": "2019-01",
+          "SKU_ID": "ELA062",
+          "Region": "Asia Pacific",
+          "Units_Sold": "790",
+          "Unit_Price_USD": "846.81",
+          "Revenue_USD": "66897.99",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.1
+        },
+        {
+          "Record_ID": "CEL-0075665",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-012",
+          "Region": "North America",
+          "Units_Sold": "190",
+          "Unit_Price_USD": "1935.22",
+          "Revenue_USD": "36769.18",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.1
+        },
+        {
+          "Record_ID": "CEL-0243010",
+          "Date": "2019-02",
+          "SKU_ID": "THM-074",
+          "Region": "Latin America",
+          "Units_Sold": "400",
+          "Unit_Price_USD": "529.34",
+          "Revenue_USD": "21173.6",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.1
+        },
+        {
+          "Record_ID": "CEL-0026611",
+          "Date": "2019-02",
+          "SKU_ID": "BSS-066",
+          "Region": "Europe",
+          "Units_Sold": "750",
+          "Unit_Price_USD": "634.13",
+          "Revenue_USD": "47559.75",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.1
+        },
+        {
+          "Record_ID": "CEL-0016093",
+          "Date": "2019-05",
+          "SKU_ID": "BSS-039",
+          "Region": "North America",
+          "Units_Sold": "740",
+          "Unit_Price_USD": "749.02",
+          "Revenue_USD": "55427.48",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.1
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in ~10x",
+      "count": 425,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0033589",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-082",
+          "Region": "Europe",
+          "Units_Sold": "83",
+          "Unit_Price_USD": "309.58",
+          "Revenue_USD": "256951.4",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 10.0
+        },
+        {
+          "Record_ID": "CEL-0066791",
+          "Date": "2019-02",
+          "SKU_ID": "CSS-080",
+          "Region": "North America",
+          "Units_Sold": "79",
+          "Unit_Price_USD": "463.57",
+          "Revenue_USD": "366220.3",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 10.0
+        },
+        {
+          "Record_ID": "CEL-0231266",
+          "Date": "2019-03",
+          "SKU_ID": "THM-043",
+          "Region": "Latin America",
+          "Units_Sold": "115",
+          "Unit_Price_USD": "1019.16",
+          "Revenue_USD": "1172034.0",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 10.0
+        },
+        {
+          "Record_ID": "CEL-0243597",
+          "Date": "2019-03",
+          "SKU_ID": "THM-075",
+          "Region": "North America",
+          "Units_Sold": "84",
+          "Unit_Price_USD": "549.3",
+          "Revenue_USD": "461412.0",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 10.0
+        },
+        {
+          "Record_ID": "CEL-0119270",
+          "Date": "2019-03",
+          "SKU_ID": "HYD-036",
+          "Region": "North America",
+          "Units_Sold": "59",
+          "Unit_Price_USD": "388.73",
+          "Revenue_USD": "229350.7",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 10.0
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in ~12x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in 80-100x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in ~1000x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in 0.66-0.95x (FX-like)",
+      "count": 40,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0058508",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-059",
+          "Region": null,
+          "Units_Sold": "30",
+          "Unit_Price_USD": "256.4",
+          "Revenue_USD": "6792.0",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.883
+        },
+        {
+          "Record_ID": "CEL-0187672",
+          "Date": "2019-04",
+          "SKU_ID": "PTC_021",
+          "Region": "Europe",
+          "Units_Sold": "510",
+          "Unit_Price_USD": "344.53",
+          "Revenue_USD": "157710.3",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.8976
+        },
+        {
+          "Record_ID": "CEL-0186088",
+          "Date": "2019-04",
+          "SKU_ID": "PTC-018",
+          "Region": "Europe",
+          "Units_Sold": "55",
+          "Unit_Price_USD": "822.6",
+          "Revenue_USD": "42543.0",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.9403
+        },
+        {
+          "Record_ID": "CEL-0110622",
+          "Date": "2019-09",
+          "SKU_ID": "HYD-014",
+          "Region": "Latin America",
+          "Units_Sold": "30",
+          "Unit_Price_USD": "1272.05",
+          "Revenue_USD": "31861.5",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.8349
+        },
+        {
+          "Record_ID": "CEL-0040920",
+          "Date": "2019-10",
+          "SKU_ID": "CSS-015",
+          "Region": "India",
+          "Units_Sold": "67",
+          "Unit_Price_USD": "439.69",
+          "Revenue_USD": "24959.23",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.8472
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in 1.05-1.5x (FX-like)",
+      "count": 32,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0021313",
+          "Date": "2019-07",
+          "SKU_ID": "BSS-052",
+          "Region": "Asia Pacific",
+          "Units_Sold": "20",
+          "Unit_Price_USD": "518.23",
+          "Revenue_USD": "13064.6",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 1.2605
+        },
+        {
+          "Record_ID": "CEL-0185475",
+          "Date": "2020-01",
+          "SKU_ID": "PTC-017",
+          "Region": "North America",
+          "Units_Sold": "203",
+          "Unit_Price_USD": "447.12",
+          "Revenue_USD": "97065.36",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 1.0694
+        },
+        {
+          "Record_ID": "CEL-0229411",
+          "Date": "2020-02",
+          "SKU_ID": "THM-039",
+          "Region": "APAC",
+          "Units_Sold": "36",
+          "Unit_Price_USD": "285.71",
+          "Revenue_USD": "12085.56",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 1.175
+        },
+        {
+          "Record_ID": "CEL-0044057",
+          "Date": "2020-03",
+          "SKU_ID": "CSS-022",
+          "Region": "Latin America",
+          "Units_Sold": "34",
+          "Unit_Price_USD": "303.42",
+          "Revenue_USD": "13016.28",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 1.2617
+        },
+        {
+          "Record_ID": "CEL-0127303",
+          "Date": "2020-05",
+          "SKU_ID": "HYD-055",
+          "Region": "EUROPE",
+          "Units_Sold": "11",
+          "Unit_Price_USD": "1065.71",
+          "Revenue_USD": "17122.81",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 1.4606
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) in zero",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "mismatch with Revenue/(Units*Price) outside all named bins",
+      "count": 240,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0227757",
+          "Date": "2019-02",
+          "SKU_ID": "THM-036",
+          "Region": "Europe",
+          "Units_Sold": "68",
+          "Unit_Price_USD": "530.45",
+          "Revenue_USD": "36007.6",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.9983
+        },
+        {
+          "Record_ID": "CEL-0119117",
+          "Date": "2019-02",
+          "SKU_ID": "HYD-035",
+          "Region": "Asia Pacific",
+          "Units_Sold": "20",
+          "Unit_Price_USD": "1047.44",
+          "Revenue_USD": "2948.8",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.1408
+        },
+        {
+          "Record_ID": "CEL-0178977",
+          "Date": "2019-03",
+          "SKU_ID": "PTC-004",
+          "Region": "Latin America",
+          "Units_Sold": "16",
+          "Unit_Price_USD": "1136.02",
+          "Revenue_USD": "81176.32",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 4.466
+        },
+        {
+          "Record_ID": "CEL-0017112",
+          "Date": "2019-04",
+          "SKU_ID": "BSS-041",
+          "Region": "India",
+          "Units_Sold": "87",
+          "Unit_Price_USD": "388.03",
+          "Revenue_USD": "33578.61",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.9947
+        },
+        {
+          "Record_ID": "CEL-0165572",
+          "Date": "2019-04",
+          "SKU_ID": "PMP-059",
+          "Region": "Europe",
+          "Units_Sold": "76",
+          "Unit_Price_USD": "363.29",
+          "Revenue_USD": "27160.04",
+          "_expected": null,
+          "_diff": null,
+          "_ratio": 0.9837
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in ~0.01x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in ~0.1x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in ~10x",
+      "count": 8,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0076777",
+          "Date": "2021-07",
+          "SKU_ID": "ELA-014",
+          "Region": "India",
+          "Unit_Price_USD": "5788.9",
+          "_ratio": 10.0
+        },
+        {
+          "Record_ID": "CEL-0076778",
+          "Date": "2021-08",
+          "SKU_ID": "ELA-014",
+          "Region": "India",
+          "Unit_Price_USD": "5788.9",
+          "_ratio": 10.0
+        },
+        {
+          "Record_ID": "CEL-0076779",
+          "Date": "2021-09",
+          "SKU_ID": "ELA-014",
+          "Region": "India",
+          "Unit_Price_USD": "5788.9",
+          "_ratio": 10.0
+        },
+        {
+          "Record_ID": "CEL-0149358",
+          "Date": "2021-09",
+          "SKU_ID": "PMP-017",
+          "Region": "India",
+          "Unit_Price_USD": "4957.1",
+          "_ratio": 10.1678
+        },
+        {
+          "Record_ID": "CEL-0076780",
+          "Date": "2021-10",
+          "SKU_ID": "ELA-014",
+          "Region": "India",
+          "Unit_Price_USD": "5788.9",
+          "_ratio": 10.0
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in ~12x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in 80-100x",
+      "count": 377,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0136542",
+          "Date": "2019-01",
+          "SKU_ID": "HYD-078",
+          "Region": "Europe",
+          "Unit_Price_USD": "67308.0",
+          "_ratio": 85.0901
+        },
+        {
+          "Record_ID": "CEL-0025988",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-064",
+          "Region": "India",
+          "Unit_Price_USD": "26173.0",
+          "_ratio": 84.0684
+        },
+        {
+          "Record_ID": "CEL-0037849",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-006",
+          "Region": "Latin America",
+          "Unit_Price_USD": "20146.0",
+          "_ratio": 84.0678
+        },
+        {
+          "Record_ID": "CEL-0113646",
+          "Date": "2019-01",
+          "SKU_ID": "HYD-020",
+          "Region": "India",
+          "Unit_Price_USD": "68443.0",
+          "_ratio": 91.0183
+        },
+        {
+          "Record_ID": "CEL-0013893",
+          "Date": "2019-01",
+          "SKU_ID": "BSS-033",
+          "Region": "Europe",
+          "Unit_Price_USD": "35946.0",
+          "_ratio": 85.7327
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in ~1000x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in 0.66-0.95x (FX-like)",
+      "count": 78600,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0112726",
+          "Date": "2019-01",
+          "SKU_ID": "HYD-018",
+          "Region": "Latin America",
+          "Unit_Price_USD": "645.66",
+          "_ratio": 0.84
+        },
+        {
+          "Record_ID": "CEL-0088383",
+          "Date": "2019-01",
+          "SKU_ID": "ELA-046",
+          "Region": "North America",
+          "Unit_Price_USD": "1731.56",
+          "_ratio": 0.8431
+        },
+        {
+          "Record_ID": "CEL-0181333",
+          "Date": "2019-01",
+          "SKU_ID": "PTC-009",
+          "Region": "Europe",
+          "Unit_Price_USD": "1247.81",
+          "_ratio": 0.86
+        },
+        {
+          "Record_ID": "CEL-0122284",
+          "Date": "2019-01",
+          "SKU_ID": "HYD-042",
+          "Region": "India",
+          "Unit_Price_USD": "777.13",
+          "_ratio": 0.8443
+        },
+        {
+          "Record_ID": "CEL-0044195",
+          "Date": "2019-01",
+          "SKU_ID": "CSS-022",
+          "Region": "India",
+          "Unit_Price_USD": "297.92",
+          "_ratio": 0.845
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median price in 1.05-1.5x (FX-like)",
+      "count": 56914,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0217438",
+          "Date": "2022-01",
+          "SKU_ID": "THM-009",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "526.48",
+          "_ratio": 1.0741
+        },
+        {
+          "Record_ID": "CEL-0217342",
+          "Date": "2022-01",
+          "SKU_ID": "THM-009",
+          "Region": "Latin America",
+          "Unit_Price_USD": "526.48",
+          "_ratio": 1.0741
+        },
+        {
+          "Record_ID": "CEL-0149401",
+          "Date": "2022-01",
+          "SKU_ID": "PMP-017",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "521.92",
+          "_ratio": 1.0705
+        },
+        {
+          "Record_ID": "CEL-0149402",
+          "Date": "2022-02",
+          "SKU_ID": "PMP-017",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "521.92",
+          "_ratio": 1.0705
+        },
+        {
+          "Record_ID": "CEL-0217439",
+          "Date": "2022-02",
+          "SKU_ID": "THM-009",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "526.48",
+          "_ratio": 1.0741
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "row price / SKU median outside 0.66-1.5 and not in named bins",
+      "count": 614,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0027886",
+          "Date": "2020-05",
+          "SKU_ID": "BSS-069",
+          "Region": "India",
+          "Unit_Price_USD": "37442.0",
+          "_ratio": 79.9001
+        },
+        {
+          "Record_ID": "CEL-0003481",
+          "Date": "2021-07",
+          "SKU_ID": "BSS-007",
+          "Region": "India",
+          "Unit_Price_USD": "1334.8",
+          "_ratio": 8.9004
+        },
+        {
+          "Record_ID": "CEL-0083375",
+          "Date": "2021-07",
+          "SKU_ID": "ELA-034",
+          "Region": "India",
+          "Unit_Price_USD": "22327.0",
+          "_ratio": 8.6736
+        },
+        {
+          "Record_ID": "CEL-0165411",
+          "Date": "2021-07",
+          "SKU_ID": "PMP-059",
+          "Region": "India",
+          "Unit_Price_USD": "3783.2",
+          "_ratio": 8.699
+        },
+        {
+          "Record_ID": "CEL-0127411",
+          "Date": "2021-07",
+          "SKU_ID": "HYD-055",
+          "Region": "India",
+          "Unit_Price_USD": "10839.9",
+          "_ratio": 8.7345
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "SKU-month rows with different prices across regions",
+      "count": 7338,
+      "note": "1485 SKU-month groups",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000225",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "656.75"
+        },
+        {
+          "Record_ID": "CEL-0000131",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Europe",
+          "Unit_Price_USD": "584.51"
+        },
+        {
+          "Record_ID": "CEL-0000319",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "India",
+          "Unit_Price_USD": "656.75"
+        },
+        {
+          "Record_ID": "CEL-0000413",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Latin America",
+          "Unit_Price_USD": "656.75"
+        },
+        {
+          "Record_ID": "CEL-0000471",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Middle East & Africa",
+          "Unit_Price_USD": "656.75"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in ~0.01x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in ~0.1x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in ~10x",
+      "count": 1671,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0003481",
+          "Date": "2021-07",
+          "SKU_ID": "BSS-007",
+          "Region": "India",
+          "Unit_Price_USD": "1334.8"
+        },
+        {
+          "Record_ID": "CEL-0003199",
+          "Date": "2021-07",
+          "SKU_ID": "BSS-007",
+          "Region": "North America",
+          "Unit_Price_USD": "0.0"
+        },
+        {
+          "Record_ID": "CEL-0003293",
+          "Date": "2021-07",
+          "SKU_ID": "BSS-007",
+          "Region": "Europe",
+          "Unit_Price_USD": "133.48"
+        },
+        {
+          "Record_ID": "CEL-0003387",
+          "Date": "2021-07",
+          "SKU_ID": "BSS-007",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "133.48"
+        },
+        {
+          "Record_ID": "CEL-0003575",
+          "Date": "2021-07",
+          "SKU_ID": "BSS-007",
+          "Region": "Latin America",
+          "Unit_Price_USD": "0.0"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in ~12x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in 80-100x",
+      "count": 2868,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000533",
+          "Date": "2019-05",
+          "SKU_ID": "BSS-002",
+          "Region": "North America",
+          "Unit_Price_USD": "152.22"
+        },
+        {
+          "Record_ID": "CEL-0000815",
+          "Date": "2019-05",
+          "SKU_ID": "BSS-002",
+          "Region": "India",
+          "Unit_Price_USD": "152.22"
+        },
+        {
+          "Record_ID": "CEL-0000627",
+          "Date": "2019-05",
+          "SKU_ID": "BSS-002",
+          "Region": "Europe",
+          "Unit_Price_USD": "15222.0"
+        },
+        {
+          "Record_ID": "CEL-0000721",
+          "Date": "2019-05",
+          "SKU_ID": "BSS-002",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "152.22"
+        },
+        {
+          "Record_ID": "CEL-0000909",
+          "Date": "2019-05",
+          "SKU_ID": "BSS-002",
+          "Region": "Latin America",
+          "Unit_Price_USD": "152.22"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in ~1000x",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in 0.66-0.95x (FX-like)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "C",
+      "check": "cross-region price ratio (max/min per SKU-month) in 1.05-1.5x (FX-like)",
+      "count": 2586,
+      "note": "",
+      "samples": [
+        {
+          "Record_ID": "CEL-0000131",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Europe",
+          "Unit_Price_USD": "584.51"
+        },
+        {
+          "Record_ID": "CEL-0000413",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Latin America",
+          "Unit_Price_USD": "656.75"
+        },
+        {
+          "Record_ID": "CEL-0000319",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "India",
+          "Unit_Price_USD": "656.75"
+        },
+        {
+          "Record_ID": "CEL-0000037",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "North America",
+          "Unit_Price_USD": "656.75"
+        },
+        {
+          "Record_ID": "CEL-0000225",
+          "Date": "2022-01",
+          "SKU_ID": "BSS-001",
+          "Region": "Asia Pacific",
+          "Unit_Price_USD": "656.75"
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "SKU-Year groups with more than one price (any region, any month)",
+      "count": 1089,
+      "note": "",
+      "samples": [
+        {
+          "SKU_ID": "BSS-001",
+          "Year": 2022,
+          "distinct_prices": 3
+        },
+        {
+          "SKU_ID": "BSS-002",
+          "Year": 2019,
+          "distinct_prices": 2
+        },
+        {
+          "SKU_ID": "BSS-002",
+          "Year": 2022,
+          "distinct_prices": 2
+        },
+        {
+          "SKU_ID": "BSS-003",
+          "Year": 2022,
+          "distinct_prices": 2
+        },
+        {
+          "SKU_ID": "BSS-003",
+          "Year": 2025,
+          "distinct_prices": 2
+        }
+      ]
+    },
+    {
+      "section": "C",
+      "check": "SKU price changes in a month other than January",
+      "count": 622,
+      "note": "4,387 price changes in total; 3,765 in January",
+      "samples": [
+        {
+          "SKU_ID": "BSS-001",
+          "_d": "2022-07-01T00:00:00.000",
+          "_prev": 656.75,
+          "_p": 696.16,
+          "_mo": 7
+        },
+        {
+          "SKU_ID": "BSS-002",
+          "_d": "2022-07-01T00:00:00.000",
+          "_prev": 166.9,
+          "_p": 176.91,
+          "_mo": 7
+        },
+        {
+          "SKU_ID": "BSS-003",
+          "_d": "2022-07-01T00:00:00.000",
+          "_prev": 187.48,
+          "_p": 198.73,
+          "_mo": 7
+        },
+        {
+          "SKU_ID": "BSS-004",
+          "_d": "2022-07-01T00:00:00.000",
+          "_prev": 398.4,
+          "_p": 422.3,
+          "_mo": 7
+        },
+        {
+          "SKU_ID": "BSS-005",
+          "_d": "2022-07-01T00:00:00.000",
+          "_prev": 408.68,
+          "_p": 433.2,
+          "_mo": 7
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "test rows whose SKU has zero history in train",
+      "count": 117,
+      "note": "3 distinct SKUs",
+      "samples": [
+        {
+          "Date": "2027-06",
+          "SKU_ID": "PMP-020",
+          "Region": "India",
+          "Product_Family": "Precision Machined Parts",
+          "Customer_Name": "Vantara Auto"
+        },
+        {
+          "Date": "2027-07",
+          "SKU_ID": "PMP-020",
+          "Region": "India",
+          "Product_Family": "Precision Machined Parts",
+          "Customer_Name": "Vantara Auto"
+        },
+        {
+          "Date": "2027-08",
+          "SKU_ID": "PMP-020",
+          "Region": "India",
+          "Product_Family": "Precision Machined Parts",
+          "Customer_Name": "Vantara Auto"
+        },
+        {
+          "Date": "2027-09",
+          "SKU_ID": "PMP-020",
+          "Region": "India",
+          "Product_Family": "Precision Machined Parts",
+          "Customer_Name": "Vantara Auto"
+        },
+        {
+          "Date": "2027-10",
+          "SKU_ID": "PMP-020",
+          "Region": "India",
+          "Product_Family": "Precision Machined Parts",
+          "Customer_Name": "Vantara Auto"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "zero-history test SKUs with Replaces_SKU filled",
+      "count": 3,
+      "note": "of 3 zero-history SKUs in sku_master",
+      "samples": [
+        {
+          "SKU_ID": "PMP-020",
+          "Launch_Date": "2027-06",
+          "Replaces_SKU": "PMP-003",
+          "Lifecycle_Status": "Planned Launch",
+          "SKU_Description": "Industrial 100 mm Precision Rotor Shaft Gen-2"
+        },
+        {
+          "SKU_ID": "PTC-029",
+          "Launch_Date": "2027-03",
+          "Replaces_SKU": "PTC-005",
+          "Lifecycle_Status": "Planned Launch",
+          "SKU_Description": "Industrial 100 mm E-Drive Output Gear"
+        },
+        {
+          "SKU_ID": "THM-012",
+          "Launch_Date": "2027-10",
+          "Replaces_SKU": "THM-001",
+          "Lifecycle_Status": "Planned Launch",
+          "SKU_Description": "Standard 25 mm Integrated Thermal Module"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "zero-history test SKUs with NO Replaces_SKU",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "zero-history test SKUs whose Replaces_SKU has train history",
+      "count": 3,
+      "note": "",
+      "samples": [
+        {
+          "SKU_ID": "PMP-020",
+          "Replaces_SKU": "PMP-003",
+          "Launch_Date": "2027-06"
+        },
+        {
+          "SKU_ID": "PTC-029",
+          "Replaces_SKU": "PTC-005",
+          "Launch_Date": "2027-03"
+        },
+        {
+          "SKU_ID": "THM-012",
+          "Replaces_SKU": "THM-001",
+          "Launch_Date": "2027-10"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "test raw SKU_ID labels not in sku_master (before canonicalisation)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "train raw SKU_ID labels not in sku_master (before canonicalisation)",
+      "count": 1645,
+      "note": "",
+      "samples": [
+        {
+          "SKU_ID": "BSS-10"
+        },
+        {
+          "SKU_ID": "BSS-11"
+        },
+        {
+          "SKU_ID": "BSS-14"
+        },
+        {
+          "SKU_ID": "BSS-15"
+        },
+        {
+          "SKU_ID": "BSS-17"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "inventory SKUs not in sku_master",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory SKUs not in train",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "sku_master SKUs with no train rows",
+      "count": 3,
+      "note": "",
+      "samples": [
+        {
+          "SKU_ID": "PMP-020"
+        },
+        {
+          "SKU_ID": "PTC-029"
+        },
+        {
+          "SKU_ID": "THM-012"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "sku_master SKUs with no train or test rows",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "sku_master: Replaces_SKU not found in sku_master",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "SKU_ID maps to more than one Product_Family (train/test/master)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "SKU_ID maps to more than one Business_Unit (train/test/master)",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "SKU_ID": "PMP-004",
+          "source": "sku_master",
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Power & Drive Systems"
+        },
+        {
+          "SKU_ID": "PMP-004",
+          "source": "test",
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing"
+        },
+        {
+          "SKU_ID": "PMP-004",
+          "source": "test",
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing"
+        },
+        {
+          "SKU_ID": "PMP-004",
+          "source": "test",
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing"
+        },
+        {
+          "SKU_ID": "PMP-004",
+          "source": "test",
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "Product_Family maps to more than one Business_Unit",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing",
+          "source": "sku_master",
+          "SKU_ID": "PMP-001"
+        },
+        {
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing",
+          "source": "sku_master",
+          "SKU_ID": "PMP-002"
+        },
+        {
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing",
+          "source": "sku_master",
+          "SKU_ID": "PMP-003"
+        },
+        {
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Power & Drive Systems",
+          "source": "sku_master",
+          "SKU_ID": "PMP-004"
+        },
+        {
+          "Product_Family": "Precision Machined Parts",
+          "Business_Unit": "Advanced Manufacturing",
+          "source": "sku_master",
+          "SKU_ID": "PMP-005"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "train sales (Units_Sold>0) before Launch_Date",
+      "count": 15,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2025-02",
+          "SKU_ID": "BSS-018",
+          "Region": "North America",
+          "Units_Sold": "16",
+          "Launch_Date": "2025-06",
+          "EOL_Date": null,
+          "Lifecycle_Status": "Active"
+        },
+        {
+          "Date": "2025-02",
+          "SKU_ID": "BSS-018",
+          "Region": "Asia Pacific",
+          "Units_Sold": "10",
+          "Launch_Date": "2025-06",
+          "EOL_Date": null,
+          "Lifecycle_Status": "Active"
+        },
+        {
+          "Date": "2025-02",
+          "SKU_ID": "BSS-018",
+          "Region": "Latin America",
+          "Units_Sold": "14",
+          "Launch_Date": "2025-06",
+          "EOL_Date": null,
+          "Lifecycle_Status": "Active"
+        },
+        {
+          "Date": "2025-02",
+          "SKU_ID": "BSS-018",
+          "Region": "Middle East & Africa",
+          "Units_Sold": "7",
+          "Launch_Date": "2025-06",
+          "EOL_Date": null,
+          "Lifecycle_Status": "Active"
+        },
+        {
+          "Date": "2025-03",
+          "SKU_ID": "BSS-018",
+          "Region": "North America",
+          "Units_Sold": "20",
+          "Launch_Date": "2025-06",
+          "EOL_Date": null,
+          "Lifecycle_Status": "Active"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "train sales (Units_Sold>0) after EOL_Date",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "test rows before Launch_Date",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "test rows after EOL_Date",
+      "count": 156,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2027-09",
+          "SKU_ID": "PMP-003",
+          "Region": "North America",
+          "EOL_Date": "2027-08",
+          "Lifecycle_Status": "EOL Announced"
+        },
+        {
+          "Date": "2027-10",
+          "SKU_ID": "PMP-003",
+          "Region": "North America",
+          "EOL_Date": "2027-08",
+          "Lifecycle_Status": "EOL Announced"
+        },
+        {
+          "Date": "2027-11",
+          "SKU_ID": "PMP-003",
+          "Region": "North America",
+          "EOL_Date": "2027-08",
+          "Lifecycle_Status": "EOL Announced"
+        },
+        {
+          "Date": "2027-12",
+          "SKU_ID": "PMP-003",
+          "Region": "North America",
+          "EOL_Date": "2027-08",
+          "Lifecycle_Status": "EOL Announced"
+        },
+        {
+          "Date": "2028-01",
+          "SKU_ID": "PMP-003",
+          "Region": "North America",
+          "EOL_Date": "2027-08",
+          "Lifecycle_Status": "EOL Announced"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "Discontinued / EOL Announced SKUs with no EOL_Date",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "Planned Launch SKUs whose Launch_Date is on/before 2026-10",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "Active SKUs whose EOL_Date is on/before 2026-10",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory Requested_Units: non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory Carried_In_Units: non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory Shipped_Units: non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory Backordered_Units: non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory Lost_Units: non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory: Requested+Carried_In-Shipped-Backordered != Lost_Units",
+      "count": 0,
+      "note": "of 5,830 checkable rows",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory: duplicate (Date,SKU_ID,Region) rows",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "inventory rows with no train row for (Date,SKU_ID,Region)",
+      "count": 41,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2020-06",
+          "SKU_ID": "THM-050",
+          "Region": "Europe",
+          "_shipped": 11
+        },
+        {
+          "Date": "2021-01",
+          "SKU_ID": "BSS-070",
+          "Region": "Europe",
+          "_shipped": 8
+        },
+        {
+          "Date": "2021-03",
+          "SKU_ID": "ELA-003",
+          "Region": "India",
+          "_shipped": 95
+        },
+        {
+          "Date": "2021-03",
+          "SKU_ID": "ELA-037",
+          "Region": "North America",
+          "_shipped": 24
+        },
+        {
+          "Date": "2021-04",
+          "SKU_ID": "ELA-031",
+          "Region": "Asia Pacific",
+          "_shipped": 46
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "matched rows: Shipped_Units != train Units_Sold",
+      "count": 152,
+      "note": "5,637 equal of 5,789 matched; train key duplicates dropped=3",
+      "samples": [
+        {
+          "Date": "2019-12",
+          "SKU_ID": "PTC-023",
+          "Region": "Latin America",
+          "_shipped": 0,
+          "_units": null
+        },
+        {
+          "Date": "2020-02",
+          "SKU_ID": "CSS-007",
+          "Region": "North America",
+          "_shipped": 29,
+          "_units": null
+        },
+        {
+          "Date": "2020-04",
+          "SKU_ID": "CSS-001",
+          "Region": "Asia Pacific",
+          "_shipped": 17,
+          "_units": null
+        },
+        {
+          "Date": "2020-08",
+          "SKU_ID": "THM-043",
+          "Region": "Europe",
+          "_shipped": 12,
+          "_units": -12.0
+        },
+        {
+          "Date": "2021-03",
+          "SKU_ID": "ELA-001",
+          "Region": "Europe",
+          "_shipped": 10,
+          "_units": -10.0
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro ISM_Manufacturing_PMI: null or non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro Auto_Production_YoY_Pct: null or non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro Vehicle_Inventory_Days: null or non-numeric",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2019-07",
+          "Vehicle_Inventory_Days": null
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Raw_Material_Cost_Index: null or non-numeric",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro New_Vehicle_Orders_Index: null or non-numeric",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2023-08",
+          "New_Vehicle_Orders_Index": null
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Industrial_Util_Rate_Pct: null or non-numeric",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2021-02",
+          "Industrial_Util_Rate_Pct": null
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Fuel_Price_Index: null or non-numeric",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2020-09",
+          "Fuel_Price_Index": null
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro EV_Adoption_Index: null or non-numeric",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2024-11",
+          "EV_Adoption_Index": null
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro ISM_Manufacturing_PMI: impossible value (outside 0-100)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro Industrial_Util_Rate_Pct: impossible value (outside 0-100)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro Vehicle_Inventory_Days: impossible value (negative)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro Raw_Material_Cost_Index: impossible value (zero or negative)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro New_Vehicle_Orders_Index: impossible value (negative)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro Fuel_Price_Index: impossible value (zero or negative)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro EV_Adoption_Index: impossible value (negative)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro ISM_Manufacturing_PMI: month-over-month spike (|robust z| > 5)",
+      "count": 6,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2023-05",
+          "ISM_Manufacturing_PMI": "4.79",
+          "_z": -57.08
+        },
+        {
+          "Date": "2023-06",
+          "ISM_Manufacturing_PMI": "46.1",
+          "_z": 55.86
+        },
+        {
+          "Date": "2020-07",
+          "ISM_Manufacturing_PMI": "53.6",
+          "_z": 9.04
+        },
+        {
+          "Date": "2020-03",
+          "ISM_Manufacturing_PMI": "45.4",
+          "_z": -7.55
+        },
+        {
+          "Date": "2020-04",
+          "ISM_Manufacturing_PMI": "41.1",
+          "_z": -5.67
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Auto_Production_YoY_Pct: month-over-month spike (|robust z| > 5)",
+      "count": 24,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2021-07",
+          "Auto_Production_YoY_Pct": "-8.8",
+          "_z": -40.47
+        },
+        {
+          "Date": "2021-06",
+          "Auto_Production_YoY_Pct": "15.2",
+          "_z": -36.59
+        },
+        {
+          "Date": "2020-04",
+          "Auto_Production_YoY_Pct": "-45.4",
+          "_z": -31.7
+        },
+        {
+          "Date": "2020-03",
+          "Auto_Production_YoY_Pct": "-26.6",
+          "_z": -28.5
+        },
+        {
+          "Date": "2020-06",
+          "Auto_Production_YoY_Pct": "-21.6",
+          "_z": 24.96
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Vehicle_Inventory_Days: month-over-month spike (|robust z| > 5)",
+      "count": 2,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2020-04",
+          "Vehicle_Inventory_Days": "71.8",
+          "_z": -7.93
+        },
+        {
+          "Date": "2020-05",
+          "Vehicle_Inventory_Days": "59.6",
+          "_z": -6.97
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Raw_Material_Cost_Index: month-over-month spike (|robust z| > 5)",
+      "count": 2,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2022-01",
+          "Raw_Material_Cost_Index": "123.6",
+          "_z": -11.51
+        },
+        {
+          "Date": "2021-02",
+          "Raw_Material_Cost_Index": "114.2",
+          "_z": 5.53
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro New_Vehicle_Orders_Index: month-over-month spike (|robust z| > 5)",
+      "count": 5,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2020-03",
+          "New_Vehicle_Orders_Index": "76.2",
+          "_z": -13.12
+        },
+        {
+          "Date": "2020-04",
+          "New_Vehicle_Orders_Index": "60.1",
+          "_z": -12.07
+        },
+        {
+          "Date": "2020-06",
+          "New_Vehicle_Orders_Index": "79.6",
+          "_z": 7.34
+        },
+        {
+          "Date": "2020-05",
+          "New_Vehicle_Orders_Index": "69.8",
+          "_z": 7.27
+        },
+        {
+          "Date": "2020-10",
+          "New_Vehicle_Orders_Index": "103.9",
+          "_z": 6.0
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Industrial_Util_Rate_Pct: month-over-month spike (|robust z| > 5)",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2020-04",
+          "Industrial_Util_Rate_Pct": "64.9",
+          "_z": -17.54
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro Fuel_Price_Index: month-over-month spike (|robust z| > 5)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro EV_Adoption_Index: month-over-month spike (|robust z| > 5)",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro: months missing from 2019-01..2028-05",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "macro: rows sharing a month",
+      "count": 2,
+      "note": "",
+      "samples": [
+        {
+          "Date": "2022-06",
+          "Year": "2022",
+          "Month": "6",
+          "ISM_Manufacturing_PMI": "52.7"
+        },
+        {
+          "Date": "2022-06",
+          "Year": "2022",
+          "Month": "6",
+          "ISM_Manufacturing_PMI": "53.9"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "macro: rows outside 2019-01..2028-05",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "events: open-ended (blank End_Date)",
+      "count": 1,
+      "note": "",
+      "samples": [
+        {
+          "Event_ID": "EV-052",
+          "Start_Date": "2025-09",
+          "End_Date": null,
+          "Scope_Type": "Customer",
+          "Scope_Value": "Helios Auto Parts | India",
+          "Event_Type": "Customer Event"
+        }
+      ]
+    },
+    {
+      "section": "D",
+      "check": "events: End_Date before Start_Date",
+      "count": 0,
+      "note": "",
+      "samples": []
+    },
+    {
+      "section": "D",
+      "check": "events overlapping the test window 2026-11..2028-05",
+      "count": 10,
+      "note": "all IDs in JSON all_rows",
+      "samples": [
+        {
+          "Event_ID": "EV-052",
+          "Start_Date": "2025-09",
+          "End_Date": null,
+          "Scope_Type": "Customer",
+          "Scope_Value": "Helios Auto Parts | India",
+          "Event_Type": "Customer Event"
+        },
+        {
+          "Event_ID": "EV-059",
+          "Start_Date": "2027-01",
+          "End_Date": "2027-01",
+          "Scope_Type": "Global",
+          "Scope_Value": "All",
+          "Event_Type": "Price Change"
+        },
+        {
+          "Event_ID": "EV-060",
+          "Start_Date": "2027-02-06",
+          "End_Date": "2027-02-15",
+          "Scope_Type": "Region",
+          "Scope_Value": "Asia Pacific",
+          "Event_Type": "Holiday"
+        },
+        {
+          "Event_ID": "EV-061",
+          "Start_Date": "2027-02-08",
+          "End_Date": "2027-03-09",
+          "Scope_Type": "Region",
+          "Scope_Value": "Middle East & Africa",
+          "Event_Type": "Holiday"
+        },
+        {
+          "Event_ID": "EV-062",
+          "Start_Date": "2027-07",
+          "End_Date": "2027-08",
+          "Scope_Type": "Customer",
+          "Scope_Value": "Orion Driveline | North America",
+          "Event_Type": "Customer Event"
+        }
+      ],
+      "all_rows": [
+        "EV-052",
+        "EV-059",
+        "EV-060",
+        "EV-061",
+        "EV-062",
+        "EV-063",
+        "EV-064",
+        "EV-065",
+        "EV-066",
+        "EV-067"
+      ]
+    },
+    {
+      "section": "D",
+      "check": "sample_submission keys not found in test.csv",
+      "count": 0,
+      "note": "",
+      "samples": []
+    }
+  ]
+}

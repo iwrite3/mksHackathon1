@@ -1,0 +1,221 @@
+raw,rows,method,canonical,closest,similarity,second_similarity,ambiguous,highlight
+Vantara Auto,26349,exact,Vantara Auto,Vantara Auto,1.0,0.0,False,False
+Helios Auto Parts,25905,exact,Helios Auto Parts,Helios Auto Parts,1.0,0.0,False,False
+Orion Driveline,24872,exact,Orion Driveline,Orion Driveline,1.0,0.0,False,False
+Quantum Drive Systems,24033,exact,Quantum Drive Systems,Quantum Drive Systems,1.0,0.0,False,False
+Meridian Assembly,23706,exact,Meridian Assembly,Meridian Assembly,1.0,0.0,False,False
+Apex Tier One,23225,exact,Apex Tier One,Apex Tier One,1.0,0.0,False,False
+Solaris Automotive,22930,exact,Solaris Automotive,Solaris Automotive,1.0,0.0,False,False
+Nexon Motor Group,21376,exact,Nexon Motor Group,Nexon Motor Group,1.0,0.0,False,False
+Crestline Manufacturing,21333,exact,Crestline Manufacturing,Crestline Manufacturing,1.0,0.0,False,False
+Atlas Mideast Components,9848,exact,Atlas Mideast Components,Atlas Mideast Components,1.0,0.0,False,False
+Falcon Gulf Motors,9458,exact,Falcon Gulf Motors,Falcon Gulf Motors,1.0,0.0,False,False
+Kestrel Mobility,9076,exact,Kestrel Mobility,Kestrel Mobility,1.0,0.0,False,False
+Apex Tier One Inc.,72,normalized (Inc./punctuation/missing space),Apex Tier One,Apex Tier One,1.0,0.0,False,False
+Vantara Auto Inc.,72,normalized (Inc./punctuation/missing space),Vantara Auto,Vantara Auto,1.0,0.0,False,False
+HELIOS AUTO PARTS,69,case/spacing,Helios Auto Parts,Helios Auto Parts,1.0,0.0,False,False
+Helios Auto Parts Inc.,68,normalized (Inc./punctuation/missing space),Helios Auto Parts,Helios Auto Parts,1.0,0.0,False,False
+Nexon Motor Group Inc.,68,normalized (Inc./punctuation/missing space),Nexon Motor Group,Nexon Motor Group,1.0,0.0,False,False
+Apex  Tier One,66,case/spacing,Apex Tier One,Apex Tier One,1.0,0.0,False,False
+Helios  Auto Parts,66,case/spacing,Helios Auto Parts,Helios Auto Parts,1.0,0.0,False,False
+Quantum  Drive Systems,66,case/spacing,Quantum Drive Systems,Quantum Drive Systems,1.0,0.0,False,False
+Meridian Assembly Inc.,66,normalized (Inc./punctuation/missing space),Meridian Assembly,Meridian Assembly,1.0,0.0,False,False
+Vantara  Auto,63,case/spacing,Vantara Auto,Vantara Auto,1.0,0.0,False,False
+Quantum Drive Systems Inc.,63,normalized (Inc./punctuation/missing space),Quantum Drive Systems,Quantum Drive Systems,1.0,0.0,False,False
+VANTARA AUTO,62,case/spacing,Vantara Auto,Vantara Auto,1.0,0.0,False,False
+MERIDIAN ASSEMBLY,62,case/spacing,Meridian Assembly,Meridian Assembly,1.0,0.0,False,False
+Orion  Driveline,62,case/spacing,Orion Driveline,Orion Driveline,1.0,0.0,False,False
+ORION DRIVELINE,62,case/spacing,Orion Driveline,Orion Driveline,1.0,0.0,False,False
+SOLARIS AUTOMOTIVE,59,case/spacing,Solaris Automotive,Solaris Automotive,1.0,0.0,False,False
+CRESTLINE MANUFACTURING,59,case/spacing,Crestline Manufacturing,Crestline Manufacturing,1.0,0.0,False,False
+Meridian  Assembly,57,case/spacing,Meridian Assembly,Meridian Assembly,1.0,0.0,False,False
+NEXON MOTOR GROUP,56,case/spacing,Nexon Motor Group,Nexon Motor Group,1.0,0.0,False,False
+Crestline  Manufacturing,54,case/spacing,Crestline Manufacturing,Crestline Manufacturing,1.0,0.0,False,False
+Solaris Automotive Inc.,53,normalized (Inc./punctuation/missing space),Solaris Automotive,Solaris Automotive,1.0,0.0,False,False
+Nexon  Motor Group,51,case/spacing,Nexon Motor Group,Nexon Motor Group,1.0,0.0,False,False
+Solaris  Automotive,50,case/spacing,Solaris Automotive,Solaris Automotive,1.0,0.0,False,False
+APEX TIER ONE,50,case/spacing,Apex Tier One,Apex Tier One,1.0,0.0,False,False
+Orion Driveline Inc.,48,normalized (Inc./punctuation/missing space),Orion Driveline,Orion Driveline,1.0,0.0,False,False
+Crestline Manufacturing Inc.,48,normalized (Inc./punctuation/missing space),Crestline Manufacturing,Crestline Manufacturing,1.0,0.0,False,False
+QUANTUM DRIVE SYSTEMS,47,case/spacing,Quantum Drive Systems,Quantum Drive Systems,1.0,0.0,False,False
+Atlas  Mideast Components,29,case/spacing,Atlas Mideast Components,Atlas Mideast Components,1.0,0.0,False,False
+Falcon  Gulf Motors,28,case/spacing,Falcon Gulf Motors,Falcon Gulf Motors,1.0,0.0,False,False
+FALCON GULF MOTORS,28,case/spacing,Falcon Gulf Motors,Falcon Gulf Motors,1.0,0.0,False,False
+KESTREL MOBILITY,27,case/spacing,Kestrel Mobility,Kestrel Mobility,1.0,0.0,False,False
+Atlas Mideast Components Inc.,24,normalized (Inc./punctuation/missing space),Atlas Mideast Components,Atlas Mideast Components,1.0,0.0,False,False
+ATLAS MIDEAST COMPONENTS,23,case/spacing,Atlas Mideast Components,Atlas Mideast Components,1.0,0.0,False,False
+Falcon Gulf Motors Inc.,22,normalized (Inc./punctuation/missing space),Falcon Gulf Motors,Falcon Gulf Motors,1.0,0.0,False,False
+Kestrel  Mobility,22,case/spacing,Kestrel Mobility,Kestrel Mobility,1.0,0.0,False,False
+Kestrel Mobility Inc.,18,normalized (Inc./punctuation/missing space),Kestrel Mobility,Kestrel Mobility,1.0,0.0,False,False
+Orion Drveline,10,fuzzy,Orion Driveline,Orion Driveline,0.963,0.4,False,False
+Solaris Autmotive,10,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.467,False,False
+Aex Tier One,9,fuzzy,Apex Tier One,Apex Tier One,0.952,0.4,False,False
+Vantara Auo,9,fuzzy,Vantara Auto,Vantara Auto,0.952,0.37,False,False
+Slaris Automotive,9,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.516,False,False
+Apex Tier Oe,9,fuzzy,Apex Tier One,Apex Tier One,0.952,0.4,False,False
+Vanara Auto,9,fuzzy,Vantara Auto,Vantara Auto,0.952,0.444,False,False
+Vantra Auto,8,fuzzy,Vantara Auto,Vantara Auto,0.952,0.444,False,False
+Ape Tier One,8,fuzzy,Apex Tier One,Apex Tier One,0.952,0.381,False,False
+Vantaa Auto,8,fuzzy,Vantara Auto,Vantara Auto,0.952,0.385,False,False
+Vntara Auto,8,fuzzy,Vantara Auto,Vantara Auto,0.952,0.444,False,False
+Quantum Drive Sysems,8,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Vatara Auto,8,fuzzy,Vantara Auto,Vantara Auto,0.952,0.444,False,False
+Solaris Automotve,7,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+HeliosAuto Parts,7,normalized (Inc./punctuation/missing space),Helios Auto Parts,Helios Auto Parts,1.0,0.0,False,False
+Helis Auto Parts,7,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.516,False,False
+VantaraAuto,7,normalized (Inc./punctuation/missing space),Vantara Auto,Vantara Auto,1.0,0.0,False,False
+Quantum Drve Systems,7,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.375,False,False
+Mridian Assembly,6,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.414,False,False
+Orion Driveine,6,fuzzy,Orion Driveline,Orion Driveline,0.963,0.467,False,False
+Crestlie Manufacturing,6,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Apx Tier One,6,fuzzy,Apex Tier One,Apex Tier One,0.952,0.381,False,False
+Nexon MotorGroup,6,normalized (Inc./punctuation/missing space),Nexon Motor Group,Nexon Motor Group,1.0,0.0,False,False
+Orion Drieline,6,fuzzy,Orion Driveline,Orion Driveline,0.963,0.4,False,False
+Meridin Assembly,6,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.414,False,False
+Solars Automotive,6,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+Nexon Motor Goup,6,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.467,False,False
+Helios Auto Pats,6,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.516,False,False
+Nexon Motor roup,6,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.467,False,False
+Meridian Assemly,6,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.414,False,False
+Meridia Assembly,6,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.414,False,False
+Meridan Assembly,6,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.412,False,False
+Meridian Asembly,6,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.414,False,False
+Oron Driveline,6,fuzzy,Orion Driveline,Orion Driveline,0.963,0.438,False,False
+Nexon Motor Grop,5,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.467,False,False
+Soaris Automotive,5,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.467,False,False
+Apex Tier ne,5,fuzzy,Apex Tier One,Apex Tier One,0.952,0.333,False,False
+Meridian ssembly,5,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.414,False,False
+Nexon Moor Group,5,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.4,False,False
+Quantm Drive Systems,5,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Vantara uto,5,fuzzy,Vantara Auto,Vantara Auto,0.952,0.444,False,False
+ApexTier One,5,normalized (Inc./punctuation/missing space),Apex Tier One,Apex Tier One,1.0,0.0,False,False
+Solaris Automtive,5,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.467,False,False
+Orion Drivelne,5,fuzzy,Orion Driveline,Orion Driveline,0.963,0.467,False,False
+Vantar Auto,5,fuzzy,Vantara Auto,Vantara Auto,0.952,0.444,False,False
+Falcon Gulf Moors,5,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.4,False,False
+Orion Diveline,5,fuzzy,Orion Driveline,Orion Driveline,0.963,0.467,False,False
+Heios Auto Parts,5,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.452,False,False
+SolarisAutomotive,5,normalized (Inc./punctuation/missing space),Solaris Automotive,Solaris Automotive,1.0,0.0,False,False
+Apex ier One,5,fuzzy,Apex Tier One,Apex Tier One,0.952,0.333,False,False
+Atlas Mieast Components,5,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Crestline Manufaturing,4,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Apex Tie One,4,fuzzy,Apex Tier One,Apex Tier One,0.952,0.333,False,False
+Merdian Assembly,4,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.353,False,False
+Quantum Driv Systems,4,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.375,False,False
+Apex Tir One,4,fuzzy,Apex Tier One,Apex Tier One,0.952,0.4,False,False
+Quantum Drive Systes,4,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Solaris Autootive,4,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.467,False,False
+Neon Motor Group,4,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.467,False,False
+Falcon Gulf otors,4,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.4,False,False
+Kestrl Mobility,4,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Falcn Gulf Motors,4,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.4,False,False
+Helios AutoParts,4,normalized (Inc./punctuation/missing space),Helios Auto Parts,Helios Auto Parts,1.0,0.0,False,False
+Quantum Drive Sytems,4,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Solais Automotive,4,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+Helios Auto Prts,4,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.516,False,False
+Helios Auo Parts,4,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.452,False,False
+Hlios Auto Parts,4,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.516,False,False
+Nexon Motor Grup,4,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.467,False,False
+Oion Driveline,4,fuzzy,Orion Driveline,Orion Driveline,0.963,0.438,False,False
+QuantumDrive Systems,4,normalized (Inc./punctuation/missing space),Quantum Drive Systems,Quantum Drive Systems,1.0,0.0,False,False
+Solaris Automotie,4,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+Orion riveline,4,fuzzy,Orion Driveline,Orion Driveline,0.963,0.467,False,False
+Solaris Atomotive,4,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+Solris Automotive,4,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.467,False,False
+Meriian Assembly,3,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.412,False,False
+Quantum rive Systems,3,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.375,False,False
+Kstrel Mobility,3,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.323,False,False
+Crestline Manufactuing,3,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Solari Automotive,3,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+Falcon Glf Motors,3,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.467,False,False
+Quantum Drive ystems,3,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Quanum Drive Systems,3,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Nexn Motor Group,3,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.4,False,False
+Crestline Manufacturig,3,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Quantum Drive Systms,3,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.375,False,False
+Nexon Mtor Group,3,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.4,False,False
+Helios Auto Pars,3,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.467,False,False
+Helio Auto Parts,3,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.467,False,False
+Crestlne Manufacturing,3,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.333,False,False
+Nxon Motor Group,3,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.467,False,False
+Solaris Auomotive,3,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.467,False,False
+Apex TierOne,3,normalized (Inc./punctuation/missing space),Apex Tier One,Apex Tier One,1.0,0.0,False,False
+Crestline Manfacturing,3,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.343,False,False
+Nexon Moto Group,3,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.467,False,False
+Nexo Motor Group,3,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.4,False,False
+Helios Aut Parts,3,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.452,False,False
+Apex Ter One,3,fuzzy,Apex Tier One,Apex Tier One,0.952,0.4,False,False
+Kestrel Moblity,3,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.467,False,False
+Ketrel Mobility,3,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Quantum Drive Sstems,3,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Vantara Ato,3,fuzzy,Vantara Auto,Vantara Auto,0.952,0.4,False,False
+Orion Drivline,2,fuzzy,Orion Driveline,Orion Driveline,0.963,0.467,False,False
+Quntum Drive Systems,2,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+Crestline Manuacturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Meridian Assmbly,2,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.353,False,False
+MeridianAssembly,2,normalized (Inc./punctuation/missing space),Meridian Assembly,Meridian Assembly,1.0,0.0,False,False
+Nexon otor Group,2,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.4,False,False
+Crestline anufacturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Crstline Manufacturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.333,False,False
+Kesrel Mobility,2,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Atlas Mideast Compoents,2,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Meridian Assebly,2,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.414,False,False
+Atlas ideast Components,2,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Kestrel Mobilty,2,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Orio Driveline,2,fuzzy,Orion Driveline,Orion Driveline,0.963,0.467,False,False
+Quantum DriveSystems,2,normalized (Inc./punctuation/missing space),Quantum Drive Systems,Quantum Drive Systems,1.0,0.0,False,False
+Crestline Manufacturng,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Helios Ato Parts,2,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.452,False,False
+Crestline Manufcturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Quantum Drie Systems,2,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.375,False,False
+Helios Auto arts,2,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.516,False,False
+NexonMotor Group,2,normalized (Inc./punctuation/missing space),Nexon Motor Group,Nexon Motor Group,1.0,0.0,False,False
+Crestline Manufacuring,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Helos Auto Parts,2,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.467,False,False
+CrestlineManufacturing,2,normalized (Inc./punctuation/missing space),Crestline Manufacturing,Crestline Manufacturing,1.0,0.0,False,False
+KestrelMobility,2,normalized (Inc./punctuation/missing space),Kestrel Mobility,Kestrel Mobility,1.0,0.0,False,False
+Crestlin Manufacturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Meidian Assembly,2,fuzzy,Meridian Assembly,Meridian Assembly,0.968,0.353,False,False
+Crestline Mnufacturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.343,False,False
+Facon Gulf Motors,2,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.467,False,False
+Atlas Mideast omponents,2,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Kestre Mobility,2,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.467,False,False
+Cresline Manufacturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Crestline Maufacturing,2,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Atlas Mideast Cmponents,2,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.438,False,False
+Alas Mideast Components,2,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Falco Gulf Motors,2,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.432,False,False
+Falcon Gulf Mtors,2,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.4,False,False
+Atlas Mideast Componets,2,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Falon Gulf Motors,2,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.467,False,False
+OrionDriveline,1,normalized (Inc./punctuation/missing space),Orion Driveline,Orion Driveline,1.0,0.0,False,False
+Quatum Drive Systems,1,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.45,False,False
+Nexon Motr Group,1,fuzzy,Nexon Motor Group,Nexon Motor Group,0.966,0.4,False,False
+Cretline Manufacturing,1,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Falcon ulf Motors,1,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.467,False,False
+Solaris utomotive,1,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+Orion Drivelie,1,fuzzy,Orion Driveline,Orion Driveline,0.963,0.467,False,False
+Falcon Gulf Motrs,1,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.4,False,False
+Kestrel Moility,1,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Atls Mideast Components,1,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.438,False,False
+Atlas Mideast Coponents,1,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.438,False,False
+Kestrel obility,1,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Falcon Gulf Motos,1,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.4,False,False
+Quantu Drive Systems,1,fuzzy,Quantum Drive Systems,Quantum Drive Systems,0.973,0.438,False,False
+AtlasMideast Components,1,normalized (Inc./punctuation/missing space),Atlas Mideast Components,Atlas Mideast Components,1.0,0.0,False,False
+Flcon Gulf Motors,1,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.467,False,False
+Orin Driveline,1,fuzzy,Orion Driveline,Orion Driveline,0.963,0.438,False,False
+Atlas Mideast Componens,1,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Falcon GulfMotors,1,normalized (Inc./punctuation/missing space),Falcon Gulf Motors,Falcon Gulf Motors,1.0,0.0,False,False
+Kestel Mobility,1,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Atlas MideastComponents,1,normalized (Inc./punctuation/missing space),Atlas Mideast Components,Atlas Mideast Components,1.0,0.0,False,False
+Atas Mideast Components,1,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.438,False,False
+Crestline Manufactring,1,fuzzy,Crestline Manufacturing,Crestline Manufacturing,0.977,0.389,False,False
+Atla Mideast Components,1,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Kestrel Mobiity,1,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Falcon Guf Motors,1,fuzzy,Falcon Gulf Motors,Falcon Gulf Motors,0.968,0.467,False,False
+Atlas Midast Components,1,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.474,False,False
+Solaris Automoive,1,fuzzy,Solaris Automotive,Solaris Automotive,0.97,0.474,False,False
+Helios uto Parts,1,fuzzy,Helios Auto Parts,Helios Auto Parts,0.966,0.467,False,False
+Kestrel Mobiliy,1,fuzzy,Kestrel Mobility,Kestrel Mobility,0.966,0.333,False,False
+Atlas Mideast Compnents,1,fuzzy,Atlas Mideast Components,Atlas Mideast Components,0.977,0.438,False,False

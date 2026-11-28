@@ -1,0 +1,272 @@
+{
+  "generated_by": "src/02_clean_core.py",
+  "rows": {
+    "train_raw": 248248,
+    "train_after_dedupe": 244566,
+    "train_clean": 244566,
+    "test": 58219,
+    "sku_master": 601,
+    "events_calendar": 68,
+    "macro_indicators": 114
+  },
+  "steps": [
+    {
+      "step": "load train.csv",
+      "rows_before": 248248,
+      "rows_after": 248248
+    },
+    {
+      "step": "dedupe Record_ID",
+      "rows_before": 248248,
+      "rows_after": 244566
+    },
+    {
+      "step": "labels + master fill",
+      "rows_before": 244566,
+      "rows_after": 244566
+    },
+    {
+      "step": "region recovery (rows still blank)",
+      "rows_before": 737,
+      "rows_after": 1
+    }
+  ],
+  "issues": [
+    {
+      "file": "train",
+      "issue": "Record_ID loaded twice (keep latest Load_Timestamp)",
+      "before": 248248,
+      "after": 244566,
+      "action": "dropped older/duplicate Record_ID rows"
+    },
+    {
+      "file": "train",
+      "issue": "timestamp ties with different content",
+      "before": 0,
+      "after": 0,
+      "action": "reported only; kept last row in file order"
+    },
+    {
+      "file": "sku_master",
+      "issue": "PMP-004 Business_Unit",
+      "before": 1,
+      "after": 0,
+      "action": "'Power & Drive Systems' -> 'Advanced Manufacturing' (as instructed)"
+    },
+    {
+      "file": "train",
+      "issue": "SKU_ID non-canonical (case/underscore/spacing/zero-pad)",
+      "before": 3683,
+      "after": 0,
+      "action": "canonicalised to AAA-999"
+    },
+    {
+      "file": "train",
+      "issue": "Region non-canonical labels (APAC, EU, LATAM, NA, case, spacing)",
+      "before": 6117,
+      "after": 0,
+      "action": "mapped to 6 canonical regions"
+    },
+    {
+      "file": "train",
+      "issue": "Sales_Channel casing/spacing/alias variants",
+      "before": 3683,
+      "after": 0,
+      "action": "mapped to 4 canonical channels"
+    },
+    {
+      "file": "train",
+      "issue": "Customer_Name raw variants (220 values)",
+      "before": 2455,
+      "after": 0,
+      "action": "mapped to 12 canonical names (see customer_name_mapping.csv)"
+    },
+    {
+      "file": "train",
+      "issue": "Product_Family blank",
+      "before": 1228,
+      "after": 0,
+      "action": "filled from sku_master via SKU_ID"
+    },
+    {
+      "file": "train",
+      "issue": "SKU_Description blank",
+      "before": 982,
+      "after": 0,
+      "action": "filled from sku_master via SKU_ID"
+    },
+    {
+      "file": "train",
+      "issue": "Business_Unit differs from sku_master for the same SKU_ID",
+      "before": 0,
+      "after": 0,
+      "action": "reported only"
+    },
+    {
+      "file": "train",
+      "issue": "Date non-YYYY-MM shapes (7 raw formats parsed)",
+      "before": 9821,
+      "after": 0,
+      "action": "parsed to YYYY-MM"
+    },
+    {
+      "file": "train",
+      "issue": "year 2062 typo (30)",
+      "before": 30,
+      "after": 0,
+      "action": "2062-* -> 2026-* (verified Year==2026 and Load_Timestamp in 2026)"
+    },
+    {
+      "file": "train",
+      "issue": "Year/Month disagree with Date (before recompute)",
+      "before": 246,
+      "after": 0,
+      "action": "Year and Month recomputed from Date (Rule 1)"
+    },
+    {
+      "file": "train",
+      "issue": "Region blank (after dedupe)",
+      "before": 737,
+      "after": 1,
+      "action": "recovered 736 uniquely via (SKU_ID, Customer_Name); ambiguous 1; no candidate 0; clash 0"
+    },
+    {
+      "file": "train",
+      "issue": "Units_Sold comma-formatted (e.g. 9,600)",
+      "before": 44,
+      "after": 0,
+      "action": "commas stripped"
+    },
+    {
+      "file": "train",
+      "issue": "Units_Sold '-' with Unit_Price_USD == 0 and Revenue_USD == 0",
+      "before": 217,
+      "after": 0,
+      "action": "set to 0"
+    },
+    {
+      "file": "train",
+      "issue": "Units_Sold '-' not meeting price==0 and revenue==0",
+      "before": 0,
+      "after": 0,
+      "action": "left as NaN (not zero)"
+    },
+    {
+      "file": "train",
+      "issue": "Units_Sold true blank",
+      "before": 3327,
+      "after": 3327,
+      "action": "kept as NaN (never filled with 0)"
+    },
+    {
+      "file": "train",
+      "issue": "Units_Sold other non-numeric text",
+      "before": 0,
+      "after": 0,
+      "action": "left as NaN; reported"
+    },
+    {
+      "file": "train",
+      "issue": "flag: negative_units",
+      "before": 491,
+      "after": 491,
+      "action": "flag only; values unchanged (Advanced issue)"
+    },
+    {
+      "file": "train",
+      "issue": "flag: revenue_mismatch",
+      "before": 1719,
+      "after": 1719,
+      "action": "flag only; values unchanged (Advanced issue)"
+    },
+    {
+      "file": "train",
+      "issue": "flag: price_cross_region",
+      "before": 6476,
+      "after": 6476,
+      "action": "flag only; values unchanged (Advanced issue)"
+    },
+    {
+      "file": "train",
+      "issue": "flag: pre_launch",
+      "before": 16,
+      "after": 16,
+      "action": "flag only; values unchanged (Advanced issue)"
+    },
+    {
+      "file": "train",
+      "issue": "flag: missing_region",
+      "before": 1,
+      "after": 1,
+      "action": "flag only; values unchanged (Advanced issue)"
+    },
+    {
+      "file": "events_calendar",
+      "issue": "open-ended events (blank End_Date)",
+      "before": 1,
+      "after": 1,
+      "action": "End_Month left as NaN (open-ended)"
+    },
+    {
+      "file": "macro_indicators",
+      "issue": "rows sharing a month",
+      "before": 2,
+      "after": 2,
+      "action": "flagged; values unchanged"
+    }
+  ],
+  "mappings": {
+    "customer_name": {
+      "raw_distinct": 220,
+      "canonical": [
+        "Apex Tier One",
+        "Atlas Mideast Components",
+        "Crestline Manufacturing",
+        "Falcon Gulf Motors",
+        "Helios Auto Parts",
+        "Kestrel Mobility",
+        "Meridian Assembly",
+        "Nexon Motor Group",
+        "Orion Driveline",
+        "Quantum Drive Systems",
+        "Solaris Automotive",
+        "Vantara Auto"
+      ],
+      "by_method": {
+        "case/spacing": 1218,
+        "exact": 242111,
+        "fuzzy": 560,
+        "normalized (Inc./punctuation/missing space)": 677
+      },
+      "highlighted": 0
+    },
+    "BSS-018": {
+      "master_launch_month": "2025-06",
+      "first_sale_month_in_train": "2025-02"
+    }
+  },
+  "region_recovery": {
+    "blank_region_rows_before": 737,
+    "recovered_unique": 736,
+    "ambiguous_multiple_candidates": 1,
+    "ambiguous_clash_with_other_fill": 0,
+    "no_candidate": 0,
+    "still_blank": 1
+  },
+  "null_counts_after": {
+    "train_core_clean": {
+      "Region": 1,
+      "Units_Sold": 3327,
+      "Revenue_USD": 380
+    },
+    "sku_master_clean": {
+      "EOL_Date": 592,
+      "Replaces_SKU": 592,
+      "EOL_Month": 592
+    },
+    "events_calendar_clean": {
+      "End_Date_Exact": 1,
+      "End_Month": 1
+    }
+  }
+}

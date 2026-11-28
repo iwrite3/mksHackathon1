@@ -1,0 +1,500 @@
+{
+  "generated_by": "src/03_anomalies_core.py",
+  "rules": {
+    "mod_z_threshold": 3.5,
+    "min_baseline_points": 8,
+    "price_group_min_regions": 3,
+    "price_deviation": 0.01,
+    "surcharge_event_excluded_from_price_check": "EV-027"
+  },
+  "counts": {
+    "train_rows": 244566,
+    "register_rows": 9926
+  },
+  "by_anomaly_category": {
+    "Real Business Event": 5274,
+    "Data Error": 3097,
+    "Unexplained Outlier": 1555
+  },
+  "by_anomaly_type": {
+    "Data Error | date_typo_2062_fixed_in_core": 30,
+    "Data Error | negative_units_sign_flip": 491,
+    "Data Error | pre_launch_sales_master_mismatch": 16,
+    "Data Error | price_cross_region_mismatch": 2,
+    "Data Error | price_x0.89_eur_like": 485,
+    "Data Error | price_x10_decimal": 354,
+    "Data Error | revenue_10x": 425,
+    "Data Error | revenue_fx_like_0.66_0.95x": 40,
+    "Data Error | revenue_fx_like_1.05_1.5x": 32,
+    "Data Error | revenue_reconciliation_mismatch": 240,
+    "Data Error | revenue_scale_0.01x": 689,
+    "Data Error | revenue_scale_0.1x": 293,
+    "Real Business Event | demand_dip_during_event": 33,
+    "Real Business Event | demand_spike_during_event": 390,
+    "Real Business Event | supply_constrained_stockout": 4851,
+    "Unexplained Outlier | unexplained_dip": 24,
+    "Unexplained Outlier | unexplained_spike": 1531
+  },
+  "by_Product_Family": {
+    "Data Error | Brake & Safety Systems": 459,
+    "Data Error | Chassis & Structural": 443,
+    "Data Error | Electrical Assemblies": 435,
+    "Data Error | Hydraulic Systems": 484,
+    "Data Error | Powertrain Components": 425,
+    "Data Error | Precision Machined Parts": 468,
+    "Data Error | Thermal Management": 383,
+    "Real Business Event | Brake & Safety Systems": 244,
+    "Real Business Event | Chassis & Structural": 248,
+    "Real Business Event | Electrical Assemblies": 3768,
+    "Real Business Event | Hydraulic Systems": 258,
+    "Real Business Event | Powertrain Components": 244,
+    "Real Business Event | Precision Machined Parts": 271,
+    "Real Business Event | Thermal Management": 241,
+    "Unexplained Outlier | Brake & Safety Systems": 216,
+    "Unexplained Outlier | Chassis & Structural": 226,
+    "Unexplained Outlier | Electrical Assemblies": 186,
+    "Unexplained Outlier | Hydraulic Systems": 235,
+    "Unexplained Outlier | Powertrain Components": 216,
+    "Unexplained Outlier | Precision Machined Parts": 247,
+    "Unexplained Outlier | Thermal Management": 229
+  },
+  "by_Region": {
+    "Data Error | Asia Pacific": 411,
+    "Data Error | Europe": 900,
+    "Data Error | India": 755,
+    "Data Error | Latin America": 397,
+    "Data Error | Middle East & Africa": 251,
+    "Data Error | North America": 383,
+    "Real Business Event | Asia Pacific": 953,
+    "Real Business Event | Europe": 917,
+    "Real Business Event | India": 961,
+    "Real Business Event | Latin America": 977,
+    "Real Business Event | Middle East & Africa": 581,
+    "Real Business Event | North America": 885,
+    "Unexplained Outlier | Asia Pacific": 287,
+    "Unexplained Outlier | Europe": 246,
+    "Unexplained Outlier | India": 272,
+    "Unexplained Outlier | Latin America": 352,
+    "Unexplained Outlier | Middle East & Africa": 149,
+    "Unexplained Outlier | North America": 249
+  },
+  "detection_stats": {
+    "data_error": {
+      "revenue_mismatch_rows": 1719,
+      "revenue_mismatch_by_subtype": {
+        "revenue_scale_0.01x": 689,
+        "revenue_10x": 425,
+        "revenue_scale_0.1x": 293,
+        "revenue_reconciliation_mismatch": 240,
+        "revenue_fx_like_0.66_0.95x": 40,
+        "revenue_fx_like_1.05_1.5x": 32
+      },
+      "price_dev_rows_checked_groups": 201932,
+      "price_dev_excluded_small_groups": 118,
+      "price_dev_excluded_EV-027_window": 49,
+      "price_error_rows_by_subtype": {
+        "price_x100_cents": 550,
+        "price_x0.89_eur_like": 485,
+        "price_x10_decimal": 354,
+        "price_cross_region_mismatch": 4
+      }
+    },
+    "stockout": {
+      "inventory_rows_with_lost_or_backorder": 5005,
+      "matched_to_train_row": 4981,
+      "inventory_rows_without_train_row": 24
+    },
+    "scoring": {
+      "series_with_baseline": 3083,
+      "series_scored": 3059,
+      "series_too_short_not_scored": 24,
+      "rows_scored": 202422,
+      "rows_zero_units_not_scored": 35602,
+      "rows_scored_using_iqr_fallback": 0
+    },
+    "event_matched_rows": 71967,
+    "candidates_abs_modz_gt_3_5": 2010,
+    "candidates_in_event": 423,
+    "candidates_unexplained": 1555
+  },
+  "macro_anomalies": [
+    {
+      "file": "macro_indicators",
+      "Date": "2023-05",
+      "field": "ISM_Manufacturing_PMI",
+      "value": 4.79,
+      "anomaly_category": "Data Error",
+      "anomaly_type": "pmi_out_of_band_possible_decimal_shift",
+      "reason": "PMI 4.79 outside 20-80 band; x10 = 47.90 is within p1-p99 of other months (41.3-62.8)",
+      "recommended_action": "Fix in cleaning (confirm source value)"
+    },
+    {
+      "file": "macro_indicators",
+      "Date": "2022-06",
+      "field": "row",
+      "value": 53.9,
+      "anomaly_category": "Data Error",
+      "anomaly_type": "duplicate_month_row",
+      "reason": "Month 2022-06 appears more than once (PMI=53.9)",
+      "recommended_action": "Fix in cleaning (keep one row, confirm which)"
+    },
+    {
+      "file": "macro_indicators",
+      "Date": "2022-06",
+      "field": "row",
+      "value": 52.7,
+      "anomaly_category": "Data Error",
+      "anomaly_type": "duplicate_month_row",
+      "reason": "Month 2022-06 appears more than once (PMI=52.7)",
+      "recommended_action": "Fix in cleaning (keep one row, confirm which)"
+    }
+  ],
+  "top15_unexplained_outliers": [
+    {
+      "Record_ID": "CEL-0231724",
+      "Date": "2021-03",
+      "SKU_ID": "THM-044",
+      "Region": "Latin America",
+      "Product_Family": "Thermal Management",
+      "Customer_Name": "Orion Driveline",
+      "Units_Sold": 1498,
+      "Unit_Price_USD": 445.51,
+      "mod_z_score": 47.5276,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2020-12": 187.0,
+        "-2m 2021-01": 0.0,
+        "-1m 2021-02": 0.0,
+        "+1m 2021-04": 0.0,
+        "+2m 2021-05": 0.0,
+        "+3m 2021-06": 258.0
+      },
+      "sku_price_change_within_next_3_months": [],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0137752",
+      "Date": "2023-12",
+      "SKU_ID": "HYD-080",
+      "Region": "Middle East & Africa",
+      "Product_Family": "Hydraulic Systems",
+      "Customer_Name": "Falcon Gulf Motors",
+      "Units_Sold": 143,
+      "Unit_Price_USD": 1377.35,
+      "mod_z_score": 44.8542,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2023-09": 3.0,
+        "-2m 2023-10": 15.0,
+        "-1m 2023-11": 17.0,
+        "+1m 2024-01": 12.0,
+        "+2m 2024-02": 10.0,
+        "+3m 2024-03": 22.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2024-01"
+      ],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0103772",
+      "Date": "2020-11",
+      "SKU_ID": "HYD-001",
+      "Region": "Latin America",
+      "Product_Family": "Hydraulic Systems",
+      "Customer_Name": "Orion Driveline",
+      "Units_Sold": 60,
+      "Unit_Price_USD": 4379.11,
+      "mod_z_score": 37.0975,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2020-08": 3.0,
+        "-2m 2020-09": 7.0,
+        "-1m 2020-10": 5.0,
+        "+1m 2020-12": 5.0,
+        "+2m 2021-01": 4.0,
+        "+3m 2021-02": 11.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2021-01"
+      ],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0127251",
+      "Date": "2023-11",
+      "SKU_ID": "HYD-054",
+      "Region": "Latin America",
+      "Product_Family": "Hydraulic Systems",
+      "Customer_Name": "Vantara Auto",
+      "Units_Sold": 183,
+      "Unit_Price_USD": 866.55,
+      "mod_z_score": 27.9918,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2023-08": 21.0,
+        "-2m 2023-09": 2.0,
+        "-1m 2023-10": 15.0,
+        "+1m 2023-12": 17.0,
+        "+2m 2024-01": 17.0,
+        "+3m 2024-02": 11.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2024-01"
+      ],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0160441",
+      "Date": "2023-11",
+      "SKU_ID": "PMP-047",
+      "Region": "Middle East & Africa",
+      "Product_Family": "Precision Machined Parts",
+      "Customer_Name": "Atlas Mideast Components",
+      "Units_Sold": 180,
+      "Unit_Price_USD": 910.08,
+      "mod_z_score": 27.4859,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2023-08": 16.0,
+        "-2m 2023-09": 15.0,
+        "-1m 2023-10": 23.0,
+        "+1m 2023-12": 17.0,
+        "+2m 2024-01": 13.0,
+        "+3m 2024-02": 10.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2024-01"
+      ],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0061445",
+      "Date": "2021-10",
+      "SKU_ID": "CSS-066",
+      "Region": "Asia Pacific",
+      "Product_Family": "Chassis & Structural",
+      "Customer_Name": "Vantara Auto",
+      "Units_Sold": 675,
+      "Unit_Price_USD": 408.87,
+      "mod_z_score": 27.2824,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2021-07": 0.0,
+        "-2m 2021-08": 109.0,
+        "-1m 2021-09": 0.0,
+        "+1m 2021-11": 0.0,
+        "+2m 2021-12": 112.0,
+        "+3m 2022-01": 0.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2022-01"
+      ],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0200269",
+      "Date": "2026-08",
+      "SKU_ID": "PTC-054",
+      "Region": "India",
+      "Product_Family": "Powertrain Components",
+      "Customer_Name": "Vantara Auto",
+      "Units_Sold": 164,
+      "Unit_Price_USD": 2399.24,
+      "mod_z_score": 25.631,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2026-05": 11.0,
+        "-2m 2026-06": 19.0,
+        "-1m 2026-07": 10.0,
+        "+1m 2026-09": 17.0,
+        "+2m 2026-10": 5.0,
+        "+3m 2026-11": null
+      },
+      "sku_price_change_within_next_3_months": [],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0113445",
+      "Date": "2022-04",
+      "SKU_ID": "HYD-020",
+      "Region": "Latin America",
+      "Product_Family": "Hydraulic Systems",
+      "Customer_Name": "Crestline Manufacturing",
+      "Units_Sold": 485,
+      "Unit_Price_USD": 751.97,
+      "mod_z_score": 25.35,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2022-01": 83.0,
+        "-2m 2022-02": 51.0,
+        "-1m 2022-03": 440.0,
+        "+1m 2022-05": 59.0,
+        "+2m 2022-06": 51.0,
+        "+3m 2022-07": 36.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2022-07"
+      ],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0049182",
+      "Date": "2026-08",
+      "SKU_ID": "CSS-036",
+      "Region": "North America",
+      "Product_Family": "Chassis & Structural",
+      "Customer_Name": "Orion Driveline",
+      "Units_Sold": 250,
+      "Unit_Price_USD": 416.04,
+      "mod_z_score": 25.2938,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2026-05": 21.0,
+        "-2m 2026-06": 21.0,
+        "-1m 2026-07": 0.0,
+        "+1m 2026-09": 44.0,
+        "+2m 2026-10": 24.0,
+        "+3m 2026-11": null
+      },
+      "sku_price_change_within_next_3_months": [],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0111269",
+      "Date": "2024-10",
+      "SKU_ID": "HYD-015",
+      "Region": "Middle East & Africa",
+      "Product_Family": "Hydraulic Systems",
+      "Customer_Name": "Kestrel Mobility",
+      "Units_Sold": 541,
+      "Unit_Price_USD": 384.22,
+      "mod_z_score": 24.8816,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2024-07": 318.0,
+        "-2m 2024-08": 69.0,
+        "-1m 2024-09": 105.0,
+        "+1m 2024-11": 70.0,
+        "+2m 2024-12": 79.0,
+        "+3m 2025-01": 36.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2025-01"
+      ],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0230670",
+      "Date": "2021-05",
+      "SKU_ID": "THM-042",
+      "Region": "Latin America",
+      "Product_Family": "Thermal Management",
+      "Customer_Name": "Vantara Auto",
+      "Units_Sold": 685,
+      "Unit_Price_USD": 764.55,
+      "mod_z_score": 24.8771,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2021-02": 91.0,
+        "-2m 2021-03": 91.0,
+        "-1m 2021-04": 86.0,
+        "+1m 2021-06": 248.0,
+        "+2m 2021-07": 126.0,
+        "+3m 2021-08": 189.0
+      },
+      "sku_price_change_within_next_3_months": [],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0073606",
+      "Date": "2023-06",
+      "SKU_ID": "ELA-008",
+      "Region": "North America",
+      "Product_Family": "Electrical Assemblies",
+      "Customer_Name": "Apex Tier One",
+      "Units_Sold": 752,
+      "Unit_Price_USD": 541.03,
+      "mod_z_score": 24.5818,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2023-03": 96.0,
+        "-2m 2023-04": 105.0,
+        "-1m 2023-05": 137.0,
+        "+1m 2023-07": 0.0,
+        "+2m 2023-08": 132.0,
+        "+3m 2023-09": 116.0
+      },
+      "sku_price_change_within_next_3_months": [],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0115295",
+      "Date": "2019-02",
+      "SKU_ID": "HYD-025",
+      "Region": "North America",
+      "Product_Family": "Hydraulic Systems",
+      "Customer_Name": "Crestline Manufacturing",
+      "Units_Sold": 286,
+      "Unit_Price_USD": 387.46,
+      "mod_z_score": 24.5711,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2018-11": null,
+        "-2m 2018-12": null,
+        "-1m 2019-01": 57.0,
+        "+1m 2019-03": 48.0,
+        "+2m 2019-04": 35.0,
+        "+3m 2019-05": 44.0
+      },
+      "sku_price_change_within_next_3_months": [],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0144178",
+      "Date": "2019-03",
+      "SKU_ID": "PMP-007",
+      "Region": "North America",
+      "Product_Family": "Precision Machined Parts",
+      "Customer_Name": "Nexon Motor Group",
+      "Units_Sold": 398,
+      "Unit_Price_USD": 614.8,
+      "mod_z_score": 23.3377,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2018-12": null,
+        "-2m 2019-01": 42.0,
+        "-1m 2019-02": 33.0,
+        "+1m 2019-04": 67.0,
+        "+2m 2019-05": 55.0,
+        "+3m 2019-06": 47.0
+      },
+      "sku_price_change_within_next_3_months": [],
+      "stockout_months_within_2_months": []
+    },
+    {
+      "Record_ID": "CEL-0022746",
+      "Date": "2021-12",
+      "SKU_ID": "BSS-056",
+      "Region": "India",
+      "Product_Family": "Brake & Safety Systems",
+      "Customer_Name": "Quantum Drive Systems",
+      "Units_Sold": 361,
+      "Unit_Price_USD": 471.75,
+      "mod_z_score": 23.3077,
+      "anomaly_type": "unexplained_spike",
+      "neighbor_units": {
+        "-3m 2021-09": 47.0,
+        "-2m 2021-10": 53.0,
+        "-1m 2021-11": 48.0,
+        "+1m 2022-01": 26.0,
+        "+2m 2022-02": 24.0,
+        "+3m 2022-03": 41.0
+      },
+      "sku_price_change_within_next_3_months": [
+        "2022-01"
+      ],
+      "stockout_months_within_2_months": []
+    }
+  ]
+}

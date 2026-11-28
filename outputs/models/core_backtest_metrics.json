@@ -1,0 +1,767 @@
+{
+  "cutoff": "2025-03",
+  "validation_window": "2025-04..2026-10",
+  "validation_rows": 56413,
+  "lgbm_objective_wape": {
+    "tweedie": 0.3126,
+    "regression_l1": 0.2986
+  },
+  "lgbm_selected": "regression_l1",
+  "lgbm_settings": {
+    "rounds": 400,
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_data_in_leaf": 200,
+    "origin_stride_months": 3,
+    "tweedie_variance_power": 1.5
+  },
+  "rule5_applied_to_all_models": true,
+  "breakdowns": {
+    "Baseline_SN12": {
+      "overall": {
+        "WAPE": 0.3795,
+        "Bias": 0.047,
+        "actual_units": 2618176.0,
+        "rows": 56413
+      },
+      "Product_Family": {
+        "Brake & Safety Systems": {
+          "WAPE": 0.3498,
+          "Bias": -0.0463,
+          "actual_units": 489960.0,
+          "rows": 7858
+        },
+        "Chassis & Structural": {
+          "WAPE": 0.3729,
+          "Bias": -0.0143,
+          "actual_units": 406769.0,
+          "rows": 8329
+        },
+        "Electrical Assemblies": {
+          "WAPE": 0.4171,
+          "Bias": 0.1108,
+          "actual_units": 258723.0,
+          "rows": 8065
+        },
+        "Hydraulic Systems": {
+          "WAPE": 0.4285,
+          "Bias": 0.118,
+          "actual_units": 308125.0,
+          "rows": 8652
+        },
+        "Powertrain Components": {
+          "WAPE": 0.3718,
+          "Bias": 0.0818,
+          "actual_units": 345199.0,
+          "rows": 7996
+        },
+        "Precision Machined Parts": {
+          "WAPE": 0.3775,
+          "Bias": 0.1052,
+          "actual_units": 406320.0,
+          "rows": 8064
+        },
+        "Thermal Management": {
+          "WAPE": 0.3695,
+          "Bias": 0.0387,
+          "actual_units": 403080.0,
+          "rows": 7449
+        }
+      },
+      "Region": {
+        "Asia Pacific": {
+          "WAPE": 0.3553,
+          "Bias": 0.0528,
+          "actual_units": 482905.0,
+          "rows": 9413
+        },
+        "Europe": {
+          "WAPE": 0.3455,
+          "Bias": 0.0524,
+          "actual_units": 495864.0,
+          "rows": 9443
+        },
+        "India": {
+          "WAPE": 0.3935,
+          "Bias": 0.0329,
+          "actual_units": 474481.0,
+          "rows": 9521
+        },
+        "Latin America": {
+          "WAPE": 0.4135,
+          "Bias": 0.0415,
+          "actual_units": 433284.0,
+          "rows": 9368
+        },
+        "Middle East & Africa": {
+          "WAPE": 0.4804,
+          "Bias": 0.0535,
+          "actual_units": 240507.0,
+          "rows": 9559
+        },
+        "North America": {
+          "WAPE": 0.345,
+          "Bias": 0.0512,
+          "actual_units": 491135.0,
+          "rows": 9109
+        }
+      },
+      "horizon": {
+        "1": {
+          "WAPE": 0.3398,
+          "Bias": -0.0565,
+          "actual_units": 149433.0,
+          "rows": 2963
+        },
+        "2": {
+          "WAPE": 0.351,
+          "Bias": -0.0212,
+          "actual_units": 147806.0,
+          "rows": 2949
+        },
+        "3": {
+          "WAPE": 0.3795,
+          "Bias": 0.0425,
+          "actual_units": 132665.0,
+          "rows": 2977
+        },
+        "4": {
+          "WAPE": 0.3874,
+          "Bias": 0.0782,
+          "actual_units": 130944.0,
+          "rows": 2963
+        },
+        "5": {
+          "WAPE": 0.394,
+          "Bias": 0.0839,
+          "actual_units": 120637.0,
+          "rows": 2967
+        },
+        "6": {
+          "WAPE": 0.3902,
+          "Bias": 0.1267,
+          "actual_units": 139461.0,
+          "rows": 2974
+        },
+        "7": {
+          "WAPE": 0.408,
+          "Bias": 0.1513,
+          "actual_units": 136848.0,
+          "rows": 2959
+        },
+        "8": {
+          "WAPE": 0.3893,
+          "Bias": 0.1303,
+          "actual_units": 131673.0,
+          "rows": 2950
+        },
+        "9": {
+          "WAPE": 0.4214,
+          "Bias": 0.1538,
+          "actual_units": 117900.0,
+          "rows": 2972
+        },
+        "10": {
+          "WAPE": 0.4206,
+          "Bias": 0.1513,
+          "actual_units": 124755.0,
+          "rows": 2974
+        },
+        "11": {
+          "WAPE": 0.4113,
+          "Bias": 0.1634,
+          "actual_units": 117757.0,
+          "rows": 2951
+        },
+        "12": {
+          "WAPE": 0.373,
+          "Bias": 0.0948,
+          "actual_units": 137087.0,
+          "rows": 2972
+        },
+        "13": {
+          "WAPE": 0.3632,
+          "Bias": -0.0255,
+          "actual_units": 145191.0,
+          "rows": 2972
+        },
+        "14": {
+          "WAPE": 0.361,
+          "Bias": -0.0205,
+          "actual_units": 149162.0,
+          "rows": 2966
+        },
+        "15": {
+          "WAPE": 0.3677,
+          "Bias": -0.023,
+          "actual_units": 141771.0,
+          "rows": 2977
+        },
+        "16": {
+          "WAPE": 0.3915,
+          "Bias": -0.0234,
+          "actual_units": 145247.0,
+          "rows": 2970
+        },
+        "17": {
+          "WAPE": 0.3776,
+          "Bias": -0.0049,
+          "actual_units": 132924.0,
+          "rows": 2989
+        },
+        "18": {
+          "WAPE": 0.3556,
+          "Bias": -0.0022,
+          "actual_units": 157227.0,
+          "rows": 2991
+        },
+        "19": {
+          "WAPE": 0.3603,
+          "Bias": -0.0105,
+          "actual_units": 159688.0,
+          "rows": 2977
+        }
+      },
+      "intermittency_class": {
+        "Erratic": {
+          "WAPE": 0.4935,
+          "Bias": 0.1772,
+          "actual_units": 97329.0,
+          "rows": 2706
+        },
+        "Insufficient_History": {
+          "WAPE": 0.9286,
+          "Bias": -0.7136,
+          "actual_units": 7155.0,
+          "rows": 168
+        },
+        "Intermittent": {
+          "WAPE": 0.3648,
+          "Bias": 0.0307,
+          "actual_units": 636165.0,
+          "rows": 13347
+        },
+        "Lumpy": {
+          "WAPE": 0.4595,
+          "Bias": 0.146,
+          "actual_units": 37958.0,
+          "rows": 897
+        },
+        "No_History": {
+          "WAPE": 0.9508,
+          "Bias": 0.5915,
+          "actual_units": 10482.0,
+          "rows": 357
+        },
+        "Smooth": {
+          "WAPE": 0.3715,
+          "Bias": 0.0436,
+          "actual_units": 1829087.0,
+          "rows": 38938
+        }
+      }
+    },
+    "Baseline_MA6": {
+      "overall": {
+        "WAPE": 0.5254,
+        "Bias": 0.061,
+        "actual_units": 2618176.0,
+        "rows": 56413
+      },
+      "Product_Family": {
+        "Brake & Safety Systems": {
+          "WAPE": 0.4879,
+          "Bias": 0.0219,
+          "actual_units": 489960.0,
+          "rows": 7858
+        },
+        "Chassis & Structural": {
+          "WAPE": 0.5036,
+          "Bias": -0.0038,
+          "actual_units": 406769.0,
+          "rows": 8329
+        },
+        "Electrical Assemblies": {
+          "WAPE": 0.5517,
+          "Bias": 0.1173,
+          "actual_units": 258723.0,
+          "rows": 8065
+        },
+        "Hydraulic Systems": {
+          "WAPE": 0.5817,
+          "Bias": 0.142,
+          "actual_units": 308125.0,
+          "rows": 8652
+        },
+        "Powertrain Components": {
+          "WAPE": 0.5144,
+          "Bias": 0.0739,
+          "actual_units": 345199.0,
+          "rows": 7996
+        },
+        "Precision Machined Parts": {
+          "WAPE": 0.5464,
+          "Bias": 0.1194,
+          "actual_units": 406320.0,
+          "rows": 8064
+        },
+        "Thermal Management": {
+          "WAPE": 0.5214,
+          "Bias": 0.0058,
+          "actual_units": 403080.0,
+          "rows": 7449
+        }
+      },
+      "Region": {
+        "Asia Pacific": {
+          "WAPE": 0.5067,
+          "Bias": 0.0277,
+          "actual_units": 482905.0,
+          "rows": 9413
+        },
+        "Europe": {
+          "WAPE": 0.5491,
+          "Bias": 0.1028,
+          "actual_units": 495864.0,
+          "rows": 9443
+        },
+        "India": {
+          "WAPE": 0.5308,
+          "Bias": 0.0658,
+          "actual_units": 474481.0,
+          "rows": 9521
+        },
+        "Latin America": {
+          "WAPE": 0.5165,
+          "Bias": -0.0005,
+          "actual_units": 433284.0,
+          "rows": 9368
+        },
+        "Middle East & Africa": {
+          "WAPE": 0.5769,
+          "Bias": 0.0925,
+          "actual_units": 240507.0,
+          "rows": 9559
+        },
+        "North America": {
+          "WAPE": 0.4974,
+          "Bias": 0.0855,
+          "actual_units": 491135.0,
+          "rows": 9109
+        }
+      },
+      "horizon": {
+        "1": {
+          "WAPE": 0.477,
+          "Bias": -0.0239,
+          "actual_units": 149433.0,
+          "rows": 2963
+        },
+        "2": {
+          "WAPE": 0.4633,
+          "Bias": -0.0204,
+          "actual_units": 147806.0,
+          "rows": 2949
+        },
+        "3": {
+          "WAPE": 0.5344,
+          "Bias": 0.1058,
+          "actual_units": 132665.0,
+          "rows": 2977
+        },
+        "4": {
+          "WAPE": 0.5698,
+          "Bias": 0.1147,
+          "actual_units": 130944.0,
+          "rows": 2963
+        },
+        "5": {
+          "WAPE": 0.6351,
+          "Bias": 0.2135,
+          "actual_units": 120637.0,
+          "rows": 2967
+        },
+        "6": {
+          "WAPE": 0.4663,
+          "Bias": 0.0512,
+          "actual_units": 139461.0,
+          "rows": 2974
+        },
+        "7": {
+          "WAPE": 0.4966,
+          "Bias": 0.0668,
+          "actual_units": 136848.0,
+          "rows": 2959
+        },
+        "8": {
+          "WAPE": 0.5215,
+          "Bias": 0.1051,
+          "actual_units": 131673.0,
+          "rows": 2950
+        },
+        "9": {
+          "WAPE": 0.6333,
+          "Bias": 0.2405,
+          "actual_units": 117900.0,
+          "rows": 2972
+        },
+        "10": {
+          "WAPE": 0.5868,
+          "Bias": 0.1758,
+          "actual_units": 124755.0,
+          "rows": 2974
+        },
+        "11": {
+          "WAPE": 0.5937,
+          "Bias": 0.2369,
+          "actual_units": 117757.0,
+          "rows": 2951
+        },
+        "12": {
+          "WAPE": 0.4796,
+          "Bias": 0.0639,
+          "actual_units": 137087.0,
+          "rows": 2972
+        },
+        "13": {
+          "WAPE": 0.487,
+          "Bias": 0.0081,
+          "actual_units": 145191.0,
+          "rows": 2972
+        },
+        "14": {
+          "WAPE": 0.4744,
+          "Bias": -0.0208,
+          "actual_units": 149162.0,
+          "rows": 2966
+        },
+        "15": {
+          "WAPE": 0.5346,
+          "Bias": 0.032,
+          "actual_units": 141771.0,
+          "rows": 2977
+        },
+        "16": {
+          "WAPE": 0.5621,
+          "Bias": 0.0045,
+          "actual_units": 145247.0,
+          "rows": 2970
+        },
+        "17": {
+          "WAPE": 0.6074,
+          "Bias": 0.1088,
+          "actual_units": 132924.0,
+          "rows": 2989
+        },
+        "18": {
+          "WAPE": 0.4644,
+          "Bias": -0.0662,
+          "actual_units": 157227.0,
+          "rows": 2991
+        },
+        "19": {
+          "WAPE": 0.4752,
+          "Bias": -0.0812,
+          "actual_units": 159688.0,
+          "rows": 2977
+        }
+      },
+      "intermittency_class": {
+        "Erratic": {
+          "WAPE": 0.452,
+          "Bias": 0.2117,
+          "actual_units": 97329.0,
+          "rows": 2706
+        },
+        "Insufficient_History": {
+          "WAPE": 0.9718,
+          "Bias": -0.6976,
+          "actual_units": 7155.0,
+          "rows": 168
+        },
+        "Intermittent": {
+          "WAPE": 1.0421,
+          "Bias": 0.0544,
+          "actual_units": 636165.0,
+          "rows": 13347
+        },
+        "Lumpy": {
+          "WAPE": 1.0046,
+          "Bias": 0.1914,
+          "actual_units": 37958.0,
+          "rows": 897
+        },
+        "No_History": {
+          "WAPE": 0.9508,
+          "Bias": 0.5915,
+          "actual_units": 10482.0,
+          "rows": 357
+        },
+        "Smooth": {
+          "WAPE": 0.3355,
+          "Bias": 0.0525,
+          "actual_units": 1829087.0,
+          "rows": 38938
+        }
+      }
+    },
+    "Model_LGBM": {
+      "overall": {
+        "WAPE": 0.2986,
+        "Bias": 0.0353,
+        "actual_units": 2618176.0,
+        "rows": 56413
+      },
+      "Product_Family": {
+        "Brake & Safety Systems": {
+          "WAPE": 0.2772,
+          "Bias": -0.0331,
+          "actual_units": 489960.0,
+          "rows": 7858
+        },
+        "Chassis & Structural": {
+          "WAPE": 0.2902,
+          "Bias": -0.0205,
+          "actual_units": 406769.0,
+          "rows": 8329
+        },
+        "Electrical Assemblies": {
+          "WAPE": 0.3477,
+          "Bias": 0.1364,
+          "actual_units": 258723.0,
+          "rows": 8065
+        },
+        "Hydraulic Systems": {
+          "WAPE": 0.3268,
+          "Bias": 0.0979,
+          "actual_units": 308125.0,
+          "rows": 8652
+        },
+        "Powertrain Components": {
+          "WAPE": 0.2955,
+          "Bias": 0.0628,
+          "actual_units": 345199.0,
+          "rows": 7996
+        },
+        "Precision Machined Parts": {
+          "WAPE": 0.298,
+          "Bias": 0.0714,
+          "actual_units": 406320.0,
+          "rows": 8064
+        },
+        "Thermal Management": {
+          "WAPE": 0.2829,
+          "Bias": 0.0019,
+          "actual_units": 403080.0,
+          "rows": 7449
+        }
+      },
+      "Region": {
+        "Asia Pacific": {
+          "WAPE": 0.279,
+          "Bias": 0.0304,
+          "actual_units": 482905.0,
+          "rows": 9413
+        },
+        "Europe": {
+          "WAPE": 0.2672,
+          "Bias": 0.0244,
+          "actual_units": 495864.0,
+          "rows": 9443
+        },
+        "India": {
+          "WAPE": 0.3127,
+          "Bias": 0.0359,
+          "actual_units": 474481.0,
+          "rows": 9521
+        },
+        "Latin America": {
+          "WAPE": 0.3221,
+          "Bias": 0.0162,
+          "actual_units": 433284.0,
+          "rows": 9368
+        },
+        "Middle East & Africa": {
+          "WAPE": 0.3877,
+          "Bias": 0.1102,
+          "actual_units": 240507.0,
+          "rows": 9559
+        },
+        "North America": {
+          "WAPE": 0.2713,
+          "Bias": 0.0306,
+          "actual_units": 491135.0,
+          "rows": 9109
+        }
+      },
+      "horizon": {
+        "1": {
+          "WAPE": 0.2717,
+          "Bias": -0.0396,
+          "actual_units": 149433.0,
+          "rows": 2963
+        },
+        "2": {
+          "WAPE": 0.2631,
+          "Bias": -0.0256,
+          "actual_units": 147806.0,
+          "rows": 2949
+        },
+        "3": {
+          "WAPE": 0.2854,
+          "Bias": 0.0369,
+          "actual_units": 132665.0,
+          "rows": 2977
+        },
+        "4": {
+          "WAPE": 0.2974,
+          "Bias": 0.0664,
+          "actual_units": 130944.0,
+          "rows": 2963
+        },
+        "5": {
+          "WAPE": 0.319,
+          "Bias": 0.081,
+          "actual_units": 120637.0,
+          "rows": 2967
+        },
+        "6": {
+          "WAPE": 0.2987,
+          "Bias": 0.0899,
+          "actual_units": 139461.0,
+          "rows": 2974
+        },
+        "7": {
+          "WAPE": 0.3098,
+          "Bias": 0.1086,
+          "actual_units": 136848.0,
+          "rows": 2959
+        },
+        "8": {
+          "WAPE": 0.3123,
+          "Bias": 0.1157,
+          "actual_units": 131673.0,
+          "rows": 2950
+        },
+        "9": {
+          "WAPE": 0.3293,
+          "Bias": 0.1333,
+          "actual_units": 117900.0,
+          "rows": 2972
+        },
+        "10": {
+          "WAPE": 0.3253,
+          "Bias": 0.1022,
+          "actual_units": 124755.0,
+          "rows": 2974
+        },
+        "11": {
+          "WAPE": 0.3293,
+          "Bias": 0.131,
+          "actual_units": 117757.0,
+          "rows": 2951
+        },
+        "12": {
+          "WAPE": 0.2999,
+          "Bias": 0.0732,
+          "actual_units": 137087.0,
+          "rows": 2972
+        },
+        "13": {
+          "WAPE": 0.2944,
+          "Bias": 0.0038,
+          "actual_units": 145191.0,
+          "rows": 2972
+        },
+        "14": {
+          "WAPE": 0.2867,
+          "Bias": -0.0173,
+          "actual_units": 149162.0,
+          "rows": 2966
+        },
+        "15": {
+          "WAPE": 0.2986,
+          "Bias": -0.0161,
+          "actual_units": 141771.0,
+          "rows": 2977
+        },
+        "16": {
+          "WAPE": 0.3064,
+          "Bias": -0.0229,
+          "actual_units": 145247.0,
+          "rows": 2970
+        },
+        "17": {
+          "WAPE": 0.3042,
+          "Bias": 0.0007,
+          "actual_units": 132924.0,
+          "rows": 2989
+        },
+        "18": {
+          "WAPE": 0.2858,
+          "Bias": -0.0275,
+          "actual_units": 157227.0,
+          "rows": 2991
+        },
+        "19": {
+          "WAPE": 0.2802,
+          "Bias": -0.0374,
+          "actual_units": 159688.0,
+          "rows": 2977
+        }
+      },
+      "intermittency_class": {
+        "Erratic": {
+          "WAPE": 0.3945,
+          "Bias": 0.1979,
+          "actual_units": 97329.0,
+          "rows": 2706
+        },
+        "Insufficient_History": {
+          "WAPE": 0.8437,
+          "Bias": -0.5131,
+          "actual_units": 7155.0,
+          "rows": 168
+        },
+        "Intermittent": {
+          "WAPE": 0.2898,
+          "Bias": 0.0062,
+          "actual_units": 636165.0,
+          "rows": 13347
+        },
+        "Lumpy": {
+          "WAPE": 0.3424,
+          "Bias": 0.0292,
+          "actual_units": 37958.0,
+          "rows": 897
+        },
+        "No_History": {
+          "WAPE": 0.6993,
+          "Bias": -0.3354,
+          "actual_units": 10482.0,
+          "rows": 357
+        },
+        "Smooth": {
+          "WAPE": 0.2911,
+          "Bias": 0.0411,
+          "actual_units": 1829087.0,
+          "rows": 38938
+        }
+      }
+    },
+    "Model_LGBM_alt_objectives": {
+      "tweedie_overall": {
+        "WAPE": 0.3126,
+        "Bias": 0.0964,
+        "actual_units": 2618176.0,
+        "rows": 56413
+      },
+      "regression_l1_overall": {
+        "WAPE": 0.2986,
+        "Bias": 0.0353,
+        "actual_units": 2618176.0,
+        "rows": 56413
+      }
+    }
+  }
+}
