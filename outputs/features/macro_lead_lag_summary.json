@@ -1,0 +1,264 @@
+{
+  "method": {
+    "demand": "average units per active SKU-Region (units > 0) per family-month, 2019-01..2026-10",
+    "macro": "lags 0..6 on macro(t-lag) vs demand(t); level and YoY % (Auto_Production_YoY_Pct uses its own level)",
+    "significance": "Pearson/Spearman p-values are unadjusted; bh_q is Benjamini-Hochberg over all rows; monthly series are autocorrelated so p-values overstate evidence"
+  },
+  "best_lead_by_family": {
+    "Brake & Safety Systems": {
+      "level": {
+        "indicator": "Auto_Production_YoY_Pct",
+        "lag_months": 1,
+        "pearson_r": 0.641,
+        "p_value": 4.6982624272413485e-12,
+        "bh_q": 6.038422529438061e-11,
+        "spearman_r": 0.33,
+        "n": 93
+      },
+      "yoy_pct": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.723,
+        "p_value": 2.5071011446305237e-14,
+        "bh_q": 4.571086738117049e-13,
+        "spearman_r": 0.251,
+        "n": 81
+      },
+      "overall": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "metric_type": "yoy_pct",
+        "pearson_r": 0.723,
+        "p_value": 2.5071011446305237e-14,
+        "bh_q": 4.571086738117049e-13
+      }
+    },
+    "Chassis & Structural": {
+      "level": {
+        "indicator": "Auto_Production_YoY_Pct",
+        "lag_months": 1,
+        "pearson_r": 0.564,
+        "p_value": 4.019339910310126e-09,
+        "bh_q": 2.8388851258406653e-08,
+        "spearman_r": 0.155,
+        "n": 93
+      },
+      "yoy_pct": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.773,
+        "p_value": 2.8416680450421995e-17,
+        "bh_q": 7.186670152622854e-16,
+        "spearman_r": 0.433,
+        "n": 81
+      },
+      "overall": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "metric_type": "yoy_pct",
+        "pearson_r": 0.773,
+        "p_value": 2.8416680450421995e-17,
+        "bh_q": 7.186670152622854e-16
+      }
+    },
+    "Electrical Assemblies": {
+      "level": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.673,
+        "p_value": 1.4787659809094702e-13,
+        "bh_q": 2.5203315848544015e-12,
+        "spearman_r": 0.423,
+        "n": 93
+      },
+      "yoy_pct": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.915,
+        "p_value": 6.74810928685725e-33,
+        "bh_q": 2.6452588404480418e-30,
+        "spearman_r": 0.783,
+        "n": 81
+      },
+      "overall": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "metric_type": "yoy_pct",
+        "pearson_r": 0.915,
+        "p_value": 6.74810928685725e-33,
+        "bh_q": 2.6452588404480418e-30
+      }
+    },
+    "Hydraulic Systems": {
+      "level": {
+        "indicator": "ISM_Manufacturing_PMI",
+        "lag_months": 2,
+        "pearson_r": 0.829,
+        "p_value": 1.990701151651215e-24,
+        "bh_q": 1.4188270026314112e-22,
+        "spearman_r": 0.824,
+        "n": 92
+      },
+      "yoy_pct": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.954,
+        "p_value": 6.1363923638822305e-43,
+        "bh_q": 4.8109316132836685e-40,
+        "spearman_r": 0.886,
+        "n": 81
+      },
+      "overall": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "metric_type": "yoy_pct",
+        "pearson_r": 0.954,
+        "p_value": 6.1363923638822305e-43,
+        "bh_q": 4.8109316132836685e-40
+      }
+    },
+    "Powertrain Components": {
+      "level": {
+        "indicator": "Auto_Production_YoY_Pct",
+        "lag_months": 3,
+        "pearson_r": 0.618,
+        "p_value": 6.951816668263583e-11,
+        "bh_q": 7.078213334959284e-10,
+        "spearman_r": 0.337,
+        "n": 91
+      },
+      "yoy_pct": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.875,
+        "p_value": 1.44683273193952e-26,
+        "bh_q": 1.4178960773007298e-24,
+        "spearman_r": 0.668,
+        "n": 81
+      },
+      "overall": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "metric_type": "yoy_pct",
+        "pearson_r": 0.875,
+        "p_value": 1.44683273193952e-26,
+        "bh_q": 1.4178960773007298e-24
+      }
+    },
+    "Precision Machined Parts": {
+      "level": {
+        "indicator": "ISM_Manufacturing_PMI",
+        "lag_months": 1,
+        "pearson_r": 0.643,
+        "p_value": 3.557967346114318e-12,
+        "bh_q": 4.649077332256042e-11,
+        "spearman_r": 0.592,
+        "n": 93
+      },
+      "yoy_pct": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.902,
+        "p_value": 1.6209113602232156e-30,
+        "bh_q": 4.2359816880500035e-28,
+        "spearman_r": 0.692,
+        "n": 81
+      },
+      "overall": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "metric_type": "yoy_pct",
+        "pearson_r": 0.902,
+        "p_value": 1.6209113602232156e-30,
+        "bh_q": 4.2359816880500035e-28
+      }
+    },
+    "Thermal Management": {
+      "level": {
+        "indicator": "Fuel_Price_Index",
+        "lag_months": 6,
+        "pearson_r": -0.588,
+        "p_value": 1.7486652391399202e-09,
+        "bh_q": 1.3440721053781348e-08,
+        "spearman_r": -0.61,
+        "n": 88
+      },
+      "yoy_pct": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "pearson_r": 0.851,
+        "p_value": 7.960020130302817e-24,
+        "bh_q": 5.200546485131174e-22,
+        "spearman_r": 0.634,
+        "n": 81
+      },
+      "overall": {
+        "indicator": "New_Vehicle_Orders_Index",
+        "lag_months": 1,
+        "metric_type": "yoy_pct",
+        "pearson_r": 0.851,
+        "p_value": 7.960020130302817e-24,
+        "bh_q": 5.200546485131174e-22
+      }
+    }
+  },
+  "ev_adoption_vs_demand": {
+    "EV": {
+      "level": {
+        "n": 85,
+        "pearson_r": 0.963,
+        "p_value": 3.2397344486771525e-49,
+        "spearman_r": 0.983,
+        "spearman_p": 4.0354748406808433e-63
+      },
+      "yoy_pct": {
+        "n": 73,
+        "pearson_r": 0.428,
+        "p_value": 0.00015857831375467622,
+        "spearman_r": 0.522,
+        "spearman_p": 2.216442646683348e-06
+      },
+      "avg_units_trend_per_year": 8.51,
+      "mean_units_per_active_row": 31.81
+    },
+    "ICE": {
+      "level": {
+        "n": 94,
+        "pearson_r": -0.746,
+        "p_value": 6.182339777797581e-18,
+        "spearman_r": -0.702,
+        "spearman_p": 3.1473923142101412e-15
+      },
+      "yoy_pct": {
+        "n": 82,
+        "pearson_r": 0.05,
+        "p_value": 0.658066760414279,
+        "spearman_r": -0.163,
+        "spearman_p": 0.14351768076402785
+      },
+      "avg_units_trend_per_year": -5.16,
+      "mean_units_per_active_row": 59.78
+    },
+    "Universal": {
+      "level": {
+        "n": 94,
+        "pearson_r": -0.066,
+        "p_value": 0.5255651912185,
+        "spearman_r": -0.071,
+        "spearman_p": 0.4962744754461489
+      },
+      "yoy_pct": {
+        "n": 82,
+        "pearson_r": 0.154,
+        "p_value": 0.1657728157297384,
+        "spearman_r": 0.036,
+        "spearman_p": 0.745102669392938
+      },
+      "avg_units_trend_per_year": -0.24,
+      "mean_units_per_active_row": 58.01
+    }
+  },
+  "n_tests": 784,
+  "n_p_below_0_05_raw": 454,
+  "n_bh_q_below_0_05": 420
+}

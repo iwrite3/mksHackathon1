@@ -1,0 +1,24 @@
+SKU_ID,Region,switch_month,type,old_customer,new_customer,pre_mean_monthly_units,post_mean_monthly_units,pre_months,post_months
+BSS-001,Asia Pacific,2022-09,within_train,Helios Auto Parts,Crestline Manufacturing,57.0,51.416666666666664,44,48
+BSS-024,Asia Pacific,2024-04,within_train,Solaris Automotive,Meridian Assembly,52.06349206349206,86.74193548387096,63,31
+BSS-081,North America,2025-01,within_train,Nexon Motor Group,Apex Tier One,53.09722222222222,30.863636363636363,72,22
+CSS-066,Latin America,2024-12,within_train,Helios Auto Parts,Apex Tier One,31.059701492537314,49.17391304347826,67,23
+CSS-085,India,2022-07,within_train,Crestline Manufacturing,Helios Auto Parts,45.07142857142857,23.78846153846154,42,52
+ELA-023,Europe,2024-11,within_train,Apex Tier One,Quantum Drive Systems,23.314285714285713,37.25,70,24
+ELA-063,India,2024-06,within_train,Quantum Drive Systems,Apex Tier One,4.5,10.758620689655173,38,29
+HYD-001,Asia Pacific,2024-05,within_train,Meridian Assembly,Orion Driveline,14.047619047619047,25.066666666666666,63,30
+HYD-009,Europe,2024-05,within_train,Nexon Motor Group,Apex Tier One,44.25396825396825,34.36666666666667,63,30
+HYD-013,North America,2022-10,within_train,Nexon Motor Group,Crestline Manufacturing,31.511111111111113,24.510204081632654,45,49
+HYD-055,Asia Pacific,2022-09,within_train,Orion Driveline,Helios Auto Parts,18.977272727272727,35.08163265306123,44,49
+HYD-059,India,2024-10,within_train,Crestline Manufacturing,Vantara Auto,15.072463768115941,28.44,69,25
+PMP-015,Europe,2025-04,within_train,Crestline Manufacturing,Apex Tier One,81.72,55.166666666666664,75,18
+PMP-032,Europe,2023-09,within_train,Solaris Automotive,Quantum Drive Systems,36.75,72.56756756756756,56,37
+PMP-047,North America,2023-01,within_train,Vantara Auto,Solaris Automotive,82.45833333333333,55.369565217391305,48,46
+PMP-074,Latin America,2023-12,within_train,Orion Driveline,Apex Tier One,38.793103448275865,58.74285714285714,58,35
+PTC-034,India,2024-05,within_train,Nexon Motor Group,Meridian Assembly,50.38775510204081,47.63333333333333,49,30
+PTC-050,Europe,2025-05,within_train,Helios Auto Parts,Quantum Drive Systems,36.48,25.444444444444443,75,18
+THM-003,Latin America,2025-01,within_train,Meridian Assembly,Solaris Automotive,10.36231884057971,21.636363636363637,69,22
+THM-017,Europe,2023-01,within_train,Solaris Automotive,Nexon Motor Group,29.354166666666668,53.21739130434783,48,46
+THM-020,India,2025-01,within_train,Orion Driveline,Crestline Manufacturing,86.43055555555556,64.9090909090909,72,22
+THM-026,Latin America,2023-05,within_train,Vantara Auto,Quantum Drive Systems,53.42307692307692,114.11904761904762,52,42
+THM-047,India,2025-01,within_train,Apex Tier One,Helios Auto Parts,45.875,64.9090909090909,72,22

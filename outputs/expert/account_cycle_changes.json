@@ -1,0 +1,527 @@
+{
+  "method": {
+    "clean_rows": "row_status != blank_units_unrecoverable and Region notna and Units_Clean notna",
+    "lost_account_rule": "non-EOL series, >=6 historical non-zero months, trailing run of >=6 consecutive observed-zero months through 2026-10 (missing months break the run)",
+    "cycle_rule": "median gap between non-zero months, Early 2019-2022 vs Recent 2023-2026, flag if |change| >= 1",
+    "switch_rule": "dominant customer by Units_Clean per month; a switch is a change between two runs of >=3 consecutive observed months; train_to_test compares last stable train customer with test customers"
+  },
+  "counts": {
+    "clean_series": 3083,
+    "lost_or_dormant": 15,
+    "cycle_tested": 2786,
+    "cycle_changed": 45,
+    "customer_switch_within_train": 23,
+    "customer_switch_train_to_test": 0
+  },
+  "lost_or_dormant": [
+    {
+      "SKU_ID": "BSS-034",
+      "Region": "North America",
+      "zero_months_through_2026_10": 10,
+      "last_nonzero_month": "2025-11",
+      "historical_nonzero_months": 76
+    },
+    {
+      "SKU_ID": "BSS-082",
+      "Region": "India",
+      "zero_months_through_2026_10": 10,
+      "last_nonzero_month": "2025-12",
+      "historical_nonzero_months": 83
+    },
+    {
+      "SKU_ID": "CSS-045",
+      "Region": "India",
+      "zero_months_through_2026_10": 12,
+      "last_nonzero_month": "2025-10",
+      "historical_nonzero_months": 75
+    },
+    {
+      "SKU_ID": "CSS-062",
+      "Region": "Asia Pacific",
+      "zero_months_through_2026_10": 13,
+      "last_nonzero_month": "2025-09",
+      "historical_nonzero_months": 81
+    },
+    {
+      "SKU_ID": "CSS-085",
+      "Region": "Europe",
+      "zero_months_through_2026_10": 11,
+      "last_nonzero_month": "2025-11",
+      "historical_nonzero_months": 83
+    },
+    {
+      "SKU_ID": "ELA-040",
+      "Region": "North America",
+      "zero_months_through_2026_10": 15,
+      "last_nonzero_month": "2025-07",
+      "historical_nonzero_months": 78
+    },
+    {
+      "SKU_ID": "ELA-055",
+      "Region": "Latin America",
+      "zero_months_through_2026_10": 10,
+      "last_nonzero_month": "2025-12",
+      "historical_nonzero_months": 84
+    },
+    {
+      "SKU_ID": "ELA-084",
+      "Region": "India",
+      "zero_months_through_2026_10": 12,
+      "last_nonzero_month": "2025-10",
+      "historical_nonzero_months": 81
+    },
+    {
+      "SKU_ID": "HYD-061",
+      "Region": "Europe",
+      "zero_months_through_2026_10": 12,
+      "last_nonzero_month": "2025-10",
+      "historical_nonzero_months": 82
+    },
+    {
+      "SKU_ID": "HYD-081",
+      "Region": "North America",
+      "zero_months_through_2026_10": 19,
+      "last_nonzero_month": "2025-03",
+      "historical_nonzero_months": 75
+    },
+    {
+      "SKU_ID": "PMP-022",
+      "Region": "India",
+      "zero_months_through_2026_10": 10,
+      "last_nonzero_month": "2025-12",
+      "historical_nonzero_months": 77
+    },
+    {
+      "SKU_ID": "PMP-076",
+      "Region": "India",
+      "zero_months_through_2026_10": 12,
+      "last_nonzero_month": "2025-10",
+      "historical_nonzero_months": 82
+    },
+    {
+      "SKU_ID": "PTC-002",
+      "Region": "North America",
+      "zero_months_through_2026_10": 17,
+      "last_nonzero_month": "2025-05",
+      "historical_nonzero_months": 39
+    },
+    {
+      "SKU_ID": "PTC-003",
+      "Region": "Europe",
+      "zero_months_through_2026_10": 12,
+      "last_nonzero_month": "2025-10",
+      "historical_nonzero_months": 75
+    },
+    {
+      "SKU_ID": "THM-015",
+      "Region": "North America",
+      "zero_months_through_2026_10": 16,
+      "last_nonzero_month": "2025-06",
+      "historical_nonzero_months": 78
+    }
+  ],
+  "cycle_changes": [
+    {
+      "SKU_ID": "BSS-003",
+      "Region": "Latin America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-008",
+      "Region": "India",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-014",
+      "Region": "Europe",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-019",
+      "Region": "India",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-050",
+      "Region": "North America",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-069",
+      "Region": "Asia Pacific",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-073",
+      "Region": "North America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-074",
+      "Region": "North America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "BSS-082",
+      "Region": "Asia Pacific",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 3.0,
+      "change_months": 2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "CSS-017",
+      "Region": "Asia Pacific",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "CSS-017",
+      "Region": "Middle East & Africa",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "CSS-020",
+      "Region": "North America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "CSS-056",
+      "Region": "Asia Pacific",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "CSS-059",
+      "Region": "Asia Pacific",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "CSS-060",
+      "Region": "Latin America",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "CSS-085",
+      "Region": "Asia Pacific",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-035",
+      "Region": "Europe",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-035",
+      "Region": "Middle East & Africa",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-039",
+      "Region": "Middle East & Africa",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-040",
+      "Region": "Asia Pacific",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-053",
+      "Region": "India",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-058",
+      "Region": "Europe",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-068",
+      "Region": "Asia Pacific",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-078",
+      "Region": "Latin America",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "ELA-086",
+      "Region": "Latin America",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "HYD-012",
+      "Region": "Latin America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "HYD-016",
+      "Region": "Latin America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 3.0,
+      "change_months": 2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "HYD-017",
+      "Region": "Middle East & Africa",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "HYD-024",
+      "Region": "Latin America",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "HYD-037",
+      "Region": "Europe",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "HYD-045",
+      "Region": "Asia Pacific",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "HYD-068",
+      "Region": "Asia Pacific",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-009",
+      "Region": "Asia Pacific",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-016",
+      "Region": "Asia Pacific",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-040",
+      "Region": "India",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-051",
+      "Region": "Middle East & Africa",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-059",
+      "Region": "India",
+      "early_median_gap": 2.0,
+      "recent_median_gap": 1.0,
+      "change_months": -1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-074",
+      "Region": "India",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-081",
+      "Region": "Latin America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PMP-083",
+      "Region": "Latin America",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PTC-007",
+      "Region": "North America",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PTC-019",
+      "Region": "Asia Pacific",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 2.0,
+      "change_months": 1.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PTC-058",
+      "Region": "Latin America",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "PTC-082",
+      "Region": "Europe",
+      "early_median_gap": 1.0,
+      "recent_median_gap": 3.0,
+      "change_months": 2.0,
+      "flag": true
+    },
+    {
+      "SKU_ID": "THM-044",
+      "Region": "Latin America",
+      "early_median_gap": 3.0,
+      "recent_median_gap": 1.0,
+      "change_months": -2.0,
+      "flag": true
+    }
+  ],
+  "master_vs_transactions": {
+    "PMP-004": {
+      "raw_sku_master_Business_Unit": "Power & Drive Systems",
+      "processed_sku_master_Business_Unit": "Advanced Manufacturing",
+      "contradiction_raw_master_vs_transactions": true,
+      "transaction_Business_Unit_counts_train": {
+        "Advanced Manufacturing": 524
+      },
+      "transaction_Business_Unit_counts_test": {
+        "Advanced Manufacturing": 114
+      },
+      "transaction_Business_Unit_counts_train_test_note": "transactions say Advanced Manufacturing"
+    },
+    "BSS-018": {
+      "raw_sku_master_Launch_Date": "2025-06",
+      "processed_sku_master_Launch_Month": "2025-02",
+      "first_positive_sale_month_train": "2025-02",
+      "positive_sale_rows_before_raw_master_launch": 16,
+      "examples_before_raw_launch": [
+        {
+          "Date": "2025-02",
+          "Units_Clean": 10.0
+        },
+        {
+          "Date": "2025-02",
+          "Units_Clean": 14.0
+        },
+        {
+          "Date": "2025-02",
+          "Units_Clean": 7.0
+        },
+        {
+          "Date": "2025-02",
+          "Units_Clean": 16.0
+        },
+        {
+          "Date": "2025-03",
+          "Units_Clean": 48.0
+        }
+      ]
+    }
+  }
+}

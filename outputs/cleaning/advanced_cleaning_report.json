@@ -1,0 +1,162 @@
+{
+  "generated_by": "src/06_clean_advanced.py",
+  "input_rows": 244566,
+  "true_price": {
+    "regimes": 4894,
+    "positive_prices": 208214,
+    "positive_prices_within_1c_of_regime_TP_pct": 99.281,
+    "sku_months": 50290,
+    "sku_months_where_month_mode_matches_regime_TP": 50276,
+    "sku_months_where_month_mode_differs_from_regime_TP": 14
+  },
+  "sign_flip_rows": 491,
+  "rule3": {
+    "price_only": 614,
+    "price_and_revenue": 1178,
+    "price_was_zero": 295,
+    "price_unresolved": 0,
+    "units_scale_10x_100x": 368,
+    "units_0p1x_ambiguous_unchanged": 425,
+    "revenue_recomputed": 737
+  },
+  "blank_units": {
+    "before": 3327,
+    "recovered_priority1_inventory": 84,
+    "priority1_revenue_agreement": "83 of 83",
+    "recovered_priority2_revenue": 2475,
+    "after": 768,
+    "unrecoverable_revenue_zero": 389,
+    "unrecoverable_revenue_missing": 379
+  },
+  "remaining_revenue_mismatch_gt_0p05": {
+    "count": 0,
+    "samples": []
+  },
+  "rule_counts": {
+    "sign_flip_units_and_revenue": 491,
+    "price_fixed_to_true_price (revenue already right)": 614,
+    "price_and_revenue_fixed_to_true_price (both were wrong)": 1178,
+    "  of which price was 0 with units > 0": 295,
+    "price deviation, not reconcilable (left unchanged)": 0,
+    "units_scale_error_fixed_to_revenue_over_true_price (10x/100x)": 368,
+    "units ~0.1x of revenue-implied (may be a revenue error): left unchanged": 425,
+    "price_minor_deviation_set_to_true_price": 0,
+    "revenue_recomputed_as_units_x_true_price": 737,
+    "units_recovered_from_inventory_Shipped_Units": 84,
+    "units_recovered_as_revenue_over_true_price": 2475,
+    "recovered_row_price_set_to_true_price": 13,
+    "recovered_row_revenue_reconciled_to_units_x_true_price": 1
+  },
+  "master_fix": {
+    "SKU_ID": "BSS-018",
+    "Launch_Date": "2025-06 -> 2025-02",
+    "Launch_Month": "2025-06 -> 2025-02"
+  },
+  "panel": {
+    "grid_cells": 284367,
+    "observed_outside_active_window": 1,
+    "row_status_counts": {
+      "observed_positive": 205632,
+      "missing_row": 39802,
+      "observed_zero": 35607,
+      "recovered_units": 2559,
+      "blank_units_unrecoverable": 768
+    },
+    "panel_rows": 284368
+  },
+  "rows_changed": {
+    "total": 5947,
+    "units": 3418,
+    "price": 1805,
+    "revenue": 2407
+  },
+  "macro": {
+    "fixes": [
+      {
+        "Date": "2023-05",
+        "fix": "ISM_Manufacturing_PMI 4.79 -> 47.9 (decimal shift)"
+      }
+    ],
+    "duplicate_months": [
+      {
+        "Date": "2022-06",
+        "candidates": [
+          {
+            "ISM_Manufacturing_PMI": 53.9,
+            "Auto_Production_YoY_Pct": 3.2,
+            "Vehicle_Inventory_Days": 33.9,
+            "Raw_Material_Cost_Index": 127.9,
+            "New_Vehicle_Orders_Index": 102.9,
+            "Industrial_Util_Rate_Pct": 80.0,
+            "Fuel_Price_Index": 142.8,
+            "EV_Adoption_Index": 68.6
+          },
+          {
+            "ISM_Manufacturing_PMI": 52.7,
+            "Auto_Production_YoY_Pct": 3.2,
+            "Vehicle_Inventory_Days": 33.9,
+            "Raw_Material_Cost_Index": 127.9,
+            "New_Vehicle_Orders_Index": 104.3,
+            "Industrial_Util_Rate_Pct": 80.0,
+            "Fuel_Price_Index": 142.8,
+            "EV_Adoption_Index": 68.6
+          }
+        ],
+        "neighbour_mean": {
+          "ISM_Manufacturing_PMI": 52.85,
+          "Auto_Production_YoY_Pct": 2.2,
+          "Vehicle_Inventory_Days": 33.55,
+          "Raw_Material_Cost_Index": 127.1,
+          "New_Vehicle_Orders_Index": 104.3,
+          "Industrial_Util_Rate_Pct": 79.75,
+          "Fuel_Price_Index": 138.15,
+          "EV_Adoption_Index": 68.35
+        },
+        "scores": [
+          9.75,
+          7.45
+        ],
+        "kept_candidate_index": 1
+      }
+    ],
+    "months": 113,
+    "nulls_before_interpolation": {
+      "ISM_Manufacturing_PMI": 0,
+      "Auto_Production_YoY_Pct": 0,
+      "Vehicle_Inventory_Days": 1,
+      "Raw_Material_Cost_Index": 0,
+      "New_Vehicle_Orders_Index": 1,
+      "Industrial_Util_Rate_Pct": 1,
+      "Fuel_Price_Index": 1,
+      "EV_Adoption_Index": 1
+    },
+    "interpolated_cells": [
+      {
+        "Date": "2019-07",
+        "column": "Vehicle_Inventory_Days",
+        "value": 69.7
+      },
+      {
+        "Date": "2023-08",
+        "column": "New_Vehicle_Orders_Index",
+        "value": 100.0
+      },
+      {
+        "Date": "2021-02",
+        "column": "Industrial_Util_Rate_Pct",
+        "value": 74.9
+      },
+      {
+        "Date": "2020-09",
+        "column": "Fuel_Price_Index",
+        "value": 70.9
+      },
+      {
+        "Date": "2024-11",
+        "column": "EV_Adoption_Index",
+        "value": 92.0
+      }
+    ],
+    "nulls_after": 0
+  }
+}

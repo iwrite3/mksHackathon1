@@ -1,0 +1,32 @@
+{
+  "method": "bottom-up sums from SKU-Region rows; each parent compared to the sum of its children",
+  "bottom_rows": 58219,
+  "max_abs_discrepancy_by_level": {
+    "SKU-Region -> SKU": 0.0,
+    "SKU -> Product_Family": 0.0,
+    "Product_Family -> Business_Unit": 0.0,
+    "Business_Unit -> Total": 0.0,
+    "SKU-Region -> Region": 0.0,
+    "Region -> Total": 0.0
+  },
+  "nodes": {
+    "SKU": 595,
+    "Product_Family": 7,
+    "Business_Unit": 5,
+    "Region": 6
+  },
+  "grand_total_units": 2840422,
+  "grand_total_P10_P50_P90": [
+    1750773,
+    2766984,
+    4041516
+  ],
+  "quantile_order_violations_at_aggregates": {
+    "SKU": 0,
+    "Product_Family": 0,
+    "Business_Unit": 0,
+    "Total": 0
+  },
+  "note": "Sums of quantile bands are additive bands, not exact quantiles of the aggregate; they are reported for coherence, not as calibrated aggregate intervals.",
+  "pass": true
+}

@@ -1,0 +1,746 @@
+{
+  "folds": {
+    "fold1": {
+      "origin": "2024-03",
+      "validation": "2024-04..2025-10"
+    },
+    "fold2": {
+      "origin": "2024-09",
+      "validation": "2024-10..2026-04"
+    },
+    "fold3": {
+      "origin": "2025-03",
+      "validation": "2025-04..2026-10"
+    }
+  },
+  "table": {
+    "SN12": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.3707,
+          "Bias": -0.068,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.3647,
+          "Bias": -0.0236,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.375,
+          "Bias": 0.048,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.3701,
+      "mean_Bias": -0.0145,
+      "fold3_WAPE": 0.375,
+      "fold3_Bias": 0.048
+    },
+    "MA6": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.5034,
+          "Bias": -0.0884,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.5148,
+          "Bias": 0.0398,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.5197,
+          "Bias": 0.06,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.5126,
+      "mean_Bias": 0.0038,
+      "fold3_WAPE": 0.5197,
+      "fold3_Bias": 0.06
+    },
+    "SBA": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.5078,
+          "Bias": -0.1587,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.4982,
+          "Bias": -0.0898,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.4953,
+          "Bias": -0.0575,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.5004,
+      "mean_Bias": -0.102,
+      "fold3_WAPE": 0.4953,
+      "fold3_Bias": -0.0575
+    },
+    "TSB": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.5036,
+          "Bias": -0.1201,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.4992,
+          "Bias": -0.0473,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.4986,
+          "Bias": -0.0127,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.5005,
+      "mean_Bias": -0.06,
+      "fold3_WAPE": 0.4986,
+      "fold3_Bias": -0.0127
+    },
+    "LGBM_L1": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.2933,
+          "Bias": -0.1446,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.2914,
+          "Bias": -0.0621,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.2939,
+          "Bias": -0.0274,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.2929,
+      "mean_Bias": -0.078,
+      "fold3_WAPE": 0.2939,
+      "fold3_Bias": -0.0274
+    },
+    "LGBM_TW": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.2864,
+          "Bias": -0.1031,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.2966,
+          "Bias": -0.0198,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.3032,
+          "Bias": -0.0048,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.2954,
+      "mean_Bias": -0.0426,
+      "fold3_WAPE": 0.3032,
+      "fold3_Bias": -0.0048
+    },
+    "LGBM_BLEND": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.2881,
+          "Bias": -0.1239,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.292,
+          "Bias": -0.041,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.2972,
+          "Bias": -0.0161,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.2924,
+      "mean_Bias": -0.0603,
+      "fold3_WAPE": 0.2972,
+      "fold3_Bias": -0.0161
+    },
+    "HYB_SBA": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.4662,
+          "Bias": -0.1289,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.4755,
+          "Bias": -0.0534,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.4808,
+          "Bias": -0.0322,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.4742,
+      "mean_Bias": -0.0715,
+      "fold3_WAPE": 0.4808,
+      "fold3_Bias": -0.0322
+    },
+    "HYB_TSB": {
+      "folds": {
+        "fold1": {
+          "WAPE": 0.4666,
+          "Bias": -0.1243,
+          "actual_units": 2744635.0,
+          "rows": 56848
+        },
+        "fold2": {
+          "WAPE": 0.4762,
+          "Bias": -0.0477,
+          "actual_units": 2674529.0,
+          "rows": 57252
+        },
+        "fold3": {
+          "WAPE": 0.4818,
+          "Bias": -0.0254,
+          "actual_units": 2690826.0,
+          "rows": 57534
+        }
+      },
+      "mean_WAPE": 0.4749,
+      "mean_Bias": -0.0658,
+      "fold3_WAPE": 0.4818,
+      "fold3_Bias": -0.0254
+    }
+  },
+  "best_model": "LGBM_BLEND",
+  "intermittent_lumpy": {
+    "SN12": {
+      "WAPE": 0.3598,
+      "Bias": -0.0297,
+      "actual_units": 2077924.0,
+      "rows": 42638
+    },
+    "MA6": {
+      "WAPE": 1.0168,
+      "Bias": -0.009,
+      "actual_units": 2077924.0,
+      "rows": 42638
+    },
+    "SBA": {
+      "WAPE": 0.9983,
+      "Bias": -0.1292,
+      "actual_units": 2077924.0,
+      "rows": 42638
+    },
+    "TSB": {
+      "WAPE": 1.001,
+      "Bias": -0.107,
+      "actual_units": 2077924.0,
+      "rows": 42638
+    },
+    "LGBM_BLEND": {
+      "WAPE": 0.289,
+      "Bias": -0.0859,
+      "actual_units": 2077924.0,
+      "rows": 42638
+    },
+    "HYB_SBA": {
+      "WAPE": 0.9983,
+      "Bias": -0.1292,
+      "actual_units": 2077924.0,
+      "rows": 42638
+    },
+    "HYB_TSB": {
+      "WAPE": 1.001,
+      "Bias": -0.107,
+      "actual_units": 2077924.0,
+      "rows": 42638
+    }
+  },
+  "breakdowns_best": {
+    "Product_Family": {
+      "Brake & Safety Systems": {
+        "WAPE": 0.278,
+        "Bias": -0.0853,
+        "actual_units": 1485107.0,
+        "rows": 23938
+      },
+      "Chassis & Structural": {
+        "WAPE": 0.2927,
+        "Bias": -0.0736,
+        "actual_units": 1235281.0,
+        "rows": 25135
+      },
+      "Electrical Assemblies": {
+        "WAPE": 0.3253,
+        "Bias": 0.0077,
+        "actual_units": 807927.0,
+        "rows": 24508
+      },
+      "Hydraulic Systems": {
+        "WAPE": 0.3039,
+        "Bias": -0.0435,
+        "actual_units": 976554.0,
+        "rows": 26257
+      },
+      "Powertrain Components": {
+        "WAPE": 0.2866,
+        "Bias": -0.0552,
+        "actual_units": 1074381.0,
+        "rows": 24477
+      },
+      "Precision Machined Parts": {
+        "WAPE": 0.2891,
+        "Bias": -0.0725,
+        "actual_units": 1288055.0,
+        "rows": 24656
+      },
+      "Thermal Management": {
+        "WAPE": 0.2873,
+        "Bias": -0.0699,
+        "actual_units": 1242685.0,
+        "rows": 22663
+      }
+    },
+    "Region": {
+      "Asia Pacific": {
+        "WAPE": 0.274,
+        "Bias": -0.0592,
+        "actual_units": 1485036.0,
+        "rows": 28636
+      },
+      "Europe": {
+        "WAPE": 0.259,
+        "Bias": -0.0651,
+        "actual_units": 1549259.0,
+        "rows": 28740
+      },
+      "India": {
+        "WAPE": 0.324,
+        "Bias": -0.087,
+        "actual_units": 1465589.0,
+        "rows": 28980
+      },
+      "Latin America": {
+        "WAPE": 0.3109,
+        "Bias": -0.0478,
+        "actual_units": 1330166.0,
+        "rows": 28527
+      },
+      "Middle East & Africa": {
+        "WAPE": 0.3621,
+        "Bias": -0.0435,
+        "actual_units": 746459.0,
+        "rows": 28982
+      },
+      "North America": {
+        "WAPE": 0.2638,
+        "Bias": -0.0528,
+        "actual_units": 1533481.0,
+        "rows": 27769
+      }
+    },
+    "intermittency_class": {
+      "Erratic": {
+        "WAPE": 0.3336,
+        "Bias": -0.0187,
+        "actual_units": 268660.0,
+        "rows": 7309
+      },
+      "Insufficient_History": {
+        "WAPE": 0.7354,
+        "Bias": -0.0231,
+        "actual_units": 21667.0,
+        "rows": 548
+      },
+      "Intermittent": {
+        "WAPE": 0.2857,
+        "Bias": -0.087,
+        "actual_units": 1971123.0,
+        "rows": 40078
+      },
+      "Lumpy": {
+        "WAPE": 0.3502,
+        "Bias": -0.0665,
+        "actual_units": 106801.0,
+        "rows": 2560
+      },
+      "No_Demand": {
+        "WAPE": 1.1175,
+        "Bias": -0.3844,
+        "actual_units": 4035.0,
+        "rows": 132
+      },
+      "No_History": {
+        "WAPE": 0.6324,
+        "Bias": -0.0196,
+        "actual_units": 58487.0,
+        "rows": 2146
+      },
+      "Smooth": {
+        "WAPE": 0.2859,
+        "Bias": -0.054,
+        "actual_units": 5679217.0,
+        "rows": 118861
+      }
+    },
+    "horizon_bucket": {
+      "h1-6": {
+        "WAPE": 0.2692,
+        "Bias": -0.0678,
+        "actual_units": 2604339.0,
+        "rows": 53830
+      },
+      "h13-19": {
+        "WAPE": 0.3101,
+        "Bias": -0.0471,
+        "actual_units": 2979812.0,
+        "rows": 63582
+      },
+      "h7-12": {
+        "WAPE": 0.2955,
+        "Bias": -0.0699,
+        "actual_units": 2525839.0,
+        "rows": 54222
+      }
+    }
+  },
+  "top25_gain": {
+    "L1": [
+      {
+        "feature": "seasonal_month_mean",
+        "gain": 17852074.1813,
+        "gain_share": 0.5089
+      },
+      {
+        "feature": "roll_std_12m",
+        "gain": 2606589.4598,
+        "gain_share": 0.0743
+      },
+      {
+        "feature": "roll_mean_24m",
+        "gain": 1822183.7603,
+        "gain_share": 0.0519
+      },
+      {
+        "feature": "is_expected_order_month",
+        "gain": 1740811.5186,
+        "gain_share": 0.0496
+      },
+      {
+        "feature": "adi",
+        "gain": 1460329.9026,
+        "gain_share": 0.0416
+      },
+      {
+        "feature": "roll_mean_12m",
+        "gain": 1301146.9605,
+        "gain_share": 0.0371
+      },
+      {
+        "feature": "zero_rate_24m",
+        "gain": 1045671.6959,
+        "gain_share": 0.0298
+      },
+      {
+        "feature": "roll_std_6m",
+        "gain": 726094.3442,
+        "gain_share": 0.0207
+      },
+      {
+        "feature": "zero_rate_12m",
+        "gain": 704902.1763,
+        "gain_share": 0.0201
+      },
+      {
+        "feature": "months_since_last_nonzero",
+        "gain": 687787.6007,
+        "gain_share": 0.0196
+      },
+      {
+        "feature": "is_holiday_month",
+        "gain": 687350.5598,
+        "gain_share": 0.0196
+      },
+      {
+        "feature": "roll_std_24m",
+        "gain": 653717.0123,
+        "gain_share": 0.0186
+      },
+      {
+        "feature": "active_months",
+        "gain": 282904.4593,
+        "gain_share": 0.0081
+      },
+      {
+        "feature": "roll_mean_3m",
+        "gain": 264732.148,
+        "gain_share": 0.0075
+      },
+      {
+        "feature": "roll_mean_6m",
+        "gain": 263966.5066,
+        "gain_share": 0.0075
+      },
+      {
+        "feature": "months_since_launch",
+        "gain": 256106.2394,
+        "gain_share": 0.0073
+      },
+      {
+        "feature": "nonzero_months",
+        "gain": 237150.0556,
+        "gain_share": 0.0068
+      },
+      {
+        "feature": "level_12m_effective",
+        "gain": 184153.9669,
+        "gain_share": 0.0052
+      },
+      {
+        "feature": "zero_rate_6m",
+        "gain": 166029.9442,
+        "gain_share": 0.0047
+      },
+      {
+        "feature": "EV_x_is_EV_SKU",
+        "gain": 120793.5042,
+        "gain_share": 0.0034
+      },
+      {
+        "feature": "Auto_Production_YoY_Pct_lag3",
+        "gain": 116978.9321,
+        "gain_share": 0.0033
+      },
+      {
+        "feature": "cv2",
+        "gain": 109611.1372,
+        "gain_share": 0.0031
+      },
+      {
+        "feature": "EV_x_is_ICE_SKU",
+        "gain": 107974.3853,
+        "gain_share": 0.0031
+      },
+      {
+        "feature": "holiday_na_retool",
+        "gain": 103607.5616,
+        "gain_share": 0.003
+      },
+      {
+        "feature": "holiday_eu_summer",
+        "gain": 101054.0368,
+        "gain_share": 0.0029
+      }
+    ],
+    "TW": [
+      {
+        "feature": "seasonal_month_mean",
+        "gain": 47867484.9627,
+        "gain_share": 0.5975
+      },
+      {
+        "feature": "roll_mean_24m",
+        "gain": 5423489.0103,
+        "gain_share": 0.0677
+      },
+      {
+        "feature": "roll_std_24m",
+        "gain": 4542472.3874,
+        "gain_share": 0.0567
+      },
+      {
+        "feature": "is_expected_order_month",
+        "gain": 3365370.9656,
+        "gain_share": 0.042
+      },
+      {
+        "feature": "roll_mean_12m",
+        "gain": 2558086.383,
+        "gain_share": 0.0319
+      },
+      {
+        "feature": "adi",
+        "gain": 1650698.9728,
+        "gain_share": 0.0206
+      },
+      {
+        "feature": "zero_rate_12m",
+        "gain": 1390269.0981,
+        "gain_share": 0.0174
+      },
+      {
+        "feature": "months_since_launch",
+        "gain": 1317249.8595,
+        "gain_share": 0.0164
+      },
+      {
+        "feature": "zero_rate_6m",
+        "gain": 921421.6485,
+        "gain_share": 0.0115
+      },
+      {
+        "feature": "roll_std_12m",
+        "gain": 798383.7018,
+        "gain_share": 0.01
+      },
+      {
+        "feature": "active_months",
+        "gain": 761725.6414,
+        "gain_share": 0.0095
+      },
+      {
+        "feature": "zero_rate_24m",
+        "gain": 716669.6359,
+        "gain_share": 0.0089
+      },
+      {
+        "feature": "cv2",
+        "gain": 643735.7856,
+        "gain_share": 0.008
+      },
+      {
+        "feature": "roll_mean_3m",
+        "gain": 595634.8719,
+        "gain_share": 0.0074
+      },
+      {
+        "feature": "nonzero_months",
+        "gain": 574514.8509,
+        "gain_share": 0.0072
+      },
+      {
+        "feature": "roll_mean_6m",
+        "gain": 410778.37,
+        "gain_share": 0.0051
+      },
+      {
+        "feature": "zero_rate_3m",
+        "gain": 378780.4741,
+        "gain_share": 0.0047
+      },
+      {
+        "feature": "EV_x_is_EV_SKU",
+        "gain": 301251.6967,
+        "gain_share": 0.0038
+      },
+      {
+        "feature": "roll_std_6m",
+        "gain": 295007.7622,
+        "gain_share": 0.0037
+      },
+      {
+        "feature": "EV_x_is_ICE_SKU",
+        "gain": 277255.5706,
+        "gain_share": 0.0035
+      },
+      {
+        "feature": "Auto_Production_YoY_Pct_lag3",
+        "gain": 265241.7273,
+        "gain_share": 0.0033
+      },
+      {
+        "feature": "order_gap_months",
+        "gain": 259658.7943,
+        "gain_share": 0.0032
+      },
+      {
+        "feature": "is_holiday_month",
+        "gain": 257232.136,
+        "gain_share": 0.0032
+      },
+      {
+        "feature": "seasonal_fallback",
+        "gain": 241859.0102,
+        "gain_share": 0.003
+      },
+      {
+        "feature": "months_since_last_nonzero",
+        "gain": 238904.2675,
+        "gain_share": 0.003
+      }
+    ]
+  },
+  "rule5_post_eol_test_rows": 156,
+  "rule5_pre_launch_test_rows": 0,
+  "test_total_forecast_units": 2840422.0,
+  "core_total_forecast_units": 2650305.0,
+  "settings": {
+    "rounds": 400,
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_data_in_leaf": 200,
+    "origin_stride_months": 3,
+    "sba_tsb_alpha": 0.1,
+    "horizon": 19,
+    "origins": [
+      "2020-01",
+      "2020-04",
+      "2020-07",
+      "2020-10",
+      "2021-01",
+      "2021-04",
+      "2021-07",
+      "2021-10",
+      "2022-01",
+      "2022-04",
+      "2022-07",
+      "2022-10",
+      "2023-01",
+      "2023-04",
+      "2023-07",
+      "2023-10",
+      "2024-01",
+      "2024-03",
+      "2024-04",
+      "2024-07",
+      "2024-09",
+      "2024-10",
+      "2025-01",
+      "2025-03",
+      "2025-04",
+      "2025-07",
+      "2025-10",
+      "2026-01",
+      "2026-04",
+      "2026-07"
+    ]
+  }
+}

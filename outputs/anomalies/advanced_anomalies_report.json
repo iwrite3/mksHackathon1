@@ -1,0 +1,1125 @@
+{
+  "generated_by": "src/07_anomalies_advanced.py",
+  "parameters": {
+    "local_baseline": "median of +/-3 valid months, centre excluded, min 5 units",
+    "hidden": {
+      "drop_below_x_baseline": 0.45,
+      "rebound_mean_t1_t2_x_baseline": 0.75,
+      "classes": [
+        "Smooth",
+        "Erratic"
+      ],
+      "min_nonzero_share_of_active": 0.75
+    },
+    "early_buying_lift": 1.25,
+    "holiday_dip_threshold": 0.8,
+    "structural": {
+      "threshold": 0.4,
+      "window_months": 6,
+      "ramp_up_months": 12
+    }
+  },
+  "documented": {
+    "matched_train_cells": 4981,
+    "unmatched_inventory_rows": 26,
+    "unmatched_documented_rows": 24,
+    "unmatched_panel_status": {
+      "missing_row": 24
+    },
+    "requested_minus_units_sold_on_documented": 95223.0,
+    "requested_minus_shipped_on_unmatched": 390.0,
+    "unmatched_samples": [
+      {
+        "Date": "2021-04",
+        "SKU_ID": "ELA-031",
+        "Region": "Asia Pacific",
+        "Requested_Units": 52,
+        "Shipped_Units": 46,
+        "Lost_Units": 6,
+        "Backordered_Units": 0
+      },
+      {
+        "Date": "2021-05",
+        "SKU_ID": "ELA-001",
+        "Region": "India",
+        "Requested_Units": 35,
+        "Shipped_Units": 24,
+        "Lost_Units": 11,
+        "Backordered_Units": 0
+      },
+      {
+        "Date": "2021-06",
+        "SKU_ID": "ELA-064",
+        "Region": "Latin America",
+        "Requested_Units": 42,
+        "Shipped_Units": 24,
+        "Lost_Units": 18,
+        "Backordered_Units": 0
+      },
+      {
+        "Date": "2021-08",
+        "SKU_ID": "ELA-053",
+        "Region": "Asia Pacific",
+        "Requested_Units": 56,
+        "Shipped_Units": 34,
+        "Lost_Units": 22,
+        "Backordered_Units": 0
+      },
+      {
+        "Date": "2021-10",
+        "SKU_ID": "ELA-060",
+        "Region": "Asia Pacific",
+        "Requested_Units": 32,
+        "Shipped_Units": 20,
+        "Lost_Units": 12,
+        "Backordered_Units": 0
+      }
+    ]
+  },
+  "hidden": {
+    "gated_series": 2298,
+    "strong_family_months": 19,
+    "hidden_stockouts": 0,
+    "estimated_lost_units": 0.0,
+    "gate": ">= 10 documented rows OR >= 0.05 share of active series",
+    "samples": []
+  },
+  "early_buying": {
+    "method": "same-calendar-month median in other years, excluding event-affected months",
+    "pre_hike_rows": 30730,
+    "flagged_cells": 3771,
+    "pairs": [
+      {
+        "event": "EV-007",
+        "Sales_Channel": "Aftermarket",
+        "actual": 35705.0,
+        "expected": 33937.5,
+        "rows": 582,
+        "sa_lift_pct": 5.21,
+        "positive": true
+      },
+      {
+        "event": "EV-007",
+        "Sales_Channel": "Direct OEM",
+        "actual": 87700.0,
+        "expected": 85083.5,
+        "rows": 1374,
+        "sa_lift_pct": 3.08,
+        "positive": true
+      },
+      {
+        "event": "EV-007",
+        "Sales_Channel": "Export",
+        "actual": 13908.0,
+        "expected": 14197.5,
+        "rows": 273,
+        "sa_lift_pct": -2.04,
+        "positive": false
+      },
+      {
+        "event": "EV-007",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 64432.0,
+        "expected": 64958.5,
+        "rows": 1051,
+        "sa_lift_pct": -0.81,
+        "positive": false
+      },
+      {
+        "event": "EV-017",
+        "Sales_Channel": "Aftermarket",
+        "actual": 40253.0,
+        "expected": 34769.0,
+        "rows": 606,
+        "sa_lift_pct": 15.77,
+        "positive": true
+      },
+      {
+        "event": "EV-017",
+        "Sales_Channel": "Direct OEM",
+        "actual": 97171.0,
+        "expected": 87496.0,
+        "rows": 1458,
+        "sa_lift_pct": 11.06,
+        "positive": true
+      },
+      {
+        "event": "EV-017",
+        "Sales_Channel": "Export",
+        "actual": 16210.0,
+        "expected": 15156.0,
+        "rows": 299,
+        "sa_lift_pct": 6.95,
+        "positive": true
+      },
+      {
+        "event": "EV-017",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 76582.0,
+        "expected": 67068.5,
+        "rows": 1110,
+        "sa_lift_pct": 14.18,
+        "positive": true
+      },
+      {
+        "event": "EV-023",
+        "Sales_Channel": "Aftermarket",
+        "actual": 27891.0,
+        "expected": 36259.5,
+        "rows": 602,
+        "sa_lift_pct": -23.08,
+        "positive": false
+      },
+      {
+        "event": "EV-023",
+        "Sales_Channel": "Direct OEM",
+        "actual": 84015.0,
+        "expected": 87526.0,
+        "rows": 1398,
+        "sa_lift_pct": -4.01,
+        "positive": false
+      },
+      {
+        "event": "EV-023",
+        "Sales_Channel": "Export",
+        "actual": 15060.0,
+        "expected": 16103.5,
+        "rows": 299,
+        "sa_lift_pct": -6.48,
+        "positive": false
+      },
+      {
+        "event": "EV-023",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 67023.0,
+        "expected": 69563.5,
+        "rows": 1083,
+        "sa_lift_pct": -3.65,
+        "positive": false
+      },
+      {
+        "event": "EV-027",
+        "Sales_Channel": "Aftermarket",
+        "actual": 32726.0,
+        "expected": 38979.0,
+        "rows": 707,
+        "sa_lift_pct": -16.04,
+        "positive": false
+      },
+      {
+        "event": "EV-027",
+        "Sales_Channel": "Direct OEM",
+        "actual": 96038.0,
+        "expected": 98662.5,
+        "rows": 1547,
+        "sa_lift_pct": -2.66,
+        "positive": false
+      },
+      {
+        "event": "EV-027",
+        "Sales_Channel": "Export",
+        "actual": 21612.0,
+        "expected": 26588.0,
+        "rows": 628,
+        "sa_lift_pct": -18.72,
+        "positive": false
+      },
+      {
+        "event": "EV-027",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 73194.0,
+        "expected": 76282.0,
+        "rows": 1321,
+        "sa_lift_pct": -4.05,
+        "positive": false
+      },
+      {
+        "event": "EV-031",
+        "Sales_Channel": "Aftermarket",
+        "actual": 43172.0,
+        "expected": 43280.5,
+        "rows": 767,
+        "sa_lift_pct": -0.25,
+        "positive": false
+      },
+      {
+        "event": "EV-031",
+        "Sales_Channel": "Direct OEM",
+        "actual": 101882.0,
+        "expected": 102031.5,
+        "rows": 1714,
+        "sa_lift_pct": -0.15,
+        "positive": false
+      },
+      {
+        "event": "EV-031",
+        "Sales_Channel": "Export",
+        "actual": 25407.0,
+        "expected": 28122.0,
+        "rows": 695,
+        "sa_lift_pct": -9.65,
+        "positive": false
+      },
+      {
+        "event": "EV-031",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 96708.0,
+        "expected": 84436.5,
+        "rows": 1473,
+        "sa_lift_pct": 14.53,
+        "positive": true
+      },
+      {
+        "event": "EV-040",
+        "Sales_Channel": "Aftermarket",
+        "actual": 39208.0,
+        "expected": 43500.5,
+        "rows": 783,
+        "sa_lift_pct": -9.87,
+        "positive": false
+      },
+      {
+        "event": "EV-040",
+        "Sales_Channel": "Direct OEM",
+        "actual": 100338.0,
+        "expected": 105226.0,
+        "rows": 1772,
+        "sa_lift_pct": -4.65,
+        "positive": false
+      },
+      {
+        "event": "EV-040",
+        "Sales_Channel": "Export",
+        "actual": 27502.0,
+        "expected": 29817.5,
+        "rows": 730,
+        "sa_lift_pct": -7.77,
+        "positive": false
+      },
+      {
+        "event": "EV-040",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 80500.0,
+        "expected": 88834.0,
+        "rows": 1561,
+        "sa_lift_pct": -9.38,
+        "positive": false
+      },
+      {
+        "event": "EV-046",
+        "Sales_Channel": "Aftermarket",
+        "actual": 36331.0,
+        "expected": 36132.0,
+        "rows": 600,
+        "sa_lift_pct": 0.55,
+        "positive": true
+      },
+      {
+        "event": "EV-046",
+        "Sales_Channel": "Direct OEM",
+        "actual": 95750.0,
+        "expected": 87488.5,
+        "rows": 1444,
+        "sa_lift_pct": 9.44,
+        "positive": true
+      },
+      {
+        "event": "EV-046",
+        "Sales_Channel": "Export",
+        "actual": 17066.0,
+        "expected": 14558.0,
+        "rows": 299,
+        "sa_lift_pct": 17.23,
+        "positive": true
+      },
+      {
+        "event": "EV-046",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 73235.0,
+        "expected": 67652.5,
+        "rows": 1102,
+        "sa_lift_pct": 8.25,
+        "positive": true
+      },
+      {
+        "event": "EV-053",
+        "Sales_Channel": "Aftermarket",
+        "actual": 31636.0,
+        "expected": 37186.5,
+        "rows": 601,
+        "sa_lift_pct": -14.93,
+        "positive": false
+      },
+      {
+        "event": "EV-053",
+        "Sales_Channel": "Direct OEM",
+        "actual": 82556.0,
+        "expected": 91912.0,
+        "rows": 1441,
+        "sa_lift_pct": -10.18,
+        "positive": false
+      },
+      {
+        "event": "EV-053",
+        "Sales_Channel": "Export",
+        "actual": 14217.0,
+        "expected": 15955.5,
+        "rows": 303,
+        "sa_lift_pct": -10.9,
+        "positive": false
+      },
+      {
+        "event": "EV-053",
+        "Sales_Channel": "Tier-1 Distributor",
+        "actual": 64268.0,
+        "expected": 70856.5,
+        "rows": 1107,
+        "sa_lift_pct": -9.3,
+        "positive": false
+      }
+    ],
+    "pooled_by_channel": [
+      {
+        "Sales_Channel": "Aftermarket",
+        "sa_lift_pct": -5.63,
+        "rows": 5248.0
+      },
+      {
+        "Sales_Channel": "Direct OEM",
+        "sa_lift_pct": 0.0,
+        "rows": 12148.0
+      },
+      {
+        "Sales_Channel": "Export",
+        "sa_lift_pct": -5.93,
+        "rows": 3526.0
+      },
+      {
+        "Sales_Channel": "Tier-1 Distributor",
+        "sa_lift_pct": 1.07,
+        "rows": 9808.0
+      }
+    ],
+    "pooled_by_family": [
+      {
+        "Product_Family": "Brake & Safety Systems",
+        "sa_lift_pct": -1.43,
+        "rows": 4543.0
+      },
+      {
+        "Product_Family": "Chassis & Structural",
+        "sa_lift_pct": -6.45,
+        "rows": 4548.0
+      },
+      {
+        "Product_Family": "Electrical Assemblies",
+        "sa_lift_pct": -5.62,
+        "rows": 3375.0
+      },
+      {
+        "Product_Family": "Hydraulic Systems",
+        "sa_lift_pct": 5.0,
+        "rows": 4832.0
+      },
+      {
+        "Product_Family": "Powertrain Components",
+        "sa_lift_pct": 2.32,
+        "rows": 4620.0
+      },
+      {
+        "Product_Family": "Precision Machined Parts",
+        "sa_lift_pct": 1.52,
+        "rows": 4645.0
+      },
+      {
+        "Product_Family": "Thermal Management",
+        "sa_lift_pct": -4.24,
+        "rows": 4167.0
+      }
+    ]
+  },
+  "holiday": {
+    "events": 39,
+    "by_event_type": [
+      {
+        "holiday_type": "Lunar New Year holiday period",
+        "region": "Asia Pacific",
+        "cells": 342,
+        "lift_pct": -48.23,
+        "impacted_cells(<=80%)": 256
+      },
+      {
+        "holiday_type": "North American summer retooling weeks",
+        "region": "North America",
+        "cells": 335,
+        "lift_pct": -49.02,
+        "impacted_cells(<=80%)": 221
+      },
+      {
+        "holiday_type": "European summer plant shutdowns",
+        "region": "Europe",
+        "cells": 350,
+        "lift_pct": -65.94,
+        "impacted_cells(<=80%)": 310
+      },
+      {
+        "holiday_type": "North American summer retooling weeks",
+        "region": "North America",
+        "cells": 337,
+        "lift_pct": -61.34,
+        "impacted_cells(<=80%)": 277
+      },
+      {
+        "holiday_type": "European summer plant shutdowns",
+        "region": "Europe",
+        "cells": 390,
+        "lift_pct": -62.03,
+        "impacted_cells(<=80%)": 327
+      },
+      {
+        "holiday_type": "Lunar New Year holiday period",
+        "region": "Asia Pacific",
+        "cells": 317,
+        "lift_pct": -50.97,
+        "impacted_cells(<=80%)": 250
+      },
+      {
+        "holiday_type": "North American summer retooling weeks",
+        "region": "North America",
+        "cells": 320,
+        "lift_pct": -41.73,
+        "impacted_cells(<=80%)": 177
+      },
+      {
+        "holiday_type": "European summer plant shutdowns",
+        "region": "Europe",
+        "cells": 336,
+        "lift_pct": -65.45,
+        "impacted_cells(<=80%)": 295
+      },
+      {
+        "holiday_type": "Ramadan",
+        "region": "Middle East & Africa",
+        "cells": 407,
+        "lift_pct": -23.49,
+        "impacted_cells(<=80%)": 227
+      },
+      {
+        "holiday_type": "North American summer retooling weeks",
+        "region": "North America",
+        "cells": 401,
+        "lift_pct": -49.14,
+        "impacted_cells(<=80%)": 263
+      },
+      {
+        "holiday_type": "European summer plant shutdowns",
+        "region": "Europe",
+        "cells": 411,
+        "lift_pct": -62.23,
+        "impacted_cells(<=80%)": 343
+      },
+      {
+        "holiday_type": "Lunar New Year holiday period",
+        "region": "Asia Pacific",
+        "cells": 421,
+        "lift_pct": -45.42,
+        "impacted_cells(<=80%)": 302
+      },
+      {
+        "holiday_type": "Ramadan",
+        "region": "Middle East & Africa",
+        "cells": 419,
+        "lift_pct": -17.49,
+        "impacted_cells(<=80%)": 190
+      },
+      {
+        "holiday_type": "North American summer retooling weeks",
+        "region": "North America",
+        "cells": 414,
+        "lift_pct": -51.35,
+        "impacted_cells(<=80%)": 289
+      },
+      {
+        "holiday_type": "European summer plant shutdowns",
+        "region": "Europe",
+        "cells": 426,
+        "lift_pct": -60.77,
+        "impacted_cells(<=80%)": 366
+      },
+      {
+        "holiday_type": "Lunar New Year holiday period",
+        "region": "Asia Pacific",
+        "cells": 854,
+        "lift_pct": -23.28,
+        "impacted_cells(<=80%)": 411
+      },
+      {
+        "holiday_type": "Ramadan",
+        "region": "Middle East & Africa",
+        "cells": 422,
+        "lift_pct": -31.28,
+        "impacted_cells(<=80%)": 246
+      },
+      {
+        "holiday_type": "North American summer retooling weeks",
+        "region": "North America",
+        "cells": 422,
+        "lift_pct": -49.74,
+        "impacted_cells(<=80%)": 275
+      },
+      {
+        "holiday_type": "European summer plant shutdowns",
+        "region": "Europe",
+        "cells": 436,
+        "lift_pct": -62.23,
+        "impacted_cells(<=80%)": 382
+      },
+      {
+        "holiday_type": "Lunar New Year holiday period",
+        "region": "Asia Pacific",
+        "cells": 428,
+        "lift_pct": -48.22,
+        "impacted_cells(<=80%)": 327
+      },
+      {
+        "holiday_type": "Ramadan",
+        "region": "Middle East & Africa",
+        "cells": 421,
+        "lift_pct": -27.47,
+        "impacted_cells(<=80%)": 228
+      },
+      {
+        "holiday_type": "North American summer retooling weeks",
+        "region": "North America",
+        "cells": 421,
+        "lift_pct": -49.93,
+        "impacted_cells(<=80%)": 277
+      },
+      {
+        "holiday_type": "European summer plant shutdowns",
+        "region": "Europe",
+        "cells": 431,
+        "lift_pct": -62.37,
+        "impacted_cells(<=80%)": 375
+      }
+    ]
+  },
+  "structural": {
+    "method": "family-normalised series; 12m pre vs 12m post; >=50% shift; ramp-up excluded; pre-window median >= 10 units; max 2 non-overlapping per series",
+    "breaks": 1701,
+    "top_months": [
+      {
+        "Date": "2022-09",
+        "series": 74,
+        "up": 71,
+        "down": 3,
+        "median_change_pct": 92.96596086128088
+      },
+      {
+        "Date": "2022-10",
+        "series": 56,
+        "up": 52,
+        "down": 4,
+        "median_change_pct": 82.30239169309799
+      },
+      {
+        "Date": "2022-12",
+        "series": 48,
+        "up": 45,
+        "down": 3,
+        "median_change_pct": 69.07115248465742
+      },
+      {
+        "Date": "2022-01",
+        "series": 46,
+        "up": 45,
+        "down": 1,
+        "median_change_pct": 82.7263389505623
+      },
+      {
+        "Date": "2022-11",
+        "series": 44,
+        "up": 40,
+        "down": 4,
+        "median_change_pct": 70.48303395367489
+      },
+      {
+        "Date": "2020-01",
+        "series": 43,
+        "up": 35,
+        "down": 8,
+        "median_change_pct": 62.403291521167525
+      },
+      {
+        "Date": "2021-07",
+        "series": 39,
+        "up": 34,
+        "down": 5,
+        "median_change_pct": 76.89541287979482
+      },
+      {
+        "Date": "2021-01",
+        "series": 38,
+        "up": 16,
+        "down": 22,
+        "median_change_pct": -60.21716576880186
+      },
+      {
+        "Date": "2021-03",
+        "series": 35,
+        "up": 30,
+        "down": 5,
+        "median_change_pct": 82.40419443909248
+      },
+      {
+        "Date": "2021-06",
+        "series": 35,
+        "up": 24,
+        "down": 11,
+        "median_change_pct": 61.34818298114051
+      },
+      {
+        "Date": "2021-04",
+        "series": 35,
+        "up": 33,
+        "down": 2,
+        "median_change_pct": 73.88986080870143
+      },
+      {
+        "Date": "2020-10",
+        "series": 33,
+        "up": 31,
+        "down": 2,
+        "median_change_pct": 64.31016842141837
+      },
+      {
+        "Date": "2023-03",
+        "series": 32,
+        "up": 28,
+        "down": 4,
+        "median_change_pct": 70.28884527024039
+      },
+      {
+        "Date": "2021-10",
+        "series": 32,
+        "up": 30,
+        "down": 2,
+        "median_change_pct": 72.66492920027946
+      },
+      {
+        "Date": "2021-05",
+        "series": 31,
+        "up": 27,
+        "down": 4,
+        "median_change_pct": 65.81474061474542
+      }
+    ],
+    "by_family": [
+      {
+        "Product_Family": "Brake & Safety Systems",
+        "down": 26,
+        "up": 206
+      },
+      {
+        "Product_Family": "Chassis & Structural",
+        "down": 35,
+        "up": 226
+      },
+      {
+        "Product_Family": "Electrical Assemblies",
+        "down": 29,
+        "up": 197
+      },
+      {
+        "Product_Family": "Hydraulic Systems",
+        "down": 44,
+        "up": 215
+      },
+      {
+        "Product_Family": "Powertrain Components",
+        "down": 33,
+        "up": 218
+      },
+      {
+        "Product_Family": "Precision Machined Parts",
+        "down": 25,
+        "up": 242
+      },
+      {
+        "Product_Family": "Thermal Management",
+        "down": 25,
+        "up": 180
+      }
+    ],
+    "by_region": [
+      {
+        "Region": "Asia Pacific",
+        "down": 30,
+        "up": 215
+      },
+      {
+        "Region": "Europe",
+        "down": 19,
+        "up": 217
+      },
+      {
+        "Region": "India",
+        "down": 76,
+        "up": 289
+      },
+      {
+        "Region": "Latin America",
+        "down": 43,
+        "up": 281
+      },
+      {
+        "Region": "Middle East & Africa",
+        "down": 22,
+        "up": 317
+      },
+      {
+        "Region": "North America",
+        "down": 27,
+        "up": 165
+      }
+    ],
+    "sample_breaks": [
+      {
+        "SKU_ID": "BSS-001",
+        "Region": "Asia Pacific",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2021-07",
+        "t": 30,
+        "direction": "up",
+        "pre_median_raw": 60.5,
+        "post_median_raw": 67.0,
+        "change_pct_family_normalised": 53.55103852945289
+      },
+      {
+        "SKU_ID": "BSS-001",
+        "Region": "Latin America",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2022-11",
+        "t": 46,
+        "direction": "down",
+        "pre_median_raw": 10.0,
+        "post_median_raw": 6.0,
+        "change_pct_family_normalised": -52.62389778700065
+      },
+      {
+        "SKU_ID": "BSS-001",
+        "Region": "Middle East & Africa",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2022-09",
+        "t": 44,
+        "direction": "up",
+        "pre_median_raw": 11.5,
+        "post_median_raw": 31.0,
+        "change_pct_family_normalised": 112.00512883290878
+      },
+      {
+        "SKU_ID": "BSS-002",
+        "Region": "India",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2024-04",
+        "t": 63,
+        "direction": "up",
+        "pre_median_raw": 63.5,
+        "post_median_raw": 96.5,
+        "change_pct_family_normalised": 61.29871716279549
+      },
+      {
+        "SKU_ID": "BSS-002",
+        "Region": "Latin America",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2024-12",
+        "t": 71,
+        "direction": "up",
+        "pre_median_raw": 47.5,
+        "post_median_raw": 74.0,
+        "change_pct_family_normalised": 62.68239659774786
+      },
+      {
+        "SKU_ID": "BSS-002",
+        "Region": "Latin America",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2020-05",
+        "t": 16,
+        "direction": "up",
+        "pre_median_raw": 52.0,
+        "post_median_raw": 87.0,
+        "change_pct_family_normalised": 57.539031120775476
+      },
+      {
+        "SKU_ID": "BSS-003",
+        "Region": "Europe",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2020-05",
+        "t": 16,
+        "direction": "up",
+        "pre_median_raw": 142.5,
+        "post_median_raw": 238.5,
+        "change_pct_family_normalised": 57.667466291779526
+      },
+      {
+        "SKU_ID": "BSS-003",
+        "Region": "India",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2020-06",
+        "t": 17,
+        "direction": "up",
+        "pre_median_raw": 63.5,
+        "post_median_raw": 119.5,
+        "change_pct_family_normalised": 52.86927536194004
+      },
+      {
+        "SKU_ID": "BSS-003",
+        "Region": "Latin America",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2024-01",
+        "t": 60,
+        "direction": "up",
+        "pre_median_raw": 31.0,
+        "post_median_raw": 56.5,
+        "change_pct_family_normalised": 76.61333565640338
+      },
+      {
+        "SKU_ID": "BSS-003",
+        "Region": "Middle East & Africa",
+        "Product_Family": "Brake & Safety Systems",
+        "Date": "2024-09",
+        "t": 68,
+        "direction": "up",
+        "pre_median_raw": 52.0,
+        "post_median_raw": 85.0,
+        "change_pct_family_normalised": 56.04131242747006
+      }
+    ]
+  },
+  "register": {
+    "rows": 21586,
+    "categories": {
+      "Real Business Event": 17045,
+      "Data Error": 3097,
+      "Unexplained Outlier": 1444
+    },
+    "by_type": [
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "date_typo_2062_fixed_in_core",
+        "rows": 30
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "negative_units_sign_flip",
+        "rows": 491
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "pre_launch_sales_master_mismatch",
+        "rows": 16
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "price_cross_region_mismatch",
+        "rows": 2
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "price_x0.89_eur_like",
+        "rows": 485
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "price_x10_decimal",
+        "rows": 354
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "revenue_10x",
+        "rows": 425
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "revenue_fx_like_0.66_0.95x",
+        "rows": 40
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "revenue_fx_like_1.05_1.5x",
+        "rows": 32
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "revenue_reconciliation_mismatch",
+        "rows": 240
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "revenue_scale_0.01x",
+        "rows": 689
+      },
+      {
+        "anomaly_category": "Data Error",
+        "anomaly_type": "revenue_scale_0.1x",
+        "rows": 293
+      },
+      {
+        "anomaly_category": "Real Business Event",
+        "anomaly_type": "demand_dip_during_event",
+        "rows": 30
+      },
+      {
+        "anomaly_category": "Real Business Event",
+        "anomaly_type": "demand_spike_during_event",
+        "rows": 341
+      },
+      {
+        "anomaly_category": "Real Business Event",
+        "anomaly_type": "documented_stockout_missing_sales_row",
+        "rows": 24
+      },
+      {
+        "anomaly_category": "Real Business Event",
+        "anomaly_type": "early_buying_pull_forward",
+        "rows": 3728
+      },
+      {
+        "anomaly_category": "Real Business Event",
+        "anomaly_type": "holiday_dip",
+        "rows": 6560
+      },
+      {
+        "anomaly_category": "Real Business Event",
+        "anomaly_type": "structural_break",
+        "rows": 1577
+      },
+      {
+        "anomaly_category": "Real Business Event",
+        "anomaly_type": "supply_constrained_stockout",
+        "rows": 4785
+      },
+      {
+        "anomaly_category": "Unexplained Outlier",
+        "anomaly_type": "unexplained_dip",
+        "rows": 23
+      },
+      {
+        "anomaly_category": "Unexplained Outlier",
+        "anomaly_type": "unexplained_spike",
+        "rows": 1421
+      }
+    ]
+  },
+  "hidden_tiers": {
+    "strong_family_wave": {
+      "cells": 0,
+      "lost_units": 0.0
+    }
+  },
+  "lost_units": {
+    "documented_total": 95223.0,
+    "hidden_total": 0.0,
+    "documented_cells": 4981,
+    "hidden_cells": 0,
+    "by": {
+      "Product_Family": [
+        {
+          "Product_Family": "Brake & Safety Systems",
+          "documented_stockout_requested": 7135.0
+        },
+        {
+          "Product_Family": "Chassis & Structural",
+          "documented_stockout_requested": 5053.0
+        },
+        {
+          "Product_Family": "Electrical Assemblies",
+          "documented_stockout_requested": 58838.0
+        },
+        {
+          "Product_Family": "Hydraulic Systems",
+          "documented_stockout_requested": 4465.0
+        },
+        {
+          "Product_Family": "Powertrain Components",
+          "documented_stockout_requested": 5039.0
+        },
+        {
+          "Product_Family": "Precision Machined Parts",
+          "documented_stockout_requested": 6683.0
+        },
+        {
+          "Product_Family": "Thermal Management",
+          "documented_stockout_requested": 8010.0
+        }
+      ],
+      "Region": [
+        {
+          "Region": "Asia Pacific",
+          "documented_stockout_requested": 18040.0
+        },
+        {
+          "Region": "Europe",
+          "documented_stockout_requested": 20546.0
+        },
+        {
+          "Region": "India",
+          "documented_stockout_requested": 18530.0
+        },
+        {
+          "Region": "Latin America",
+          "documented_stockout_requested": 16086.0
+        },
+        {
+          "Region": "Middle East & Africa",
+          "documented_stockout_requested": 3675.0
+        },
+        {
+          "Region": "North America",
+          "documented_stockout_requested": 18346.0
+        }
+      ],
+      "Year": [
+        {
+          "Year": "2019",
+          "documented_stockout_requested": 4832.0
+        },
+        {
+          "Year": "2020",
+          "documented_stockout_requested": 3622.0
+        },
+        {
+          "Year": "2021",
+          "documented_stockout_requested": 38551.0
+        },
+        {
+          "Year": "2022",
+          "documented_stockout_requested": 26864.0
+        },
+        {
+          "Year": "2023",
+          "documented_stockout_requested": 4336.0
+        },
+        {
+          "Year": "2024",
+          "documented_stockout_requested": 5296.0
+        },
+        {
+          "Year": "2025",
+          "documented_stockout_requested": 6499.0
+        },
+        {
+          "Year": "2026",
+          "documented_stockout_requested": 5223.0
+        }
+      ]
+    }
+  },
+  "flags_on_train_rows": {
+    "is_documented_stockout": 4981,
+    "is_hidden_stockout": 0,
+    "is_early_buying": 3771,
+    "is_holiday_impacted": 6614,
+    "has_structural_break": 1691
+  }
+}

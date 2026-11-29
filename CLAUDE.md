@@ -1,5 +1,8 @@
 # Project: Celeris Automobili Industrial — Demand Forecasting & Planning Control Tower
 
+**Current Stage: EXPERT — Final Polish (9-Tab Dashboard, One-Command Pipeline, Tests & Submission Package).**
+
+
 ## Working Style & Guardrails
 - **Tiered execution:** We are building strictly step-by-step: **Core → Advanced → Expert**, one module at a time. Do NOT implement future tiers or next steps unless explicitly asked.
 - **No guessing or hallucinating:** Never assume column values, date formats, or anomalies without running code on the actual CSVs first. Always print counts and 3–5 sample rows for every issue found.

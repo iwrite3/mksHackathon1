@@ -1,0 +1,127 @@
+[
+  {
+    "feature": "seasonal_month_mean",
+    "gain": 17852074.1813,
+    "gain_share": 0.5089
+  },
+  {
+    "feature": "roll_std_12m",
+    "gain": 2606589.4598,
+    "gain_share": 0.0743
+  },
+  {
+    "feature": "roll_mean_24m",
+    "gain": 1822183.7603,
+    "gain_share": 0.0519
+  },
+  {
+    "feature": "is_expected_order_month",
+    "gain": 1740811.5186,
+    "gain_share": 0.0496
+  },
+  {
+    "feature": "adi",
+    "gain": 1460329.9026,
+    "gain_share": 0.0416
+  },
+  {
+    "feature": "roll_mean_12m",
+    "gain": 1301146.9605,
+    "gain_share": 0.0371
+  },
+  {
+    "feature": "zero_rate_24m",
+    "gain": 1045671.6959,
+    "gain_share": 0.0298
+  },
+  {
+    "feature": "roll_std_6m",
+    "gain": 726094.3442,
+    "gain_share": 0.0207
+  },
+  {
+    "feature": "zero_rate_12m",
+    "gain": 704902.1763,
+    "gain_share": 0.0201
+  },
+  {
+    "feature": "months_since_last_nonzero",
+    "gain": 687787.6007,
+    "gain_share": 0.0196
+  },
+  {
+    "feature": "is_holiday_month",
+    "gain": 687350.5598,
+    "gain_share": 0.0196
+  },
+  {
+    "feature": "roll_std_24m",
+    "gain": 653717.0123,
+    "gain_share": 0.0186
+  },
+  {
+    "feature": "active_months",
+    "gain": 282904.4593,
+    "gain_share": 0.0081
+  },
+  {
+    "feature": "roll_mean_3m",
+    "gain": 264732.148,
+    "gain_share": 0.0075
+  },
+  {
+    "feature": "roll_mean_6m",
+    "gain": 263966.5066,
+    "gain_share": 0.0075
+  },
+  {
+    "feature": "months_since_launch",
+    "gain": 256106.2394,
+    "gain_share": 0.0073
+  },
+  {
+    "feature": "nonzero_months",
+    "gain": 237150.0556,
+    "gain_share": 0.0068
+  },
+  {
+    "feature": "level_12m_effective",
+    "gain": 184153.9669,
+    "gain_share": 0.0052
+  },
+  {
+    "feature": "zero_rate_6m",
+    "gain": 166029.9442,
+    "gain_share": 0.0047
+  },
+  {
+    "feature": "EV_x_is_EV_SKU",
+    "gain": 120793.5042,
+    "gain_share": 0.0034
+  },
+  {
+    "feature": "Auto_Production_YoY_Pct_lag3",
+    "gain": 116978.9321,
+    "gain_share": 0.0033
+  },
+  {
+    "feature": "cv2",
+    "gain": 109611.1372,
+    "gain_share": 0.0031
+  },
+  {
+    "feature": "EV_x_is_ICE_SKU",
+    "gain": 107974.3853,
+    "gain_share": 0.0031
+  },
+  {
+    "feature": "holiday_na_retool",
+    "gain": 103607.5616,
+    "gain_share": 0.003
+  },
+  {
+    "feature": "holiday_eu_summer",
+    "gain": 101054.0368,
+    "gain_share": 0.0029
+  }
+]

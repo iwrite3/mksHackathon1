@@ -1,59 +1,66 @@
-# Celeris Control Tower — Core Dashboard (Streamlit + Plotly)
+# Celeris Control Tower: Advanced Dashboard
 
-Local, read-only dashboard over the pipeline outputs. Every number is read from files at startup; nothing is hardcoded.
+Seven-tab Streamlit app over the Advanced pipeline outputs. Every number is read from files in `data/processed/` and `outputs/`; nothing is typed into the code.
 
-## Setup (celeris environment)
+## Run
 
-```bash
-pip install streamlit plotly pandas pyarrow
+From the project root (`celeris` conda environment):
+
 ```
-
-Run from the project root (the folder that contains `src/`, `outputs/`, `data/`, `raw/`):
-
-```bash
 streamlit run dashboard/app.py
 ```
 
-Then open the URL Streamlit prints (default http://localhost:8501).
+Smoke test (loaders, backtest recomputed against the saved JSON, forecast checks, full headless render of all seven tabs, filtered and unfiltered):
 
-## Files
-
-- `dashboard/app.py`: layout, shared sidebar filters, five tabs.
-- `dashboard/data_loader.py`: all data access (`@st.cache_data` loaders and pure helpers). Add Advanced/Expert loaders here.
-- `dashboard/smoke_test.py`: loads every data function, checks counts against outputs, recomputes backtest WAPE/Bias against the saved JSON, and renders the full app headless.
-
-Smoke test (from project root):
-
-```bash
+```
 python dashboard/smoke_test.py
 ```
 
-## Inputs read
+## Tabs
 
-| Input | Used by |
-|---|---|
-| `data/processed/train_core_clean.parquet` | Executive, Demand Explorer, Anomaly Monitor, Forecast (actuals) |
-| `data/processed/sku_master_clean.parquet` | Filters, Launch/EOL markers, lifecycle badges |
-| `data/processed/events_calendar_clean.parquet` | Loaded (events overlay can be added) |
-| `outputs/cleaning/data_health_report.json` | Data Health |
-| `outputs/anomalies/anomaly_register.parquet` | Anomaly Monitor, Data Error masking in train |
-| `outputs/models/core_backtest_metrics.json` | Unfiltered reference for the accuracy table |
-| `outputs/models/core_backtest_predictions.parquet` | Backtest accuracy, WAPE/Bias breakdowns |
-| `outputs/models/core_test_forecast.parquet` | 19-month forecast, revenue estimate |
-| `outputs/features/intermittency_classes.parquet` | Intermittency badge (as of 2026-10) |
-| `raw/test.csv` | Joins `Sales_Channel` and `Customer_Name` onto the forecast rows (the forecast file does not carry them) |
+| # | Tab | What it shows |
+|---|-----|---------------|
+| 1 | Executive Overview | Shipped (`Units_Clean`) vs unconstrained demand on history, transitioning into the 19-month forecast; KPIs; mix by family, region and channel |
+| 2 | Data Health | Core cleaning report and Advanced reconciliation (before/after counts, rule counts) |
+| 3 | Demand Explorer | Drill-down Product_Family → SKU → Region → Customer; SKU lifecycle markers; seasonality; zero-order share |
+| 4 | Anomaly Monitor | Advanced anomaly register by category and type; per-SKU/Region flagged series |
+| 5 | Forecast & Accuracy | Three-fold backtest (SN-12, MA-6, SBA, TSB, LightGBM L1/Tweedie/Blend); fold selector incl. 3-Fold Mean; WAPE and Bias by family, region, intermittency class and horizon; Top-15 feature importance |
+| 6 | Macro Lead/Lag (optional) | Pearson heatmap (7 families × 8 indicators) with metric and lag controls; EV vs ICE dual-axis chart; slopes from the summary JSON |
+| 7 | Stockouts & Lost Sales (optional) | Stockout months, lost and backordered units, fill rate, estimated lost revenue; requested vs shipped with the lost gap shaded; lost units by reason, family and region |
+
+## Sidebar filters
+
+Product_Family, SKU_ID, Region, Sales_Channel and Customer_Name apply to every tab, with these exceptions:
+
+- **Tab 2 (Data Health)** is pipeline-wide and ignores filters.
+- **Tab 6 (Macro)** applies only Product_Family, because macro indicators have no SKU, region or channel.
+- **Tab 7 (Stockouts)** applies only Product_Family, SKU_ID and Region, because the inventory file has no Sales_Channel or Customer_Name.
+
+## Inputs
+
+| File | Used by |
+|------|---------|
+| `data/processed/train_unconstrained_advanced.parquet` | Tabs 1, 3, 4, 6 (EV chart) |
+| `data/processed/sku_master_advanced.parquet` | Filters, Tab 3 lifecycle, Tab 6 |
+| `data/raw/inventory_stockouts.csv` | Tab 7 |
+| `outputs/anomalies/anomaly_register_advanced.parquet` | Tab 4 |
+| `outputs/cleaning/data_health_report.json` | Tab 2 (Core) |
+| `outputs/cleaning/advanced_cleaning_report.json` | Tab 2 (Advanced) |
+| `outputs/models/advanced_test_forecast.parquet` | Tabs 1, 5 |
+| `outputs/models/advanced_backtest_predictions.parquet` | Tab 5 |
+| `outputs/models/advanced_backtest_metrics.json` | Tab 5 (table, breakdowns, top-25 gain) |
+| `outputs/features/macro_lead_lag_matrix.csv` | Tab 6 |
+| `outputs/features/macro_lead_lag_summary.json` | Tab 6 (best lead, EV trend slopes) |
+| `data/processed/macro_indicators_clean.parquet` | Tab 6 |
 
 ## Definitions
 
-- **Clean units**: `Units_Sold` present, row not a Data Error in the anomaly register, Region present. Matches the training mask used in Step 4.
-- **Historical revenue**: sum of `Revenue_USD` over clean rows with revenue present.
-- **Forecast revenue**: forecast units × estimated unit price. The estimate is the SKU's latest clean 2026 price (median across regions in the latest 2026 month with data). Planned Launch SKUs have no price history, so their revenue is left blank and excluded from the revenue totals.
-- **Active SKUs**: distinct SKUs with clean rows in 2025-11 to 2026-10.
-- **Backtest WAPE / Bias**: recomputed on the shared filters from the predictions file. With no filters, these match `core_backtest_metrics.json` exactly (the smoke test checks this).
-- **Seasonality**: average `Units_Sold` per observed order row, by calendar month.
-- **Zero-order share**: share of clean rows with `Units_Sold = 0`.
-
-## Notes
-
-- The Data Health tab reads the cleaning JSON directly, so sidebar filters do not change it.
-- Dashboard numbers are only as current as the last pipeline run. Re-run `src/02`, `03`, `04`, `05` to refresh.
+- **Shipped vs unconstrained:** `Units_Clean` is what shipped; `Units_Unconstrained` is demand including documented stockout losses.
+- **Stockout month (Tab 7):** an inventory row with `Lost_Units > 0`. `Stockout_Days` is positive on every row, so it cannot define a stockout.
+- **Lost revenue:** `Lost_Units` × `True_Unit_Price_USD`. Rows with no training match use the SKU price table.
+- **Inventory identity:** `Requested + Carried_In = Shipped + Lost + Backordered` on every row.
+- **Lost units vs Requested minus sold:** Tab 7 uses inventory-file `Lost_Units`. That total differs from the documented-stockout gap in the training data, which is measured against sales.
+- **WAPE** = Σ|y − p| / Σy. **Bias** = Σ(p − y) / Σy.
+- **Rule 5:** forecast is zero after an SKU's EOL month and before its launch month.
+- **Planned launches** (PMP-020, PTC-029, THM-012) inherit the Replaces_SKU latest clean 2026 price.
+- **Macro correlations** are hypotheses: trending series inflate correlation through shared shocks, so treat them as signals, not drivers.

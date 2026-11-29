@@ -1,0 +1,40 @@
+{
+  "fold3": {
+    "cutoff": "2025-03",
+    "validation": "2025-04..2026-10",
+    "rows": 57534,
+    "coverage_P10_P90": {
+      "all_rows": 0.796190078909862,
+      "rule5_live_rows": 0.796190078909862,
+      "rows": 57534,
+      "rule5_zeroed_rows": 0
+    },
+    "target_coverage": 0.8,
+    "P50_WAPE": 0.2931564508444619,
+    "pinball": {
+      "P10": 2.634791601487816,
+      "P50": 6.855363784892411,
+      "P90": 3.9251677269093053
+    },
+    "blend_WAPE_recomputed": 0.297168601760203,
+    "blend_WAPE_saved": 0.2972,
+    "crossing_fixed_rows": 3186,
+    "negative_raw_quantile_rows": 6463
+  },
+  "test": {
+    "rows": 58219,
+    "crossing_fixed_rows": 4289,
+    "rounded_blend_outside_band_low": 139,
+    "rounded_blend_outside_band_high": 1,
+    "rows_with_band_widened": 140,
+    "rule5_post_eol_rows": 156,
+    "rule5_pre_launch_rows": 0,
+    "blend_vs_saved_mismatches": 0,
+    "total_units": 2840422,
+    "total_P10": 1750773,
+    "total_P50": 2766984,
+    "total_P90": 4041516
+  },
+  "rounding": "Quantiles and blend rounded to int64 after clipping at 0; sorted before rounding.",
+  "crossing_rule": "Per row, quantiles sorted ascending, then clipped at 0, then rounded, then Rule 5 zeroed."
+}

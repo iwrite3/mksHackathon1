@@ -1,0 +1,801 @@
+{
+  "method": {
+    "demand": "family average Units_Unconstrained per active row (as Step 3)",
+    "correlation": "Pearson over months in the regime; macro(t-lag) vs family demand(t); lag 1..6",
+    "min_obs": 24,
+    "reproduction_max_abs_r_diff_vs_step3_matrix": 2.7755575615628914e-16
+  },
+  "regimes": {
+    "Early": "2019-01..2022-12",
+    "Recent": "2023-01..2026-10"
+  },
+  "best_by_family_and_regime": {
+    "Early_2019_2022": {
+      "Brake & Safety Systems": {
+        "yoy_pct": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 1,
+          "pearson_r": 0.8426964289221794,
+          "p_value": 2.1625352396001297e-10,
+          "n": 35
+        },
+        "level": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.739565972599666,
+          "p_value": 2.8820900494697048e-09,
+          "n": 47
+        }
+      },
+      "Chassis & Structural": {
+        "yoy_pct": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.8750167083837681,
+          "p_value": 6.255992812782351e-12,
+          "n": 35
+        },
+        "level": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.6633301216360221,
+          "p_value": 3.7516329289567033e-07,
+          "n": 47
+        }
+      },
+      "Electrical Assemblies": {
+        "yoy_pct": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9438800848979392,
+          "p_value": 1.9339549963407332e-17,
+          "n": 35
+        },
+        "level": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 2,
+          "pearson_r": 0.7299716726368951,
+          "p_value": 8.597504495299294e-09,
+          "n": 46
+        }
+      },
+      "Hydraulic Systems": {
+        "yoy_pct": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9786683657290497,
+          "p_value": 2.932685698230341e-24,
+          "n": 35
+        },
+        "level": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.8979787029074613,
+          "p_value": 1.1873031825435508e-17,
+          "n": 47
+        }
+      },
+      "Powertrain Components": {
+        "yoy_pct": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9037238225264187,
+          "p_value": 1.052300223688256e-13,
+          "n": 35
+        },
+        "level": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 3,
+          "pearson_r": 0.7777565760552426,
+          "p_value": 3.2720052652698914e-10,
+          "n": 45
+        }
+      },
+      "Precision Machined Parts": {
+        "yoy_pct": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9371843999618806,
+          "p_value": 1.1811357346617601e-16,
+          "n": 35
+        },
+        "level": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.720961095615764,
+          "p_value": 1.0943235131000476e-08,
+          "n": 47
+        }
+      },
+      "Thermal Management": {
+        "yoy_pct": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.8951218369510953,
+          "p_value": 4.0438888311188715e-13,
+          "n": 35
+        },
+        "level": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.6609280814697566,
+          "p_value": 4.275711007310152e-07,
+          "n": 47
+        }
+      }
+    },
+    "Recent_2023_2026": {
+      "Brake & Safety Systems": {
+        "yoy_pct": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 1,
+          "pearson_r": -0.757695803393755,
+          "p_value": 1.0869271741534555e-09,
+          "n": 46
+        },
+        "level": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 2,
+          "pearson_r": -0.6363351845711193,
+          "p_value": 2.0032248590308818e-06,
+          "n": 46
+        }
+      },
+      "Chassis & Structural": {
+        "yoy_pct": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.7835884449523272,
+          "p_value": 1.2093641312094015e-10,
+          "n": 46
+        },
+        "level": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 4,
+          "pearson_r": -0.54668892490715,
+          "p_value": 8.465496382014359e-05,
+          "n": 46
+        }
+      },
+      "Electrical Assemblies": {
+        "yoy_pct": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.856723672223816,
+          "p_value": 3.089038500388789e-14,
+          "n": 46
+        },
+        "level": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 3,
+          "pearson_r": 0.8146749401820609,
+          "p_value": 5.626303446533031e-12,
+          "n": 46
+        }
+      },
+      "Hydraulic Systems": {
+        "yoy_pct": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 2,
+          "pearson_r": 0.9197329748376478,
+          "p_value": 1.751848348455056e-19,
+          "n": 46
+        },
+        "level": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 2,
+          "pearson_r": 0.7740852210929893,
+          "p_value": 2.7994215139219505e-10,
+          "n": 46
+        }
+      },
+      "Powertrain Components": {
+        "yoy_pct": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.8423248844633318,
+          "p_value": 2.1743336471790736e-13,
+          "n": 46
+        },
+        "level": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.6225985035273569,
+          "p_value": 3.837136088514634e-06,
+          "n": 46
+        }
+      },
+      "Precision Machined Parts": {
+        "yoy_pct": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 2,
+          "pearson_r": 0.8874381898035186,
+          "p_value": 2.1227539078963008e-16,
+          "n": 46
+        },
+        "level": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 2,
+          "pearson_r": 0.7740161450635161,
+          "p_value": 2.8161341555237104e-10,
+          "n": 46
+        }
+      },
+      "Thermal Management": {
+        "yoy_pct": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 1,
+          "pearson_r": 0.6697903304034958,
+          "p_value": 3.571099048151703e-07,
+          "n": 46
+        },
+        "level": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 4,
+          "pearson_r": -0.5878838490517142,
+          "p_value": 1.7398442840107397e-05,
+          "n": 46
+        }
+      }
+    }
+  },
+  "stability": {
+    "Brake & Safety Systems": {
+      "yoy_pct": {
+        "same_indicator": false,
+        "same_lag": true,
+        "same_sign": "False",
+        "early": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 1,
+          "pearson_r": 0.8426964289221794,
+          "p_value": 2.1625352396001297e-10,
+          "n": 35
+        },
+        "recent": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 1,
+          "pearson_r": -0.757695803393755,
+          "p_value": 1.0869271741534555e-09,
+          "n": 46
+        }
+      },
+      "level": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "False",
+        "early": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.739565972599666,
+          "p_value": 2.8820900494697048e-09,
+          "n": 47
+        },
+        "recent": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 2,
+          "pearson_r": -0.6363351845711193,
+          "p_value": 2.0032248590308818e-06,
+          "n": 46
+        }
+      }
+    },
+    "Chassis & Structural": {
+      "yoy_pct": {
+        "same_indicator": false,
+        "same_lag": true,
+        "same_sign": "True",
+        "early": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.8750167083837681,
+          "p_value": 6.255992812782351e-12,
+          "n": 35
+        },
+        "recent": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.7835884449523272,
+          "p_value": 1.2093641312094015e-10,
+          "n": 46
+        }
+      },
+      "level": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "False",
+        "early": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.6633301216360221,
+          "p_value": 3.7516329289567033e-07,
+          "n": 47
+        },
+        "recent": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 4,
+          "pearson_r": -0.54668892490715,
+          "p_value": 8.465496382014359e-05,
+          "n": 46
+        }
+      }
+    },
+    "Electrical Assemblies": {
+      "yoy_pct": {
+        "same_indicator": false,
+        "same_lag": true,
+        "same_sign": "True",
+        "early": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9438800848979392,
+          "p_value": 1.9339549963407332e-17,
+          "n": 35
+        },
+        "recent": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.856723672223816,
+          "p_value": 3.089038500388789e-14,
+          "n": 46
+        }
+      },
+      "level": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "True",
+        "early": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 2,
+          "pearson_r": 0.7299716726368951,
+          "p_value": 8.597504495299294e-09,
+          "n": 46
+        },
+        "recent": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 3,
+          "pearson_r": 0.8146749401820609,
+          "p_value": 5.626303446533031e-12,
+          "n": 46
+        }
+      }
+    },
+    "Hydraulic Systems": {
+      "yoy_pct": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "True",
+        "early": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9786683657290497,
+          "p_value": 2.932685698230341e-24,
+          "n": 35
+        },
+        "recent": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 2,
+          "pearson_r": 0.9197329748376478,
+          "p_value": 1.751848348455056e-19,
+          "n": 46
+        }
+      },
+      "level": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "True",
+        "early": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.8979787029074613,
+          "p_value": 1.1873031825435508e-17,
+          "n": 47
+        },
+        "recent": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 2,
+          "pearson_r": 0.7740852210929893,
+          "p_value": 2.7994215139219505e-10,
+          "n": 46
+        }
+      }
+    },
+    "Powertrain Components": {
+      "yoy_pct": {
+        "same_indicator": false,
+        "same_lag": true,
+        "same_sign": "True",
+        "early": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9037238225264187,
+          "p_value": 1.052300223688256e-13,
+          "n": 35
+        },
+        "recent": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.8423248844633318,
+          "p_value": 2.1743336471790736e-13,
+          "n": 46
+        }
+      },
+      "level": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "True",
+        "early": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 3,
+          "pearson_r": 0.7777565760552426,
+          "p_value": 3.2720052652698914e-10,
+          "n": 45
+        },
+        "recent": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.6225985035273569,
+          "p_value": 3.837136088514634e-06,
+          "n": 46
+        }
+      }
+    },
+    "Precision Machined Parts": {
+      "yoy_pct": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "True",
+        "early": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.9371843999618806,
+          "p_value": 1.1811357346617601e-16,
+          "n": 35
+        },
+        "recent": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 2,
+          "pearson_r": 0.8874381898035186,
+          "p_value": 2.1227539078963008e-16,
+          "n": 46
+        }
+      },
+      "level": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "True",
+        "early": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.720961095615764,
+          "p_value": 1.0943235131000476e-08,
+          "n": 47
+        },
+        "recent": {
+          "indicator": "Industrial_Util_Rate_Pct",
+          "lag_months": 2,
+          "pearson_r": 0.7740161450635161,
+          "p_value": 2.8161341555237104e-10,
+          "n": 46
+        }
+      }
+    },
+    "Thermal Management": {
+      "yoy_pct": {
+        "same_indicator": false,
+        "same_lag": true,
+        "same_sign": "True",
+        "early": {
+          "indicator": "New_Vehicle_Orders_Index",
+          "lag_months": 1,
+          "pearson_r": 0.8951218369510953,
+          "p_value": 4.0438888311188715e-13,
+          "n": 35
+        },
+        "recent": {
+          "indicator": "ISM_Manufacturing_PMI",
+          "lag_months": 1,
+          "pearson_r": 0.6697903304034958,
+          "p_value": 3.571099048151703e-07,
+          "n": 46
+        }
+      },
+      "level": {
+        "same_indicator": false,
+        "same_lag": false,
+        "same_sign": "False",
+        "early": {
+          "indicator": "Auto_Production_YoY_Pct",
+          "lag_months": 1,
+          "pearson_r": 0.6609280814697566,
+          "p_value": 4.275711007310152e-07,
+          "n": 47
+        },
+        "recent": {
+          "indicator": "Fuel_Price_Index",
+          "lag_months": 4,
+          "pearson_r": -0.5878838490517142,
+          "p_value": 1.7398442840107397e-05,
+          "n": 46
+        }
+      }
+    }
+  },
+  "verdict": {
+    "pairs": 14,
+    "same_indicator": 0,
+    "same_lag": 5,
+    "same_sign": 10,
+    "label": "not stable"
+  },
+  "ev_ice_universal_share": [
+    {
+      "period": "2019",
+      "app": "EV",
+      "units": 36.0,
+      "revenue": 48670.83,
+      "share_units_pct": 0.0,
+      "share_revenue_pct": 0.01
+    },
+    {
+      "period": "2019",
+      "app": "ICE",
+      "units": 322011.0,
+      "revenue": 220479315.22,
+      "share_units_pct": 24.14,
+      "share_revenue_pct": 26.87
+    },
+    {
+      "period": "2019",
+      "app": "Universal",
+      "units": 1011953.0,
+      "revenue": 600039263.04,
+      "share_units_pct": 75.86,
+      "share_revenue_pct": 73.12
+    },
+    {
+      "period": "2020",
+      "app": "EV",
+      "units": 3458.0,
+      "revenue": 2434484.59,
+      "share_units_pct": 0.32,
+      "share_revenue_pct": 0.37
+    },
+    {
+      "period": "2020",
+      "app": "ICE",
+      "units": 234481.0,
+      "revenue": 163699878.27,
+      "share_units_pct": 21.94,
+      "share_revenue_pct": 24.89
+    },
+    {
+      "period": "2020",
+      "app": "Universal",
+      "units": 830930.0,
+      "revenue": 491575054.06,
+      "share_units_pct": 77.74,
+      "share_revenue_pct": 74.74
+    },
+    {
+      "period": "2021",
+      "app": "EV",
+      "units": 23160.0,
+      "revenue": 18829049.86,
+      "share_units_pct": 1.48,
+      "share_revenue_pct": 1.86
+    },
+    {
+      "period": "2021",
+      "app": "ICE",
+      "units": 318183.0,
+      "revenue": 229770210.1,
+      "share_units_pct": 20.35,
+      "share_revenue_pct": 22.67
+    },
+    {
+      "period": "2021",
+      "app": "Universal",
+      "units": 1222307.0,
+      "revenue": 764989222.95,
+      "share_units_pct": 78.17,
+      "share_revenue_pct": 75.47
+    },
+    {
+      "period": "2022",
+      "app": "EV",
+      "units": 45439.0,
+      "revenue": 40986834.83,
+      "share_units_pct": 3.08,
+      "share_revenue_pct": 3.91
+    },
+    {
+      "period": "2022",
+      "app": "ICE",
+      "units": 271273.0,
+      "revenue": 214534041.24,
+      "share_units_pct": 18.4,
+      "share_revenue_pct": 20.48
+    },
+    {
+      "period": "2022",
+      "app": "Universal",
+      "units": 1157346.0,
+      "revenue": 792236711.97,
+      "share_units_pct": 78.51,
+      "share_revenue_pct": 75.61
+    },
+    {
+      "period": "2023",
+      "app": "EV",
+      "units": 90489.0,
+      "revenue": 86549568.82,
+      "share_units_pct": 5.97,
+      "share_revenue_pct": 7.69
+    },
+    {
+      "period": "2023",
+      "app": "ICE",
+      "units": 237275.0,
+      "revenue": 198902983.2,
+      "share_units_pct": 15.65,
+      "share_revenue_pct": 17.67
+    },
+    {
+      "period": "2023",
+      "app": "Universal",
+      "units": 1187912.0,
+      "revenue": 839970661.52,
+      "share_units_pct": 78.38,
+      "share_revenue_pct": 74.64
+    },
+    {
+      "period": "2024",
+      "app": "EV",
+      "units": 158154.0,
+      "revenue": 166415264.35,
+      "share_units_pct": 9.24,
+      "share_revenue_pct": 12.14
+    },
+    {
+      "period": "2024",
+      "app": "ICE",
+      "units": 237496.0,
+      "revenue": 209573050.57,
+      "share_units_pct": 13.87,
+      "share_revenue_pct": 15.29
+    },
+    {
+      "period": "2024",
+      "app": "Universal",
+      "units": 1316097.0,
+      "revenue": 994970450.58,
+      "share_units_pct": 76.89,
+      "share_revenue_pct": 72.57
+    },
+    {
+      "period": "2025",
+      "app": "EV",
+      "units": 166704.0,
+      "revenue": 179814010.99,
+      "share_units_pct": 9.91,
+      "share_revenue_pct": 13.03
+    },
+    {
+      "period": "2025",
+      "app": "ICE",
+      "units": 219350.0,
+      "revenue": 200575047.51,
+      "share_units_pct": 13.04,
+      "share_revenue_pct": 14.53
+    },
+    {
+      "period": "2025",
+      "app": "Universal",
+      "units": 1295565.0,
+      "revenue": 999920175.28,
+      "share_units_pct": 77.04,
+      "share_revenue_pct": 72.44
+    },
+    {
+      "period": "2026 Jan-Oct actual",
+      "app": "EV",
+      "units": 142697.0,
+      "revenue": 159760188.26,
+      "share_units_pct": 9.84,
+      "share_revenue_pct": 12.89
+    },
+    {
+      "period": "2026 Jan-Oct actual",
+      "app": "ICE",
+      "units": 188562.0,
+      "revenue": 181195076.24,
+      "share_units_pct": 13.01,
+      "share_revenue_pct": 14.61
+    },
+    {
+      "period": "2026 Jan-Oct actual",
+      "app": "Universal",
+      "units": 1118376.0,
+      "revenue": 898863067.69,
+      "share_units_pct": 77.15,
+      "share_revenue_pct": 72.5
+    },
+    {
+      "period": "2026 Nov-Dec forecast",
+      "app": "EV",
+      "units": 36489.0,
+      "revenue": 41096446.6,
+      "share_units_pct": 12.11,
+      "share_revenue_pct": 15.8
+    },
+    {
+      "period": "2026 Nov-Dec forecast",
+      "app": "ICE",
+      "units": 36148.0,
+      "revenue": 34392622.27,
+      "share_units_pct": 11.99,
+      "share_revenue_pct": 13.22
+    },
+    {
+      "period": "2026 Nov-Dec forecast",
+      "app": "Universal",
+      "units": 228755.0,
+      "revenue": 184586492.19,
+      "share_units_pct": 75.9,
+      "share_revenue_pct": 70.97
+    },
+    {
+      "period": "2027 forecast",
+      "app": "EV",
+      "units": 222102.0,
+      "revenue": 251681081.87,
+      "share_units_pct": 12.32,
+      "share_revenue_pct": 16.18
+    },
+    {
+      "period": "2027 forecast",
+      "app": "ICE",
+      "units": 207859.0,
+      "revenue": 195534912.03,
+      "share_units_pct": 11.53,
+      "share_revenue_pct": 12.57
+    },
+    {
+      "period": "2027 forecast",
+      "app": "Universal",
+      "units": 1373489.0,
+      "revenue": 1108554658.21,
+      "share_units_pct": 76.16,
+      "share_revenue_pct": 71.25
+    },
+    {
+      "period": "2028 Jan-May forecast",
+      "app": "EV",
+      "units": 92928.0,
+      "revenue": 105605885.23,
+      "share_units_pct": 12.63,
+      "share_revenue_pct": 16.66
+    },
+    {
+      "period": "2028 Jan-May forecast",
+      "app": "ICE",
+      "units": 82343.0,
+      "revenue": 77022545.44,
+      "share_units_pct": 11.19,
+      "share_revenue_pct": 12.15
+    },
+    {
+      "period": "2028 Jan-May forecast",
+      "app": "Universal",
+      "units": 560309.0,
+      "revenue": 451233921.4,
+      "share_units_pct": 76.17,
+      "share_revenue_pct": 71.19
+    }
+  ],
+  "notes": [
+    "2026 actual is Jan-Oct only; Nov-Dec 2026 comes from the forecast.",
+    "2028 forecast covers Jan-May only (horizon ends 2028-05)."
+  ]
+}

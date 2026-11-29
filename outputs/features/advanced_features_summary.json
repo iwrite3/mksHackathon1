@@ -1,0 +1,201 @@
+{
+  "feature_columns": 91,
+  "feature_names": [
+    "last_value",
+    "roll_mean_3m",
+    "roll_std_3m",
+    "zero_rate_3m",
+    "has_hist_3m",
+    "roll_mean_6m",
+    "roll_std_6m",
+    "zero_rate_6m",
+    "has_hist_6m",
+    "roll_mean_12m",
+    "roll_std_12m",
+    "zero_rate_12m",
+    "has_hist_12m",
+    "roll_mean_24m",
+    "roll_std_24m",
+    "zero_rate_24m",
+    "has_hist_24m",
+    "adi",
+    "cv2",
+    "intermittency_code",
+    "active_months",
+    "nonzero_months",
+    "level_12m_effective",
+    "level_source_code",
+    "seasonal_month_mean",
+    "seasonal_fallback",
+    "order_gap_months",
+    "order_gap_known",
+    "months_since_last_nonzero",
+    "no_order_history",
+    "is_expected_order_month",
+    "months_since_launch",
+    "is_pre_launch",
+    "is_planned_launch",
+    "months_to_eol",
+    "is_post_eol",
+    "is_open_ended_eol",
+    "is_EV_SKU",
+    "is_ICE_SKU",
+    "ISM_Manufacturing_PMI_lag0",
+    "ISM_Manufacturing_PMI_lag1",
+    "ISM_Manufacturing_PMI_lag2",
+    "ISM_Manufacturing_PMI_lag3",
+    "ISM_Manufacturing_PMI_mom_3m",
+    "Auto_Production_YoY_Pct_lag0",
+    "Auto_Production_YoY_Pct_lag1",
+    "Auto_Production_YoY_Pct_lag2",
+    "Auto_Production_YoY_Pct_lag3",
+    "Auto_Production_YoY_Pct_mom_3m",
+    "Vehicle_Inventory_Days_lag0",
+    "Vehicle_Inventory_Days_lag1",
+    "Vehicle_Inventory_Days_lag2",
+    "Vehicle_Inventory_Days_lag3",
+    "Vehicle_Inventory_Days_mom_3m",
+    "Raw_Material_Cost_Index_lag0",
+    "Raw_Material_Cost_Index_lag1",
+    "Raw_Material_Cost_Index_lag2",
+    "Raw_Material_Cost_Index_lag3",
+    "Raw_Material_Cost_Index_mom_3m",
+    "New_Vehicle_Orders_Index_lag0",
+    "New_Vehicle_Orders_Index_lag1",
+    "New_Vehicle_Orders_Index_lag2",
+    "New_Vehicle_Orders_Index_lag3",
+    "New_Vehicle_Orders_Index_mom_3m",
+    "Industrial_Util_Rate_Pct_lag0",
+    "Industrial_Util_Rate_Pct_lag1",
+    "Industrial_Util_Rate_Pct_lag2",
+    "Industrial_Util_Rate_Pct_lag3",
+    "Industrial_Util_Rate_Pct_mom_3m",
+    "Fuel_Price_Index_lag0",
+    "Fuel_Price_Index_lag1",
+    "Fuel_Price_Index_lag2",
+    "Fuel_Price_Index_lag3",
+    "Fuel_Price_Index_mom_3m",
+    "EV_Adoption_Index_lag0",
+    "EV_Adoption_Index_lag1",
+    "EV_Adoption_Index_lag2",
+    "EV_Adoption_Index_lag3",
+    "EV_Adoption_Index_mom_3m",
+    "EV_x_is_EV_SKU",
+    "EV_x_is_ICE_SKU",
+    "holiday_lny",
+    "holiday_ramadan",
+    "holiday_eu_summer",
+    "holiday_na_retool",
+    "is_holiday_month",
+    "is_surcharge_active",
+    "is_customer_event",
+    "is_disruption_event",
+    "next_month_price_hike_pct",
+    "prev_month_price_hike_pct"
+  ],
+  "test_rows": 58219,
+  "backtest_rows_2025_03": 57611,
+  "nan_checks": {
+    "cutoff_2025_03": {
+      "macro": 0,
+      "event": 0,
+      "lifecycle": 0,
+      "ordering": 0
+    },
+    "cutoff_2026_10": {
+      "macro": 0,
+      "event": 0,
+      "lifecycle": 0,
+      "ordering": 0
+    }
+  },
+  "event_coverage_test": [
+    {
+      "Event_ID": "EV-052",
+      "Event_Type": "Customer Event",
+      "Start_Month": "2025-09",
+      "Scope": "Helios Auto Parts | India",
+      "test_rows_matched": 1235
+    },
+    {
+      "Event_ID": "EV-059",
+      "Event_Type": "Price Change",
+      "Start_Month": "2027-01",
+      "Scope": "All",
+      "test_rows_matched": 3058
+    },
+    {
+      "Event_ID": "EV-060",
+      "Event_Type": "Holiday",
+      "Start_Month": "2027-02",
+      "Scope": "Asia Pacific",
+      "test_rows_matched": 510
+    },
+    {
+      "Event_ID": "EV-061",
+      "Event_Type": "Holiday",
+      "Start_Month": "2027-02",
+      "Scope": "Middle East & Africa",
+      "test_rows_matched": 1033
+    },
+    {
+      "Event_ID": "EV-062",
+      "Event_Type": "Customer Event",
+      "Start_Month": "2027-07",
+      "Scope": "Orion Driveline | North America",
+      "test_rows_matched": 124
+    },
+    {
+      "Event_ID": "EV-063",
+      "Event_Type": "Holiday",
+      "Start_Month": "2027-07",
+      "Scope": "North America",
+      "test_rows_matched": 497
+    },
+    {
+      "Event_ID": "EV-064",
+      "Event_Type": "Holiday",
+      "Start_Month": "2027-08",
+      "Scope": "Europe",
+      "test_rows_matched": 513
+    },
+    {
+      "Event_ID": "EV-065",
+      "Event_Type": "Price Change",
+      "Start_Month": "2028-01",
+      "Scope": "All",
+      "test_rows_matched": 3068
+    },
+    {
+      "Event_ID": "EV-066",
+      "Event_Type": "Holiday",
+      "Start_Month": "2028-01",
+      "Scope": "Asia Pacific",
+      "test_rows_matched": 1022
+    },
+    {
+      "Event_ID": "EV-067",
+      "Event_Type": "Holiday",
+      "Start_Month": "2028-01",
+      "Scope": "Middle East & Africa",
+      "test_rows_matched": 1036
+    }
+  ],
+  "leakage": [
+    {
+      "cutoff": "2025-03",
+      "history_rows_after_cutoff_mutated": 57611,
+      "target_actual_rows_mutated": 1,
+      "cells_different": 0,
+      "pass": true
+    },
+    {
+      "cutoff": "2026-10",
+      "history_rows_after_cutoff_mutated": 0,
+      "target_actual_rows_mutated": 0,
+      "cells_different": 0,
+      "pass": true
+    }
+  ],
+  "order_gap_known_share": 0.997990346794002
+}

@@ -1,8 +1,17 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
 .ipynb_checkpoints/
+.DS_Store
+.vscode/
 raw/
 data/raw/
-data/processed/
-*.parquet
-.DS_Store
+celeris_submission.zip
+*cache*.parquet
+# processed data: track only what the dashboard reads
+data/processed/*
+!data/processed/train_unconstrained_advanced.parquet
+!data/processed/sku_master_advanced.parquet
+!data/processed/macro_indicators_clean.parquet
+!data/processed/events_calendar_clean.parquet
+# 72 MB notebook with embedded outputs: use notebooks/01_eda_no_outputs.ipynb instead
+notebooks/01_eda.ipynb

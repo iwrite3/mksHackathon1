@@ -1,0 +1,127 @@
+[
+  {
+    "feature": "seasonal_month_mean",
+    "gain": 47867484.9627,
+    "gain_share": 0.5975
+  },
+  {
+    "feature": "roll_mean_24m",
+    "gain": 5423489.0103,
+    "gain_share": 0.0677
+  },
+  {
+    "feature": "roll_std_24m",
+    "gain": 4542472.3874,
+    "gain_share": 0.0567
+  },
+  {
+    "feature": "is_expected_order_month",
+    "gain": 3365370.9656,
+    "gain_share": 0.042
+  },
+  {
+    "feature": "roll_mean_12m",
+    "gain": 2558086.383,
+    "gain_share": 0.0319
+  },
+  {
+    "feature": "adi",
+    "gain": 1650698.9728,
+    "gain_share": 0.0206
+  },
+  {
+    "feature": "zero_rate_12m",
+    "gain": 1390269.0981,
+    "gain_share": 0.0174
+  },
+  {
+    "feature": "months_since_launch",
+    "gain": 1317249.8595,
+    "gain_share": 0.0164
+  },
+  {
+    "feature": "zero_rate_6m",
+    "gain": 921421.6485,
+    "gain_share": 0.0115
+  },
+  {
+    "feature": "roll_std_12m",
+    "gain": 798383.7018,
+    "gain_share": 0.01
+  },
+  {
+    "feature": "active_months",
+    "gain": 761725.6414,
+    "gain_share": 0.0095
+  },
+  {
+    "feature": "zero_rate_24m",
+    "gain": 716669.6359,
+    "gain_share": 0.0089
+  },
+  {
+    "feature": "cv2",
+    "gain": 643735.7856,
+    "gain_share": 0.008
+  },
+  {
+    "feature": "roll_mean_3m",
+    "gain": 595634.8719,
+    "gain_share": 0.0074
+  },
+  {
+    "feature": "nonzero_months",
+    "gain": 574514.8509,
+    "gain_share": 0.0072
+  },
+  {
+    "feature": "roll_mean_6m",
+    "gain": 410778.37,
+    "gain_share": 0.0051
+  },
+  {
+    "feature": "zero_rate_3m",
+    "gain": 378780.4741,
+    "gain_share": 0.0047
+  },
+  {
+    "feature": "EV_x_is_EV_SKU",
+    "gain": 301251.6967,
+    "gain_share": 0.0038
+  },
+  {
+    "feature": "roll_std_6m",
+    "gain": 295007.7622,
+    "gain_share": 0.0037
+  },
+  {
+    "feature": "EV_x_is_ICE_SKU",
+    "gain": 277255.5706,
+    "gain_share": 0.0035
+  },
+  {
+    "feature": "Auto_Production_YoY_Pct_lag3",
+    "gain": 265241.7273,
+    "gain_share": 0.0033
+  },
+  {
+    "feature": "order_gap_months",
+    "gain": 259658.7943,
+    "gain_share": 0.0032
+  },
+  {
+    "feature": "is_holiday_month",
+    "gain": 257232.136,
+    "gain_share": 0.0032
+  },
+  {
+    "feature": "seasonal_fallback",
+    "gain": 241859.0102,
+    "gain_share": 0.003
+  },
+  {
+    "feature": "months_since_last_nonzero",
+    "gain": 238904.2675,
+    "gain_share": 0.003
+  }
+]
