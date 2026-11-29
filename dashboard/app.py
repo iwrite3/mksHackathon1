@@ -345,7 +345,9 @@ def tab_forecast(clean: pd.DataFrame, fc: pd.DataFrame, pred: pd.DataFrame, filt
     mean_mode = fold_choice == "3-Fold Mean"
     fold_key = None if mean_mode else dl.FOLD_LABELS[fold_choice]
     pred_sel = pred if mean_mode else pred[pred["fold"] == fold_key]
-
+    if pred_sel.empty:
+    st.info("No backtest rows for these filters. Try a broader selection.")
+    return
     # ---- saved backtest table (unfiltered, from the metrics JSON)
     rows = []
     for name, (key, _) in dl.MODEL_COLS.items():
